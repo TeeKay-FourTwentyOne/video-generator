@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_0987a371d734a10216204cb2cd7300f69042901ed4e841567f0ca21bb39f9a56",
+  "sha256": "0987a371d734a10216204cb2cd7300f69042901ed4e841567f0ca21bb39f9a56",
+  "bytes": 11085995,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "proactive-step"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "One continuous, unbroken, very wide high shot from a fixed camera at the back of a lawn on a bright day, looking up a green hillside. The camera is locked off for the entire take: no cut, no dissolve, no zoom, no push-in, no change of framing. There are no people anywhere, and nobody enters the frame at any point; the wooden lectern with its microphones stands alone on the grass. Far up the hill, beside the gravel track, the yellow excavator works steadily: its arm lifts a bucket of dark earth out of the trench, swings, drops it on the pile, and goes back for another. The second excavator higher up rolls slowly down the track toward it. Everything else stays exactly where it is: the rows of white stone markers, the orange-ribboned stakes, the string lines, the oak, whose leaves move a little in a light breeze. Sound: the low diesel engines of the two excavators in the distance, a bucket scraping earth, birdsong, a light breeze. No voices, no speech, no music. No subtitles, captions or on-screen text of any kind.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_748dc0804de379375b928f8c6515a58884582bb8181398a6fce8876e09d59b42",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 2608666178,
+      "createdAt": "2026-11-30T20:51:35.903Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "36346fa09822e67de6fc38c2a2cde5fe98e2ba9e98681acfedb8592147704a26",
+          "bytes": 1953158,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "98f7c12856005fec42eb8775ef713e7f275caa1b57d654f856633c8cc821bafb"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

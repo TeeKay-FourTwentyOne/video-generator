@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_5067b83e378d9210e72a34f2f0a186494fd3329ff79465fab756bb440910cd68",
+  "sha256": "5067b83e378d9210e72a34f2f0a186494fd3329ff79465fab756bb440910cd68",
+  "bytes": 6186790,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "proactive-step"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Live news coverage of an outdoor press statement on a bright day; the camera is locked off on a tripod and does not move. A woman with a short silver-grey bob in a navy blazer stands behind a wooden lectern with microphones, on a lawn at the foot of a green hillside, a single row of white stone markers behind her. She looks at the reporters just beside the lens and says: \"We are delaying the training of our next model by at least six weeks.\" She speaks in a calm, warm, measured alto with a neutral American accent, unhurried and sincere, the practiced plain delivery of a corporate spokesperson, every word spoken clearly to the end of the sentence. After the line she closes her mouth and gives a small, reassuring nod. The hillside behind her stays exactly as it is: empty mown grass, the oak on the ridge, its leaves moving a little in a light breeze. Sound: her voice lightly amplified, birdsong, a light breeze, two or three camera shutters clicking nearby. No music. No subtitles, captions or on-screen text of any kind; the headstones stay blank. Exactly the people already in the frame; nobody new enters.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_961f41adc100ca3e8d9454bb0df81f5ed820ff77e209d162a477d0839daece43",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1873351878,
+      "createdAt": "2026-11-30T20:36:25.882Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "118d36eca05c9c042baad23accdcf8f299f2f7772f7c6a662ae3ecaaafb70d43",
+          "bytes": 1722168,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "4b98b2d265c8f3d71edac71a4f5f8b9a7d5cad4d8d8fa62ada6d60c458c86f84"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

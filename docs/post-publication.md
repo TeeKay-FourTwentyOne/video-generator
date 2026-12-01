@@ -22,7 +22,15 @@ The date the user supplied it is a **recording date**, not necessarily the platf
 publication date. A failed web fetch does not invalidate a user's confirmation.
 Do not claim the local master hash matches the platform transcode.
 
-Use the user's final description as the source of truth. If only a URL was
+Use the user's final description as the source of truth. For a YouTube link,
+`node tools/production/published-page.mjs PROJECT_ID` reads the public page and
+reports its title, publication date, length and whether its description equals
+the canonical `description.md` (with or without that file's opening title
+paragraph). A general page fetch usually returns only the title, so use this
+before asking. `equal` or `equal-after-title` with a matching title and length
+supports `public-page-verified` and the platform publication date; on `differs`
+it prints the published text, which replaces the file. The request carries only
+the public URL. If only a URL was
 supplied and the requested changes cannot be recovered locally or from the page,
 ask for the missing text; do not silently publish an old draft. Keep credit order,
 hashtags, related links and wording. Every publication description ends with:

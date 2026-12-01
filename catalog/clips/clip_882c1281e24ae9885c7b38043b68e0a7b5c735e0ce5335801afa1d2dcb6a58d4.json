@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_882c1281e24ae9885c7b38043b68e0a7b5c735e0ce5335801afa1d2dcb6a58d4",
+  "sha256": "882c1281e24ae9885c7b38043b68e0a7b5c735e0ce5335801afa1d2dcb6a58d4",
+  "bytes": 7890196,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "proactive-step"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Live news coverage of a press statement in a conference room, an extreme close-up of the speaker's face on a long lens; the camera is locked off and does not move. A woman in her mid-fifties with a short silver-grey bob looks at the reporters just beside the lens, holds a small pleasant professional smile for a moment, and says: \"Any questions?\" She speaks in a calm, warm, measured alto with a neutral American accent, unhurried and sincere, the practiced plain delivery of a corporate spokesperson. Then she closes her mouth and waits, patient and pleasant, eyes moving slightly across the room, saying nothing more. Sound: her voice lightly amplified in a quiet room; after the question, silence. No music. No subtitles, captions or on-screen text of any kind.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_27487c51cc01dfba2c9de5609b36cd12d6743d3cc8957d4338572246b346f3f5",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 2447886627,
+      "createdAt": "2026-11-30T23:35:45.793Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "d9facc54a786937cc191b66b61666eb47ac587640ad743f672529c0178ebbeba",
+          "bytes": 1581818,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "c6024644a57f6f28c26690d4fe095df679fc559f06f6862f87cbd2d78d335935"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

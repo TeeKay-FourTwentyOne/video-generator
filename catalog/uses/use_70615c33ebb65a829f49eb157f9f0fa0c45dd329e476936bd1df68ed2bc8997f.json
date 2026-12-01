@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_5067b83e378d9210e72a34f2f0a186494fd3329ff79465fab756bb440910cd68",
+  "projectId": "proactive-step",
+  "editVersion": "edit/v2",
+  "segmentIndex": 0,
+  "shotId": "S1",
+  "status": "rendered",
+  "evidence": "saved-frame-edit",
+  "range": {
+    "unit": "frames",
+    "start": 14,
+    "length": 136,
+    "fps": 24
+  },
+  "timelineStartFrame": 0,
+  "outputSha256": "d13c6cd349ee80205e6252df671862506a289d41dd46348ccec572ee17311bd9",
+  "schemaVersion": 1,
+  "id": "use_70615c33ebb65a829f49eb157f9f0fa0c45dd329e476936bd1df68ed2bc8997f"
+}

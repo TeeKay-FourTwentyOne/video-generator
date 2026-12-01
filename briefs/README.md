@@ -75,6 +75,7 @@ Shared canon: [scary-woods](forest_spirit_series_brief.md).
 | [PERSONAL BEST](personal-best/README.md) | review | — | [Brief](personal-best/brief.md) · [Record](personal-best/production.json) |
 | [POLISH](polish/README.md) | published | — | [Brief](polish/brief.md) · [Description](polish/description.md) · [Record](polish/production.json) |
 | [Post-Training](post-training/README.md) | delivered | ai-explains-ai | [Brief](post-training/brief.md) · [Decisions](post-training/decisions.md) · [Record](post-training/production.json) |
+| [A PROACTIVE STEP](proactive-step/README.md) | published | — | [Brief](proactive-step/brief.md) · [Description](proactive-step/description.md) · [Record](proactive-step/production.json) |
 | [Book Graphs & Ramsey Numbers](ramsey-books/README.md) | delivered | ai-teaches-math | [Brief](ramsey-books/brief.md) · [Decisions](ramsey-books/decisions.md) · [Record](ramsey-books/production.json) |
 | [The Reassurance Box](reassurance-box/README.md) | unknown | — | [Brief](reassurance-box/brief.md) · [Record](reassurance-box/production.json) |
 | [REPEAT](repeat/README.md) | published | — | [Brief](repeat/brief.md) · [Description](repeat/description.md) · [Record](repeat/production.json) |

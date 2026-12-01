@@ -1,0 +1,460 @@
+{
+ "schemaVersion": 1,
+ "projectId": "proactive-step",
+ "title": "A PROACTIVE STEP",
+ "updated": "2026-11-30",
+ "format": "Vertical 9:16, 27 seconds, 2160 by 3840 master at 24 fps, dubbed spoken lines",
+ "phase": "published",
+ "logline": "A spokesperson calmly announces a delay to AI training. With every cut to another camera, the graveyard on the hillside behind her is larger, and nobody in the frame looks at it.",
+ "overall": "Published 2026-11-30 from the v5-4k master, the approved v5 cut at 2160 by 3840, with the director's edit of the description.",
+ "next": "Nothing open. The workspace is archived with the 4K master; later edits start from a restored copy.",
+ "statuses": {
+  "planned": {
+   "label": "Planned",
+   "tone": "muted",
+   "description": "Written and budgeted; nothing generated yet."
+  },
+  "anchored": {
+   "label": "Anchor ready",
+   "tone": "active",
+   "description": "The first frame exists and passed its frame checks."
+  },
+  "generating": {
+   "label": "Generating",
+   "tone": "active",
+   "description": "A provider request is in flight or being polled."
+  },
+  "review": {
+   "label": "Needs review",
+   "tone": "attention",
+   "description": "Material exists and waits for a creative decision."
+  },
+  "revision": {
+   "label": "Revision needed",
+   "tone": "bad",
+   "description": "A specific change was asked for and is not made yet."
+  },
+  "accepted": {
+   "label": "In the cut",
+   "tone": "good",
+   "description": "Accepted by the agent and placed in the edit; not yet approved by the director."
+  },
+  "hold": {
+   "label": "On hold",
+   "tone": "bad",
+   "description": "A decision or authorization blocks the next step."
+  },
+  "dropped": {
+   "label": "Dropped",
+   "tone": "muted",
+   "description": "Cut from the film by decision."
+  },
+  "approved": {
+   "label": "Approved",
+   "tone": "good",
+   "description": "Explicitly approved by the director."
+  }
+ },
+ "scenes": [
+  {
+   "id": "statement",
+   "number": "1",
+   "title": "The statement",
+   "status": "approved",
+   "summary": "One continuous statement at a lectern. It begins and ends in a conference room; in between, the room is replaced by a hillside that fills from the bottom of the frame upward: first row nearest the lectern, new rows uphill, the oak on the ridge at the right and the service track at the left in every angle.",
+   "segments": [
+    {
+     "id": "i1-intro",
+     "title": "S1 Good morning",
+     "status": "approved",
+     "image": "refs/R-her.png",
+     "detail": "New. An empty conference room; she walks in to the lectern and says \"Good morning.\" Then the room dissolves to the hillside behind her over two seconds while she stays solid, and the first line follows from the approved take. The two takes are joined where her pose matches to about three pixels, with a three-frame morph; she is held by a per-frame matte."
+    },
+    {
+     "id": "s1-front",
+     "title": "S1 The delay",
+     "status": "approved",
+     "detail": "Front camera, full length. One row of seven behind her; clean grass above. \"We are delaying the training of our next model by at least six weeks.\" First take, line verbatim. In v3 this shot is entered through the dissolve from the conference room.",
+     "image": "refs/A-front.png"
+    },
+    {
+     "id": "s2-wide",
+     "title": "S2 The extension",
+     "status": "approved",
+     "detail": "High wide. Six rows, staked plots above them, one excavator trenching, a second on the track. \"And we will extend that delay if we are not satisfied with our progress.\" Composite: three takes of this view with her in frame were withheld by the provider's output filter and a fourth dissolved into a close shot nobody asked for. The picture is a people-free take of the hillside with the excavators working; she is pasted at the lectern from the wide still and does not move; the line is from the fourth take. The seated press was removed from this view before the composite.",
+     "image": "refs/B2-wide.png"
+    },
+    {
+     "id": "s3-side",
+     "title": "S3 The speed limit",
+     "status": "approved",
+     "detail": "Side camera, three-quarter. Rows to the ridge; the excavator slews in the distance. \"We are also proposing a speed limit for the entire industry.\" First take, line verbatim.",
+     "image": "refs/C-side.png"
+    },
+    {
+     "id": "s4-front",
+     "title": "S4 Any questions",
+     "status": "approved",
+     "detail": "The first framing again. The hillside is full and an excavator digs the last strip behind her. \"We believe this is the responsible thing to do.\" In v3 the hillside dissolves back to the conference room behind her during the end of that line, and the question moves to the close-up.",
+     "image": "refs/D-front.png"
+    },
+    {
+     "id": "e1-closeup",
+     "title": "E1 Any questions",
+     "status": "approved",
+     "image": "refs/R-ecu.png",
+     "detail": "New. Extreme close-up in the conference room: \"Any questions?\" and a held wait. The take added unscripted words after the question; they are removed by a short morph between two closed-mouth frames. Very faint digging continues under the quiet room, which is the agent's addition."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "id": "no-real-company",
+   "title": "Is any real organization shown or named?",
+   "status": "decided",
+   "detail": "Director, 2026-11-30: \"Agree 100% on no specific company, recognizable logos, etc.\" The lectern, microphones, machines and headstones carry no marks; the lines name nobody."
+  },
+  {
+   "id": "shot-order",
+   "title": "The wide comes second, the side angle third",
+   "status": "decided",
+   "detail": "Agent's call within the director's request for a different angle per clip, 2026-11-30: checked against the floor plan, the side angle shows more graves than the wide, so the wide plays first to keep the growth one-directional."
+  },
+  {
+   "id": "one-voice",
+   "title": "One voice for her across all four shots",
+   "status": "decided",
+   "detail": "Director, 2026-11-30, after v1: \"Veo didn't give her a consistent voice throughout. Please use ElevenLabs to make a suitable voice for the character and dub it.\" A voice was designed from a description of the character and each take's performance converted to it, timing unchanged. The agent chose the first of three candidates by measured pitch without hearing it; the other two previews are kept."
+  },
+  {
+   "id": "wide-still-figure",
+   "title": "Is the still figure in the wide acceptable?",
+   "status": "decided",
+   "detail": "Director, 2026-11-30, after v2: \"Perfect. No need for a title card, the still figure is fine, and no on screen conditional. 4k upscale please.\" She is small in S2 and does not move while her line plays. The alternatives are a different second angle that keeps her large enough to pass the filter (one more take), or dropping the press-free wide for a tighter view. The agent's lean: keep it; the shot is about the hillside."
+  },
+  {
+   "id": "conditional",
+   "title": "Say the \"if it goes well\" on screen, or only in the description?",
+   "status": "decided",
+   "detail": "Director, 2026-11-30, after v2: \"Perfect. No need for a title card, the still figure is fine, and no on screen conditional. 4k upscale please.\" The argument assumes the transformation is beneficial. The first draft carries no text; the agent's lean is the description only, so the picture stays a straight press statement."
+  },
+  {
+   "id": "title-card",
+   "title": "Title card or none",
+   "status": "decided",
+   "detail": "Director, 2026-11-30, after v2: \"Perfect. No need for a title card, the still figure is fine, and no on screen conditional. 4k upscale please.\" The first draft has none. Working title from the announcement's own phrase."
+  },
+  {
+   "id": "intro-outro",
+   "title": "Begin and end in a conference room",
+   "status": "decided",
+   "detail": "Director, 2026-11-30, after the 4K of v2: \"It's jarring that she's giving the announcement in front of an obvious cemetery to start. Instead, let's add a brief intro where she walks to the podium in an upscale conference room, says good morning, then the background behind her dissolves so we can see the cemetery ... Then at the end before she asks 'Any questions' we dissolve back into the conference room. End on a new shot that's an extreme close-up on her face in the conference room.\""
+  },
+  {
+   "id": "room-digging",
+   "title": "Faint digging under the last silence?",
+   "status": "decided",
+   "detail": "The agent's addition in v3: after \"Any questions?\", the excavator is heard very quietly under the room. It is one track and can be removed. Kept: the director approved v5 as heard (\"The change sounds and looks good.\")."
+  },
+  {
+   "id": "accent-line",
+   "title": "Two lines sounded English",
+   "status": "decided",
+   "detail": "Director, 2026-11-30, on v3: \"Watching it a few times it's noticeably different in some ways, more of an English accent.\" The dub converts each take's own performance and keeps its accent. In v4 that one line is the same voice reading the text fresh, with its rhythm fitted to the original mouth movement in three segments. The other lines are unchanged. Director, 2026-11-30, on v4: \"S3 is also a little different, can you please apply the same process there?\" In v5 the speed-limit line is also a fresh reading, fitted to the take with its two pauses kept; remaining timing error against the original performance measures about 35 ms on average. The last outdoor line was refitted with the same better method (about 15 ms)."
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-11-30",
+   "text": "Brainstormed with the director; the spokesperson-and-growing-graveyard idea is the director's. Set plate and four first frames generated and checked spatially; the shot order was changed after the check. Brief v1 and this page written; takes submitted."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Four takes bought for S1, S3, S4 and the wide plate, all first attempts and all in the cut. The wide with her in frame was submitted four times: three were withheld by the provider (not charged) and one left the framing. S2 rebuilt locally as a composite. Draft v1 assembled; the agent checked frames and transcripts and has not heard it."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Director watched v1: \"Very nice. One change\", the voice. Draft v2: a designed ElevenLabs voice dubbed over all four lines by speech-to-speech, a rebuilt bed (field air, the plate's distant diesel, a close excavator), and the wide ten frames longer so the second line keeps its first word."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Director approved v2 (\"Perfect\"), closed the three open decisions and asked for the 4K upscale."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "4K master v2-4k cut from the approved v2 edit with its soundtrack unchanged; draft description delivered with it."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Director asked for a conference-room intro and outro with seamless background dissolves. Two takes bought, both first attempts. Draft v3 built: 27.1 seconds. The review copy on this page was cut from the same sources and mix while the assembler finished."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Draft v4: the line \"We believe this is the responsible thing to do\" re-voiced from text in the cast voice and fitted to the take's timing, after the director heard an English accent in the converted version. Picture unchanged from v3."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Draft v5: the speed-limit line re-voiced from text as well and both re-voiced lines fitted by spectral alignment; line levels evened. Picture unchanged from v3."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Director on v5: \"The change sounds and looks good.\" 4K master of v5 queued."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "4K master v5-4k cut from the approved v5 edit with its soundtrack unchanged; the outdoor shots reuse the earlier upscales, the new pieces were upscaled and the transitions rendered again at full size."
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Published: https://youtube.com/shorts/PU-nPnk0lRg, from the v5-4k master. Closeout: record, field notes, archive."
+  }
+ ],
+ "drafts": [
+  {
+   "version": "v1",
+   "date": "2026-11-30",
+   "title": "First draft",
+   "film": "final/v1/film.mp4",
+   "posterFrame": 400,
+   "fps": 24,
+   "frames": 570,
+   "width": 1080,
+   "height": 1920,
+   "note": "Native sound, no music, no text. The agent checked frames and transcripts and has not heard it.",
+   "segments": [
+    {
+     "label": "S1",
+     "shot": "S1",
+     "frame": 0,
+     "frames": 136,
+     "sourceFrame": 14
+    },
+    {
+     "label": "S2",
+     "shot": "S2",
+     "frame": 136,
+     "frames": 114,
+     "sourceFrame": 0,
+     "source": "clips/S2C.mp4"
+    },
+    {
+     "label": "S3",
+     "shot": "S3",
+     "frame": 250,
+     "frames": 128,
+     "sourceFrame": 12
+    },
+    {
+     "label": "S4",
+     "shot": "S4",
+     "frame": 378,
+     "frames": 192,
+     "sourceFrame": 0
+    }
+   ]
+  },
+  {
+   "version": "v2",
+   "date": "2026-11-30",
+   "title": "Dubbed, one voice",
+   "film": "final/v2/film.mp4",
+   "posterFrame": 410,
+   "fps": 24,
+   "frames": 580,
+   "width": 1080,
+   "height": 1920,
+   "note": "One designed voice on every line; rebuilt background sound; no music, no text. The agent checked frames, transcripts and levels and has not heard it.",
+   "segments": [
+    {
+     "label": "S1",
+     "shot": "S1",
+     "frame": 0,
+     "frames": 136,
+     "sourceFrame": 14
+    },
+    {
+     "label": "S2",
+     "shot": "S2",
+     "frame": 136,
+     "frames": 124,
+     "sourceFrame": 0,
+     "source": "clips/S2C-124.mp4"
+    },
+    {
+     "label": "S3",
+     "shot": "S3",
+     "frame": 260,
+     "frames": 128,
+     "sourceFrame": 12
+    },
+    {
+     "label": "S4",
+     "shot": "S4",
+     "frame": 388,
+     "frames": 192,
+     "sourceFrame": 0
+    }
+   ]
+  },
+  {
+   "version": "v3",
+   "date": "2026-11-30",
+   "title": "Conference-room intro and outro",
+   "film": "final/v3/film.mp4",
+   "posterFrame": 100,
+   "fps": 24,
+   "frames": 651,
+   "width": 1080,
+   "height": 1920,
+   "note": "Intro, two background dissolves and a closing close-up added around the approved v2. The agent checked frames, transcripts and levels and has not heard it.",
+   "segments": [
+    {
+     "label": "IX",
+     "shot": "S1",
+     "frame": 0,
+     "frames": 228,
+     "sourceFrame": 0,
+     "source": "clips/IX.mp4"
+    },
+    {
+     "label": "S2",
+     "shot": "S2",
+     "frame": 228,
+     "frames": 124,
+     "sourceFrame": 0,
+     "source": "clips/S2C-124.mp4"
+    },
+    {
+     "label": "S3",
+     "shot": "S3",
+     "frame": 352,
+     "frames": 128,
+     "sourceFrame": 12
+    },
+    {
+     "label": "OX",
+     "shot": "S4",
+     "frame": 480,
+     "frames": 93,
+     "sourceFrame": 0,
+     "source": "clips/OX.mp4"
+    },
+    {
+     "label": "EX",
+     "shot": "E1",
+     "frame": 573,
+     "frames": 78,
+     "sourceFrame": 0,
+     "source": "clips/EX.mp4"
+    }
+   ]
+  },
+  {
+   "version": "v4",
+   "date": "2026-11-30",
+   "title": "One line re-voiced",
+   "film": "final/v4/film.mp4",
+   "posterFrame": 100,
+   "fps": 24,
+   "frames": 651,
+   "width": 1080,
+   "height": 1920,
+   "note": "Picture identical to v3. The last outdoor line is a fresh reading in the cast voice, timed to her mouth. The agent checked transcripts, timing and levels and has not heard it.",
+   "segments": [
+    {
+     "label": "IX",
+     "shot": "S1",
+     "frame": 0,
+     "frames": 228,
+     "sourceFrame": 0,
+     "source": "clips/IX.mp4"
+    },
+    {
+     "label": "S2",
+     "shot": "S2",
+     "frame": 228,
+     "frames": 124,
+     "sourceFrame": 0,
+     "source": "clips/S2C-124.mp4"
+    },
+    {
+     "label": "S3",
+     "shot": "S3",
+     "frame": 352,
+     "frames": 128,
+     "sourceFrame": 12
+    },
+    {
+     "label": "OX",
+     "shot": "S4",
+     "frame": 480,
+     "frames": 93,
+     "sourceFrame": 0,
+     "source": "clips/OX.mp4"
+    },
+    {
+     "label": "EX",
+     "shot": "E1",
+     "frame": 573,
+     "frames": 78,
+     "sourceFrame": 0,
+     "source": "clips/EX.mp4"
+    }
+   ]
+  },
+  {
+   "version": "v5",
+   "date": "2026-11-30",
+   "title": "Two lines re-voiced",
+   "film": "final/v5/film.mp4",
+   "posterFrame": 100,
+   "fps": 24,
+   "frames": 651,
+   "width": 1080,
+   "height": 1920,
+   "note": "Picture identical to v3. The speed-limit line and the last outdoor line are fresh readings in the cast voice, timed to her mouth. The agent checked transcripts, timing and levels and has not heard it.",
+   "segments": [
+    {
+     "label": "IX",
+     "shot": "S1",
+     "frame": 0,
+     "frames": 228,
+     "sourceFrame": 0,
+     "source": "clips/IX.mp4"
+    },
+    {
+     "label": "S2",
+     "shot": "S2",
+     "frame": 228,
+     "frames": 124,
+     "sourceFrame": 0,
+     "source": "clips/S2C-124.mp4"
+    },
+    {
+     "label": "S3",
+     "shot": "S3",
+     "frame": 352,
+     "frames": 128,
+     "sourceFrame": 12
+    },
+    {
+     "label": "OX",
+     "shot": "S4",
+     "frame": 480,
+     "frames": 93,
+     "sourceFrame": 0,
+     "source": "clips/OX.mp4"
+    },
+    {
+     "label": "EX",
+     "shot": "E1",
+     "frame": 573,
+     "frames": 78,
+     "sourceFrame": 0,
+     "source": "clips/EX.mp4"
+    }
+   ]
+  }
+ ]
+}

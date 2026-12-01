@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_df84c0fc4d078ea8e7844bd3ee2d9cb6e565df1ec6c70c7fe3a7f46c0e37d7f4",
+  "projectId": "proactive-step",
+  "editVersion": "finish/v2-4k",
+  "segmentIndex": 1,
+  "shotId": "S2",
+  "status": "rendered",
+  "evidence": "saved-finishing-master",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 124,
+    "fps": 24
+  },
+  "timelineStartFrame": 136,
+  "outputSha256": "0a6082a6e180e636cb90330563153c0e59c231c65cba8f8387d8510daaa2f52a",
+  "schemaVersion": 1,
+  "id": "use_0720cf44b08b415ad3dafff954ea2f51ec66ea1b3aaac4c99fc17ac5a4116cd4"
+}

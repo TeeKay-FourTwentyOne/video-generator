@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_bd64e4c1fbc24bd1df7e80cb1ac783c7a9b4212f6f9d17cbfc8dde36f28144f5",
+  "sha256": "bd64e4c1fbc24bd1df7e80cb1ac783c7a9b4212f6f9d17cbfc8dde36f28144f5",
+  "bytes": 8215358,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "proactive-step"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Live news coverage of an outdoor press statement on a bright day; the camera is locked off on a tripod and does not move. A woman with a short silver-grey bob in a navy blazer stands behind a wooden lectern with microphones, a hillside of white stone markers behind her and a large yellow excavator working close behind her; she has not noticed it and never looks round. She looks at the reporters just beside the lens and says: \"We believe this is the responsible thing to do.\" A short pause, then, with a small pleasant smile: \"Any questions?\" She speaks in a calm, warm, measured alto with a neutral American accent, unhurried and sincere, the practiced plain delivery of a corporate spokesperson, every word spoken clearly to the end of the sentence. Then she waits, patient and pleasant, mouth closed, saying nothing more. While she speaks, the excavator's arm slowly swings away from above her toward the left and lowers its bucket into the trench in the grass behind her, scoops, and lifts a load of dark earth. Sound: her voice lightly amplified, the diesel engine of the excavator close by, the whine of its hydraulics, earth dropping; after her question nobody answers, only the engine and birdsong. No music. No subtitles, captions or on-screen text of any kind; the headstones stay blank. Exactly the people already in the frame; nobody new enters.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_d12b02f68220b4a84cbe22acf165cf6d6222b9f75eaff0f16c5f805e610759e9",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 740392703,
+      "createdAt": "2026-11-30T20:36:35.206Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "79c855659996de3bd7875fcbe5c4a0c1e51294d65c6f26d9fbe265f0a89f6fe2",
+          "bytes": 1898070,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "5f40bc6b36bd75a458fd5c7cbfaf48fecca2323c6d37631243909f76f15923c3"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

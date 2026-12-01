@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "projectId": "proactive-step",
+  "title": "A PROACTIVE STEP",
+  "kind": "film",
+  "status": "published",
+  "statusNote": "Published 2026-11-30 from the v5-4k finishing master (9:16, 27.1 s, 2160 by 3840). A spokesperson walks to a lectern in a conference room and says good morning; the room dissolves to a hillside behind her, and as she announces a delay to AI training the graveyard on that hillside grows with each cut. Before her last line the room returns, and the film ends on a close-up: any questions. The director approved v2 (the outdoor statement), then asked for the conference-room intro and outro and for two lines to be re-voiced, and approved v5. Her voice is one designed ElevenLabs voice: four lines converted from the takes' own performances, two read from text and fitted to the takes' timing. The dissolves hold her with per-frame person mattes; the wide is a local composite. The publication text is the director's edit of the agent's draft. Real-time listening is the director's and is not claimed by the agent.",
+  "briefPath": "briefs/proactive-step/brief.md",
+  "supportingDocuments": [
+    {
+      "label": "Collaboration status",
+      "path": "briefs/proactive-step/status.json"
+    },
+    {
+      "label": "Status page guide",
+      "path": "briefs/proactive-step/status.md"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace-archive/proactive-step-v1",
+    "state": "archived-verified"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "v1",
+      "path": "final/v1/film.mp4",
+      "sha256": "5086896ac5166375309bfec8adc964b4b53e717136015ad5f997e7cd160870e5",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 570,
+      "durationSeconds": 23.75,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v1/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "v2",
+      "path": "final/v2/film.mp4",
+      "sha256": "d13c6cd349ee80205e6252df671862506a289d41dd46348ccec572ee17311bd9",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 580,
+      "durationSeconds": 24.166666666666668,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v2/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "finishing-master",
+      "version": "v2-4k",
+      "path": "final/v2-4k/film.mp4",
+      "sha256": "0a6082a6e180e636cb90330563153c0e59c231c65cba8f8387d8510daaa2f52a",
+      "width": 2160,
+      "height": 3840,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 580,
+      "durationSeconds": 24.166666666666668,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v2-4k/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "v5",
+      "path": "final/v5/film.mp4",
+      "sha256": "a42d8ec5ac96a13133125c1b85a0593dccfea824e419acccf45499820f13100b",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 651,
+      "durationSeconds": 27.125,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v5/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "finishing-master",
+      "version": "v5-4k",
+      "path": "final/v5-4k/film.mp4",
+      "sha256": "7b159d7a7299120976419bd8b9cd1d3b78aa776ca619f7aa6bc7b9a969ba2a76",
+      "width": 2160,
+      "height": 3840,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 651,
+      "durationSeconds": 27.125,
+      "publishedMaster": true,
+      "deliveryRecordPath": "final/v5-4k/delivery.json",
+      "descriptionCopyPath": "final/v5-4k/description.txt"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "motion",
+        "provider": "Google Veo",
+        "model": "veo-3.1-generate-001"
+      },
+      {
+        "purpose": "images",
+        "provider": "Google",
+        "model": "gemini-3-pro-image"
+      },
+      {
+        "purpose": "sound",
+        "provider": "ElevenLabs"
+      }
+    ],
+    "credits": [
+      {
+        "role": "Concept development, shot planning, image and motion generation, editing and sound",
+        "harness": "Claude Code"
+      }
+    ]
+  },
+  "publication": {
+    "platform": "YouTube",
+    "url": "https://youtube.com/shorts/PU-nPnk0lRg",
+    "evidence": "public-page-verified",
+    "recordedDate": "2026-11-30",
+    "verifiedDate": "2026-11-30",
+    "platformPublicationDate": "2026-11-30",
+    "artifactVersion": "v5-4k"
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "v1",
+      "artifactSha256": "5086896ac5166375309bfec8adc964b4b53e717136015ad5f997e7cd160870e5",
+      "recordedDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "evidence": "Assembler verified full decode, 1080x1920, 570 frames at 24/1 fps and the source hashes. The mix report measured the soundtrack at -16.0 LUFS integrated, loudness range 4.0 LU, true peak -1.9 dBTP; the delivered AAC measured -16.0 LUFS with a sample peak of -2.0 dBFS. A forced-English transcript of the mix returned all four lines. Listening and artistic review are not claimed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v2",
+      "artifactSha256": "d13c6cd349ee80205e6252df671862506a289d41dd46348ccec572ee17311bd9",
+      "recordedDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "evidence": "Assembler verified full decode, 1080x1920, 580 frames at 24/1 fps and the source hashes. The mix report measured the soundtrack at -15.9 LUFS integrated, loudness range 3.4 LU, true peak -2.1 dBTP; the delivered AAC measured -16.0 LUFS with a sample peak of -2.2 dBFS. Each dubbed line measured 0 ms envelope lag against its guide performance, and a forced-English transcript of the mix returned all four lines. Listening and artistic review are not claimed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v2-4k",
+      "artifactSha256": "0a6082a6e180e636cb90330563153c0e59c231c65cba8f8387d8510daaa2f52a",
+      "recordedDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "evidence": "The finishing command verified full decode, 2160x3840, 580 frames at 24/1 fps, and that the audio packets and decoded PCM equal the v2 base. Counterparts are Real-ESRGAN 2x upscales of the four base sources (animevideov3-x2, CRF 16); in the wide, the small head region is a Lanczos enlargement of the approved 1080p composite. Boundary frames and full-resolution crops inspected. Listening and artistic review of the 4K file are not claimed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v5",
+      "artifactSha256": "a42d8ec5ac96a13133125c1b85a0593dccfea824e419acccf45499820f13100b",
+      "recordedDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "evidence": "Assembler verified full decode, 1080x1920, 651 frames at 24/1 fps and the source hashes. The mix report measured -15.9 LUFS integrated, loudness range 6.4 LU, true peak -2.1 dBTP. A forced-English transcript of the mix returned all six lines; the two re-voiced lines measured about 35 ms and 15 ms mean timing error against the original performances; speech levels across the six lines are within 0.6 dB. Listening and artistic review are not claimed by the agent.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v5-4k",
+      "artifactSha256": "7b159d7a7299120976419bd8b9cd1d3b78aa776ca619f7aa6bc7b9a969ba2a76",
+      "recordedDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "evidence": "The finishing command verified full decode, 2160x3840, 651 frames at 24/1 fps, and that the audio packets and decoded PCM equal the v5 base; the delivered file measured -16.0 LUFS. Counterparts: Real-ESRGAN 2x upscales (animevideov3-x2, CRF 16) of the takes, with the transitions rendered again at full size from the upscaled takes using the same mattes and flow. Boundary frames and full-resolution crops inspected. Listening and artistic review of the 4K file are not claimed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "publication",
+      "artifactVersion": "v5-4k",
+      "artifactSha256": "7b159d7a7299120976419bd8b9cd1d3b78aa776ca619f7aa6bc7b9a969ba2a76",
+      "recordedDate": "2026-11-30",
+      "eventDate": "2026-11-30",
+      "evidence": "The director supplied the published YouTube URL on 2026-11-30 after receiving the v5-4k master. The public page was fetched the same day: its title is the film's, its length is 27 seconds, its publication date is 2026-11-30, and its description equals the body of the director-edited description file. The local master hash identifies the delivered file, not the platform transcode.",
+      "outcome": "public-page-verified"
+    }
+  ],
+  "legacyPaths": [],
+  "descriptionPath": "briefs/proactive-step/description.md",
+  "descriptionSha256": "dd13ac36b55d05471de017c7fc472b5c491b5d57c18dd6dde97eb4fd15e89966",
+  "archive": {
+    "manifestPath": "data/workspace-archive/proactive-step-v1/workspace-archive-manifest.json",
+    "inventorySha256": "6e6d41e7b06769ad987a2177c180c1c9dfe052d98fd8ed16b868283d6efeaf11",
+    "verifiedDate": "2026-11-30"
+  }
+}

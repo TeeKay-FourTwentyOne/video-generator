@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_71fe835246e004e52f443c5913282c3b89381b4276d0fdb6cb065b09bd74189b",
+  "sha256": "71fe835246e004e52f443c5913282c3b89381b4276d0fdb6cb065b09bd74189b",
+  "bytes": 13473943,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "proactive-step"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Live news coverage of an outdoor press statement on a bright day, a very wide high view from a camera riser at the back of the lawn; the camera is locked off and does not move. Alone at the wooden lectern at the foot of the green hillside, the small figure of a woman with a short silver-grey bob in a navy blazer continues her statement, looking toward the camera, and says: \"And we will extend that delay if we are not satisfied with our progress.\" She speaks in a calm, warm, measured alto with a neutral American accent, unhurried and sincere, the practiced plain delivery of a corporate spokesperson, every word spoken clearly to the end of the sentence. Far up the hill behind her, beside the gravel track, the yellow excavator works steadily, lifting a bucket of earth and swinging it onto the pile, and the second excavator rolls slowly down the track. Everything else on the hillside stays exactly where it is: the rows of white stone markers, the orange-ribboned stakes, the string lines. Sound: her voice lightly amplified across the lawn, the low diesel engines of the excavators in the distance, birdsong. No music. No subtitles, captions or on-screen text of any kind. She is the only person; nobody enters the frame.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_9eb49f82d86ae09b9d77099b957ec822b8b50ffaf4660577cbfaabaa74a0fd22",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 3104718173,
+      "createdAt": "2026-11-30T20:44:56.482Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "62ce67b6655759a77b94c6c2a502882a9ea7491fe52ec01495640eb5cc1c9161",
+          "bytes": 1984858,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "fdb2c5949fa8a4717b3cec44524a805863911b4ff9d96b644a3549d7f91f35f7"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

@@ -2103,6 +2103,23 @@
       }
     },
     {
+      "id": "clip_0987a371d734a10216204cb2cd7300f69042901ed4e841567f0ca21bb39f9a56",
+      "metadata": "clips/clip_0987a371d734a10216204cb2cd7300f69042901ed4e841567f0ca21bb39f9a56.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_09a700c36de551757c10a518107d94f3cf494037584dbc76dc3bd1c8dd4b1d25",
       "metadata": "clips/clip_09a700c36de551757c10a518107d94f3cf494037584dbc76dc3bd1c8dd4b1d25.json",
       "labels": [
@@ -2153,6 +2170,23 @@
       "durationSeconds": 633.083333,
       "width": 960,
       "height": 540,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_0a6082a6e180e636cb90330563153c0e59c231c65cba8f8387d8510daaa2f52a",
+      "metadata": "clips/clip_0a6082a6e180e636cb90330563153c0e59c231c65cba8f8387d8510daaa2f52a.json",
+      "labels": [],
+      "kind": "delivery",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 24.166667,
+      "width": 2160,
+      "height": 3840,
       "hasPrompt": false,
       "uses": {
         "planned": 0,
@@ -5336,6 +5370,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_1c2acc767b7e777056eae732c5a28e65117a73881616bee80692f7127e07b783",
+      "metadata": "clips/clip_1c2acc767b7e777056eae732c5a28e65117a73881616bee80692f7127e07b783.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 4.75,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -16437,6 +16488,23 @@
       }
     },
     {
+      "id": "clip_5067b83e378d9210e72a34f2f0a186494fd3329ff79465fab756bb440910cd68",
+      "metadata": "clips/clip_5067b83e378d9210e72a34f2f0a186494fd3329ff79465fab756bb440910cd68.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_5076eccfef14ee75b3a19b0adf2060946bc16c5336282daad731966ce5700f86",
       "metadata": "clips/clip_5076eccfef14ee75b3a19b0adf2060946bc16c5336282daad731966ce5700f86.json",
       "labels": [
@@ -24177,6 +24245,23 @@
       }
     },
     {
+      "id": "clip_71fe835246e004e52f443c5913282c3b89381b4276d0fdb6cb065b09bd74189b",
+      "metadata": "clips/clip_71fe835246e004e52f443c5913282c3b89381b4276d0fdb6cb065b09bd74189b.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_721b453c08adbc72853e5866f0027caed6d7178cda00283ddc2798de489fdc67",
       "metadata": "clips/clip_721b453c08adbc72853e5866f0027caed6d7178cda00283ddc2798de489fdc67.json",
       "labels": [
@@ -26206,6 +26291,23 @@
       "width": 720,
       "height": 1280,
       "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_7b159d7a7299120976419bd8b9cd1d3b78aa776ca619f7aa6bc7b9a969ba2a76",
+      "metadata": "clips/clip_7b159d7a7299120976419bd8b9cd1d3b78aa776ca619f7aa6bc7b9a969ba2a76.json",
+      "labels": [],
+      "kind": "delivery",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 27.125,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
       "uses": {
         "planned": 0,
         "rendered": 0
@@ -28748,6 +28850,23 @@
       "width": 720,
       "height": 1280,
       "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_882c1281e24ae9885c7b38043b68e0a7b5c735e0ce5335801afa1d2dcb6a58d4",
+      "metadata": "clips/clip_882c1281e24ae9885c7b38043b68e0a7b5c735e0ce5335801afa1d2dcb6a58d4.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
       "uses": {
         "planned": 0,
         "rendered": 0
@@ -32046,6 +32165,23 @@
       }
     },
     {
+      "id": "clip_9898374830064db9fa775b88da2cda5726e5da346cefc78bd16aa9ac01c1f8e2",
+      "metadata": "clips/clip_9898374830064db9fa775b88da2cda5726e5da346cefc78bd16aa9ac01c1f8e2.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
+      }
+    },
+    {
       "id": "clip_98d3d3730bc88c58008667c28f25bd5dde0aa66a99ceaaf1e296469b057a29e6",
       "metadata": "clips/clip_98d3d3730bc88c58008667c28f25bd5dde0aa66a99ceaaf1e296469b057a29e6.json",
       "labels": [
@@ -33681,6 +33817,23 @@
       }
     },
     {
+      "id": "clip_a0a1fdc181f151ca6d898e6780ea3f7207eb8326e2342d0b75ad8d6600e0d89e",
+      "metadata": "clips/clip_a0a1fdc181f151ca6d898e6780ea3f7207eb8326e2342d0b75ad8d6600e0d89e.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 5.166667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
+      }
+    },
+    {
       "id": "clip_a0b23edf885ab0c07c4653b6fb5be777999ebeb215313a51832129bc5f5730fc",
       "metadata": "clips/clip_a0b23edf885ab0c07c4653b6fb5be777999ebeb215313a51832129bc5f5730fc.json",
       "labels": [
@@ -34038,6 +34191,23 @@
       }
     },
     {
+      "id": "clip_a20616201683ba072871d00cfbc7c099ebcc3120f6013ebef4b82428d94feb9d",
+      "metadata": "clips/clip_a20616201683ba072871d00cfbc7c099ebcc3120f6013ebef4b82428d94feb9d.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 8,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_a2157272ab0f3e257226e7512e5e47d150ee0febe8de9affbff1f8ba0050f37d",
       "metadata": "clips/clip_a2157272ab0f3e257226e7512e5e47d150ee0febe8de9affbff1f8ba0050f37d.json",
       "labels": [
@@ -34141,6 +34311,23 @@
       "width": 1280,
       "height": 720,
       "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_a345ec291e5e6a25b2ca9654e65b9cb769eb079545772d98d97ca5b0a6bd4cdd",
+      "metadata": "clips/clip_a345ec291e5e6a25b2ca9654e65b9cb769eb079545772d98d97ca5b0a6bd4cdd.json",
+      "labels": [],
+      "kind": "delivery",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 27.125,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
       "uses": {
         "planned": 0,
         "rendered": 0
@@ -34707,6 +34894,23 @@
       "uses": {
         "planned": 0,
         "rendered": 1
+      }
+    },
+    {
+      "id": "clip_a61c32cfa473b74836c99a7e6835f144fdde86caa0783cfb25dec75a0a648e62",
+      "metadata": "clips/clip_a61c32cfa473b74836c99a7e6835f144fdde86caa0783cfb25dec75a0a648e62.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 6,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -37748,6 +37952,23 @@
       }
     },
     {
+      "id": "clip_b71705ddafb7ff9234ad04ebf12e68077d91567155ce590a308114fdeda975a6",
+      "metadata": "clips/clip_b71705ddafb7ff9234ad04ebf12e68077d91567155ce590a308114fdeda975a6.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 9.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_b7546f5c35e5904d2a2e755e46d7c820ff89449a6f26f019ee20c1dc02b1ee2e",
       "metadata": "clips/clip_b7546f5c35e5904d2a2e755e46d7c820ff89449a6f26f019ee20c1dc02b1ee2e.json",
       "labels": [
@@ -39298,6 +39519,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_bd64e4c1fbc24bd1df7e80cb1ac783c7a9b4212f6f9d17cbfc8dde36f28144f5",
+      "metadata": "clips/clip_bd64e4c1fbc24bd1df7e80cb1ac783c7a9b4212f6f9d17cbfc8dde36f28144f5.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -42109,6 +42347,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_c92a7673ca77d01fc5e56c5c9f39a19cf56a8ebc988ab3590c0ab80a8da91734",
+      "metadata": "clips/clip_c92a7673ca77d01fc5e56c5c9f39a19cf56a8ebc988ab3590c0ab80a8da91734.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 3.875,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -45253,6 +45508,23 @@
       }
     },
     {
+      "id": "clip_d9beb732fb68bf77b6b5b855d7852e6871e4cda2ddc40db91760d21eb584bc45",
+      "metadata": "clips/clip_d9beb732fb68bf77b6b5b855d7852e6871e4cda2ddc40db91760d21eb584bc45.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 3.25,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_d9bfbb56b5e89b7632757d29e27ef0746b53c709f71e6664a455a632a0df5775",
       "metadata": "clips/clip_d9bfbb56b5e89b7632757d29e27ef0746b53c709f71e6664a455a632a0df5775.json",
       "labels": [
@@ -45802,6 +46074,23 @@
       }
     },
     {
+      "id": "clip_dcce495df6e0aa25e089a6eaaffdddfc68474e797c0216ce23f93b4ab70ea12d",
+      "metadata": "clips/clip_dcce495df6e0aa25e089a6eaaffdddfc68474e797c0216ce23f93b4ab70ea12d.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 3.25,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
+      }
+    },
+    {
       "id": "clip_dcd45eba279674133876e23796fc1a55cc2c55549283eeec04acdb2f031cf843",
       "metadata": "clips/clip_dcd45eba279674133876e23796fc1a55cc2c55549283eeec04acdb2f031cf843.json",
       "labels": [
@@ -46196,6 +46485,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_df84c0fc4d078ea8e7844bd3ee2d9cb6e565df1ec6c70c7fe3a7f46c0e37d7f4",
+      "metadata": "clips/clip_df84c0fc4d078ea8e7844bd3ee2d9cb6e565df1ec6c70c7fe3a7f46c0e37d7f4.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 5.166667,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -50498,6 +50804,23 @@
       }
     },
     {
+      "id": "clip_f43f15c9ac85b48f2d6045345e937bbb55662e249de7374f699db23c95d8b2a6",
+      "metadata": "clips/clip_f43f15c9ac85b48f2d6045345e937bbb55662e249de7374f699db23c95d8b2a6.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 3.875,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
+      }
+    },
+    {
       "id": "clip_f45d64b1fab033c59cf416b62d21f6f3130543acc06cbec42e0bf1ac300a3471",
       "metadata": "clips/clip_f45d64b1fab033c59cf416b62d21f6f3130543acc06cbec42e0bf1ac300a3471.json",
       "labels": [
@@ -51294,6 +51617,23 @@
       "width": 1080,
       "height": 1920,
       "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_f9014e5b7225788a9a1156dc509b4019b0cc00df547a33ae3dac60ccd93fb601",
+      "metadata": "clips/clip_f9014e5b7225788a9a1156dc509b4019b0cc00df547a33ae3dac60ccd93fb601.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
       "uses": {
         "planned": 0,
         "rendered": 0
@@ -52457,6 +52797,23 @@
       }
     },
     {
+      "id": "clip_fde73537123d918d3e9121dd6e552f190a94e1a7b0f8226bece33fcd676a3e25",
+      "metadata": "clips/clip_fde73537123d918d3e9121dd6e552f190a94e1a7b0f8226bece33fcd676a3e25.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 8,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_fded829d9f17d3b72699477c85b0d760e11bb6538d6c1e2f2d7e95309a50ea8b",
       "metadata": "clips/clip_fded829d9f17d3b72699477c85b0d760e11bb6538d6c1e2f2d7e95309a50ea8b.json",
       "labels": [
@@ -52699,6 +53056,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_ff11ec4561dbae77ea8a7af31771ce72192c27001e76e732ac2e36cef26d11d3",
+      "metadata": "clips/clip_ff11ec4561dbae77ea8a7af31771ce72192c27001e76e732ac2e36cef26d11d3.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "proactive-step"
+      ],
+      "durationSeconds": 9.5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
