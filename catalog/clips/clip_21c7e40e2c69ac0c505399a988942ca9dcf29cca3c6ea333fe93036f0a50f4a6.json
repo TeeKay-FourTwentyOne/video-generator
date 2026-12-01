@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_21c7e40e2c69ac0c505399a988942ca9dcf29cca3c6ea333fe93036f0a50f4a6",
+  "sha256": "21c7e40e2c69ac0c505399a988942ca9dcf29cca3c6ea333fe93036f0a50f4a6",
+  "bytes": 5070854,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "as-is"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Present-day cheap local television commercial, photorealistic ordinary video, saturated color, flat clear exposure, deep focus. Vertical 9:16. The camera is absolutely locked on a tripod: no pan, tilt, dolly, shake, push or zoom. Normal-speed real human motion. Preserve the exact anchor composition, architecture, glass edges, lighting and props. Do not add paper, text, captions, subtitles, logos, labels or watermarks. No score or music. Eight seconds, continuous shot, no cut or fade. Outside a hospital nursery looking through the existing broad sheet of glass. Swaddled newborns sleep safely in their clear bassinets, their small bodies covered with blankets and caps. An adult nurse at the rear makes one small ordinary adjustment to bedding and then settles; no baby is lifted. Very slight breathing only. Preserve the purple-and-white plastic flower lei draped on the near bassinet rail. Nobody acknowledges the camera. Keep the foreground glass clear and empty, with no paper. Sound: a very quiet ordinary hospital ventilation bed, no speech, no crying.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_7b6c85af0b963f5d627b3fa723dcec311fa7e73d1fc11c876917125f8595fc0d",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1400156425,
+      "createdAt": "2026-11-30T18:58:41.603Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "70a064db12e0104e3108d445ea06b2b077518298b665b0481e93b1ce6d62d23f",
+          "bytes": 1367781,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "0820efa2bdf7efc160c50112380163ebbe7033a5339cfe2acb4c32f7bc146323"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

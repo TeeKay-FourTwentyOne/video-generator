@@ -207,7 +207,10 @@ The same `complete-mix` class accepts versioned `edit/mix-vN`,
 `edit/mix-master-vN` and corresponding files directly under `audio/`, including
 suffixes such as `-fixed`, with those audio
 extensions and an exact reviewed hash. Names containing a `stem` component remain
-protected. Inspect the mixer recipe before classifying a file as a complete mix.
+protected. It also accepts the exact `audio/mix-vN/complete` filename with those
+audio extensions, an explicit `complete-mix` class and a reviewed hash; neighboring
+voice, music, effects and ambience files remain protected. Inspect the mixer
+recipe before classifying a file as a complete mix.
 Original/source paths, per-shot stems, metadata and other locations remain
 protected. These classes are review assertions, not permission to select every
 file in a directory: retain reusable shot/title assets and inspect dependencies.

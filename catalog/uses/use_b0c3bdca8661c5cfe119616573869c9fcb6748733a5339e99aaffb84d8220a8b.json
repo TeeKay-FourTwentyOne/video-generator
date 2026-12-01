@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_afd451ad6be97852a9491612d28225a4af099126ef3b86f703ee96df150e8c13",
+  "projectId": "as-is",
+  "editVersion": "finish/v4-4k-underlying",
+  "segmentIndex": 2,
+  "shotId": "W2",
+  "status": "rendered",
+  "evidence": "saved-frame-edit",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 174,
+    "fps": 24
+  },
+  "timelineStartFrame": 395,
+  "outputSha256": "781fdadf39cb2cfffa7c4cece0cf0b294ca7f5dc659436bf39fc896898d3630d",
+  "schemaVersion": 1,
+  "id": "use_b0c3bdca8661c5cfe119616573869c9fcb6748733a5339e99aaffb84d8220a8b"
+}

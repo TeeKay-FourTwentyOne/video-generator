@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_d4d7c396e3a1c12c7e3024660a0b4cfae145b941916f1bea25faecbf2d71deca",
+  "sha256": "d4d7c396e3a1c12c7e3024660a0b4cfae145b941916f1bea25faecbf2d71deca",
+  "bytes": 24124795,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 6.433333,
+    "width": 2160,
+    "height": 3840,
+    "frameRate": "30/1",
+    "frameCount": 193,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [],
+  "collections": [
+    "as-is"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

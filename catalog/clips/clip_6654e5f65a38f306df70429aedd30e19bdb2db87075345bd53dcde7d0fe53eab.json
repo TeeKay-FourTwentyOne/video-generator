@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_6654e5f65a38f306df70429aedd30e19bdb2db87075345bd53dcde7d0fe53eab",
+  "sha256": "6654e5f65a38f306df70429aedd30e19bdb2db87075345bd53dcde7d0fe53eab",
+  "bytes": 19506639,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "as-is"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Present-day inexpensive local TV car advertisement, photorealistic ordinary sharp video, flat bright noon light, saturated color, no cinematic grade. Locked tripod, preserve exact first-frame camera, composition, all car and glass positions, costume and identity. Eight-second continuous take in portrait 9:16. Normal-speed movement and speech. No camera movement, cuts, zoom, subtitles, titles, logos, music, or added writing. The exact man from the anchor is a heavyset man in his late fifties with thick silver hair combed straight back, a deep tan, a wide fixed smile with large white teeth, a mustard-yellow sport coat over a red Hawaiian shirt with white hibiscus flowers, and a purple-and-white plastic flower lei around his neck. The foreground silver car stays closed and absolutely still, all its glass remains clear and empty. Voice direction: American male, late fifties, Midwestern, brassy, fast, slightly hoarse and audibly smiling, an entirely sincere small-town car dealer. No irony, sadness, knowing pause, sinister coloring or singing. Speak the exact words with synchronized natural lips and animated but bounded open-hand selling gestures. Start speaking immediately at 0.2 seconds and finish the complete fast sales pitch by 5.7 seconds. Exact dialogue: \"Aloha, folks! Dwight Bissell, Exit Twelve Motor Plaza, and it's Hawaiian Week! Come see what's on the lot!\" He keeps smiling into the lens after speaking, no additional words. Keep his head and body planted. Audio is his close clear voice plus very low ordinary outdoor lot air, no music.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_6f15d62b37ef2f13c45a43fb196cd457a2fd21e3d63a385a6025cbfd0d9c1991",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 544940802,
+      "createdAt": "2026-11-30T19:02:24.690Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "3773eed868797282f9610b1775bde5b159583e07253c62cf28c28b7b579584cc",
+          "bytes": 1757595,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "dabf4b8c32b0c5298175e88ac127a5deceb71ced37b49b479cea3045e9fc722f"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

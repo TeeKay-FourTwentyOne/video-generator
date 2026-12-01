@@ -13,7 +13,7 @@ async function fixture(t) {
   t.after(() => fs.rm(repo, { recursive: true, force: true }));
   const source = path.join(repo, 'data/workspace/example-v1');
   const root = path.join(repo, 'data/workspace-archive/example-v1');
-  for (const dir of ['final/v1', 'final/v2-4k', 'sources', 'edit', 'refs', 'renders/cache', 'qa', 'audio']) await fs.mkdir(path.join(source, dir), { recursive: true });
+  for (const dir of ['final/v1', 'final/v2-4k', 'sources', 'edit', 'refs', 'renders/cache', 'qa', 'audio', 'audio/mix-v3']) await fs.mkdir(path.join(source, dir), { recursive: true });
   const master = path.join(source, 'final/v2-4k/film.mp4');
   const r = spawnSync('ffmpeg', ['-v', 'error', '-f', 'lavfi', '-i', 'color=black:s=2160x3840:r=24',
     '-frames:v', '1', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', master]);
@@ -28,7 +28,9 @@ async function fixture(t) {
     'audio/mix-master-v1.wav', 'audio/mix-master-v1.premaster.wav', 'audio/mix-stem.wav',
     'audio/V1-stem.wav', 'audio/mix-v1.wav', 'audio/mix-v2-fixed.wav', 'audio/mix-v1-stem.wav',
     'edit/mix-v1.wav', 'edit/mix-master-v2-fixed.wav', 'edit/mix-stem.wav',
-    'edit/mix-master-v1-stem.wav', 'renders/source.mp4']) await fs.writeFile(path.join(source, file), `fixture ${file}`);
+    'edit/mix-master-v1-stem.wav', 'renders/source.mp4', 'audio/mix-v3/complete.wav',
+    'audio/mix-v3/music.wav', 'audio/mix-v3/voice.wav', 'audio/mix-v3/effects.wav',
+    'audio/mix-v3/ambience.wav', 'audio/mix-v3/complete-stem.wav']) await fs.writeFile(path.join(source, file), `fixture ${file}`);
   const sha256 = createHash('sha256').update(await fs.readFile(master)).digest('hex');
   await archiveWorkspace(repo, 'example-v1');
   const selection = { schemaVersion: 1, slug: 'example-v1', master: { path: 'final/v2-4k/film.mp4', sha256 },
@@ -111,6 +113,30 @@ test('custom derivative review cannot omit hashes or authorize source, stem or m
     { ...item, path: 'audio/mix-master-v1.wav', derivativeClass: 'complete-mix', sha256: undefined },
     { ...item, path: 'audio/mix-master-v1.wav', derivativeClass: 'complete-mix', sha256: 'a'.repeat(64) }])
     await assert.rejects(planRetention(repo, { ...selection, remove: [bad] }));
+});
+
+test('nested complete mixes require exact review and leave adjacent stems intact', async t => {
+  const { repo, root, selection, receipt } = await fixture(t);
+  const file = 'audio/mix-v3/complete.wav';
+  const sha256 = createHash('sha256').update(await fs.readFile(path.join(root, file))).digest('hex');
+  const item = { path: file, sha256, derivativeClass: 'complete-mix', reason: 'Reviewed complete mix; source stems and recipe retained' };
+  for (const bad of [{ ...item, sha256: undefined }, { ...item, sha256: 'a'.repeat(64) },
+    { ...item, derivativeClass: undefined }, { ...item, path: 'audio/mix-v3/complete-stem.wav' }])
+    await assert.rejects(planRetention(repo, { ...selection, remove: [bad] }));
+  const protectedFiles = ['music.wav', 'voice.wav', 'effects.wav', 'ambience.wav', 'complete-stem.wav'];
+  const before = new Map();
+  for (const name of protectedFiles) {
+    const stem = `audio/mix-v3/${name}`, bytes = await fs.readFile(path.join(root, stem));
+    before.set(stem, bytes);
+    await assert.rejects(planRetention(repo, { ...selection, remove: [{ ...item, path: stem,
+      sha256: createHash('sha256').update(bytes).digest('hex') }] }), /protected removal path/);
+  }
+  const plan = await planRetention(repo, { ...selection, remove: [item] });
+  await applyRetention(repo, plan, receipt);
+  assert.equal((await purgeRetention(repo, receipt)).removedFiles, 1);
+  await assert.rejects(fs.stat(path.join(root, file)), { code: 'ENOENT' });
+  for (const [stem, bytes] of before) assert.deepEqual(await fs.readFile(path.join(root, stem)), bytes);
+  assert.equal((await verifyArchive(repo, selection.slug)).verified, true);
 });
 
 test('stale or changed plans, unsafe receipt paths and archive locks fail before removal', async t => {

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_afd451ad6be97852a9491612d28225a4af099126ef3b86f703ee96df150e8c13",
+  "sha256": "afd451ad6be97852a9491612d28225a4af099126ef3b86f703ee96df150e8c13",
+  "bytes": 3339228,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "as-is"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Present-day cheap local television commercial, photorealistic ordinary video, saturated color, flat clear exposure, deep focus. Vertical 9:16. The camera is absolutely locked on a tripod: no pan, tilt, dolly, shake, push or zoom. Normal-speed real human motion. Preserve the exact anchor composition, architecture, glass edges, lighting and props. Do not add paper, text, captions, subtitles, logos, labels or watermarks. No score or music. Eight seconds, continuous shot, no cut or fade. View through the closed glazed chapel door down the aisle to the bride and groom. They remain facing each other, hands gently held, both wearing the exact purple-and-white plastic flower leis. Tiny natural posture changes and a quiet exchanged smile during their vows; officiant remains behind them, guests sit facing forward. Nobody looks toward the camera. The foreground glass and frame remain motionless and empty. Sound: only very low room air, indistinct distant room presence, no intelligible words or music.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_bdbac841d2aa12b570c010a0f3fede654fc3e48ec9588f6c21c8a1b1c36f5ccf",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 3609811543,
+      "createdAt": "2026-11-30T18:59:22.537Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "a66d036c03d7354f6259be30a9fe56711b0c458790a24bec7726655306f2349e",
+          "bytes": 1233539,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "abc4d12feb400acdde99c33a965d54354a6a4bfc51dc58d902de8ba9a866cddb"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

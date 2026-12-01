@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "projectId": "as-is",
+  "title": "As Is",
+  "updated": "2026-11-30",
+  "format": "4K portrait · 2160 × 3840 · 9:16 · 34.37 seconds · 30 fps",
+  "phase": "published",
+  "logline": "A Hawaiian Week car dealer sells a nursery, a wedding and a troubled household as inventory. Quick legal disclaimers undercut each promise; only the hearse gets lifetime coverage.",
+  "overall": "As Is is published on YouTube. The final 4K master retains the four legal subtitles, animated closing graphics and cleaned soundtrack.",
+  "next": "Published release. Future revisions start from a restored copy of the archived project.",
+  "statuses": {
+    "planned": {
+      "label": "Planned",
+      "tone": "muted",
+      "description": "Written and planned; no material generated for this beat."
+    },
+    "anchored": {
+      "label": "Anchor ready",
+      "tone": "active",
+      "description": "The first frame exists and passed its frame checks."
+    },
+    "generating": {
+      "label": "Generating",
+      "tone": "active",
+      "description": "A provider request is in flight or being polled."
+    },
+    "review": {
+      "label": "Needs review",
+      "tone": "attention",
+      "description": "Material exists and waits for a creative decision."
+    },
+    "revision": {
+      "label": "Revision needed",
+      "tone": "bad",
+      "description": "A specific change was asked for and is not made yet."
+    },
+    "accepted": {
+      "label": "In the cut",
+      "tone": "good",
+      "description": "Accepted by the agent and placed in the edit; not yet approved by the director."
+    },
+    "hold": {
+      "label": "On hold",
+      "tone": "bad",
+      "description": "A decision or authorization blocks the next step."
+    },
+    "dropped": {
+      "label": "Dropped",
+      "tone": "muted",
+      "description": "Cut from the film by decision."
+    },
+    "approved": {
+      "label": "Approved",
+      "tone": "good",
+      "description": "Explicitly approved by the director."
+    }
+  },
+  "scenes": [
+    {
+      "id": "identity",
+      "number": "P0",
+      "title": "Dwight Bissell",
+      "status": "approved",
+      "summary": "A sincere local pitchman: mustard sport coat, red hibiscus shirt, silver hair, plastic lei.",
+      "segments": [
+        {
+          "id": "p0",
+          "title": "P0 Face, three-quarter view and full figure",
+          "status": "approved",
+          "detail": "Director approved the identity and wardrobe with the anchor batch. The moving edit remains a separate review.",
+          "image": "refs/P0-a1.png"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "number": "O",
+      "title": "Hawaiian Week",
+      "status": "accepted",
+      "summary": "0.00–6.73 s. The complete introduction at native speed; no paper or added stabilization.",
+      "segments": [
+        {
+          "id": "p1",
+          "title": "P1 Approved opening look; paper omitted in the current edit.",
+          "status": "accepted",
+          "image": "qa/render-v2/O-0030.png",
+          "detail": "Original anchor direction approved by the director. Current moving edit is shown above; historical paper studies are retained separately."
+        },
+        {
+          "id": "beat",
+          "title": "O Welcome and supers over the clean native lot shot.",
+          "status": "accepted",
+          "detail": "Original Veo speech is restored at its exact native timing. The earlier ElevenLabs conversion is retained only in v1.",
+          "image": "final/v2/shot-1.jpg"
+        }
+      ],
+      "next": "Released in v4-4k; the prior review notes remain as production history.",
+      "image": "final/v2/shot-1.jpg"
+    },
+    {
+      "id": "nursery",
+      "number": "W1",
+      "title": "Brand new",
+      "status": "accepted",
+      "summary": "6.73–13.17 s. Newborns and lei fill the frame; the AS IS disclaimer follows the sales promise.",
+      "segments": [
+        {
+          "id": "p3",
+          "title": "P3 Sleeping swaddled newborns; nurse behind; lei outside the near bassinet rail.",
+          "status": "approved",
+          "image": "review/P3-anchor-v1.png",
+          "detail": "Original anchor direction approved by the director. Current moving edit is shown above; historical paper studies are retained separately."
+        },
+        {
+          "id": "beat",
+          "title": "W1 Brand new, then the no-warranty disclaimer.",
+          "status": "accepted",
+          "detail": "A fixed closer crop excludes the nurse gaze. The cut follows the short legal read by about a quarter-second. V4 adds the complete spoken disclaimer in white legal-style text on a subtle dark backing, held from the legal voice onset through the cut, safely raised above the bottom.",
+          "image": "qa/subtitles-v4/W1-preview.png"
+        }
+      ],
+      "next": "Released in v4-4k; the prior review notes remain as production history.",
+      "image": "qa/subtitles-v4/W1-preview.png"
+    },
+    {
+      "id": "wedding",
+      "number": "W2",
+      "title": "You have my word",
+      "status": "accepted",
+      "summary": "13.17–20.40 s. The wedding stays visible as the promise is undercut by the legal voice.",
+      "segments": [
+        {
+          "id": "p4",
+          "title": "P4 Bride and groom face each other, each with a lei; guests seen from behind.",
+          "status": "approved",
+          "image": "review/P4-anchor-v1.png",
+          "detail": "Original anchor direction approved by the director. Current moving edit is shown above; historical paper studies are retained separately."
+        },
+        {
+          "id": "beat",
+          "title": "W2 Spoken promises are difficult to enforce.",
+          "status": "accepted",
+          "image": "qa/subtitles-v4/W2-preview.png",
+          "detail": "The full short notice is spoken; no text insert, year or paper remains. Cut shortly after the legal voice. V4 adds the complete spoken disclaimer in white legal-style text on a subtle dark backing, held from the legal voice onset through the cut, safely raised above the bottom."
+        }
+      ],
+      "next": "Released in v4-4k; the prior review notes remain as production history.",
+      "image": "qa/subtitles-v4/W2-preview.png"
+    },
+    {
+      "id": "kitchen",
+      "number": "W3",
+      "title": "Quietest ride",
+      "status": "accepted",
+      "summary": "20.40–25.40 s. The couple argues inaudibly; repairs become the buyer’s responsibility.",
+      "segments": [
+        {
+          "id": "p5",
+          "title": "P5 Separate bodies, empty hands, no contact; lei on cabinet knob.",
+          "status": "approved",
+          "image": "review/P5-anchor-v1.png",
+          "detail": "Original anchor direction approved by the director. Current moving edit is shown above; historical paper studies are retained separately."
+        },
+        {
+          "id": "beat",
+          "title": "W3 You will pay all costs for any repairs.",
+          "status": "accepted",
+          "detail": "Agent-proposed legal wording follows the sales line. Native motion, no paper or digital camera move. V4 adds the complete spoken disclaimer in white legal-style text on a subtle dark backing, held from the legal voice onset through the cut, safely raised above the bottom.",
+          "image": "qa/subtitles-v4/W3-preview.png"
+        }
+      ],
+      "next": "Released in v4-4k; the prior review notes remain as production history.",
+      "image": "qa/subtitles-v4/W3-preview.png"
+    },
+    {
+      "id": "dayroom",
+      "number": "W4",
+      "title": "Plenty of life",
+      "status": "dropped",
+      "summary": "Cut entirely by the director for pacing. Anchor retained; no motion generation.",
+      "segments": [
+        {
+          "id": "p6",
+          "title": "P6 Pale blue cardigan, folded hands, lei; gaze passes the camera.",
+          "status": "dropped",
+          "image": "review/P6-anchor-v1.png",
+          "detail": "Reflected tripod removed. Neutral woman, folded hands and lei retained. Review composite marks AS IS and 1938."
+        },
+        {
+          "id": "beat",
+          "title": "W4 Snap to AS IS and 1938. No added pathos.",
+          "status": "dropped"
+        }
+      ],
+      "next": "Retain the still as an unused alternative."
+    },
+    {
+      "id": "hearse",
+      "number": "H",
+      "title": "The guarantee",
+      "status": "accepted",
+      "summary": "25.40–28.10 s. One breath, then full warranty and lifetime coverage over the casket.",
+      "segments": [
+        {
+          "id": "p7",
+          "title": "P7 Casket and real white flowers; current edit has no paper.",
+          "status": "approved",
+          "image": "review/P7-anchor-v1.png",
+          "detail": "Original anchor direction approved by the director. Current moving edit is shown above; historical paper studies are retained separately."
+        },
+        {
+          "id": "beat",
+          "title": "H Full warranty. Lifetime coverage.",
+          "status": "accepted",
+          "image": "qa/subtitles-v4/H-preview.png",
+          "detail": "Agent-proposed brief legal punchline. Cheerful music keeps going; no dramatic sting. V4 adds the complete spoken disclaimer in white legal-style text on a subtle dark backing, held from the legal voice onset through the cut, safely raised above the bottom."
+        }
+      ],
+      "next": "Released in v4-4k; the prior review notes remain as production history.",
+      "image": "qa/subtitles-v4/H-preview.png"
+    },
+    {
+      "id": "close",
+      "number": "C",
+      "title": "Everything must go",
+      "status": "accepted",
+      "summary": "28.10–34.17 s. Dwight approaches in his original voice while three distinct commercial graphics bounce into place.",
+      "segments": [
+        {
+          "id": "p2",
+          "title": "P2 Same Dwight full figure, arms raised; both inflatable palms visible.",
+          "status": "approved",
+          "image": "refs/P2-a2.png",
+          "detail": "Original anchor direction approved by the director. Current moving edit is shown above; historical paper studies are retained separately."
+        },
+        {
+          "id": "beat",
+          "title": "C Sale burst, Sunday ribbon and phone badge.",
+          "status": "accepted",
+          "detail": "A yellow starburst springs open at 0 s; a red folded ribbon slides in at 1 s; a cream contact badge bounces up at 2 s. Small continuing tilt and bob keep the cheesy commercial energy. Native picture and sound are unchanged. V4 fades only the native audio tail from 5.40 to 5.50 seconds after the word Aloha; the song continues unchanged.",
+          "image": "qa/graphics-v3/C-0100.png"
+        }
+      ],
+      "next": "Released in v4-4k; the prior review notes remain as production history.",
+      "image": "qa/graphics-v3/C-0100.png"
+    },
+    {
+      "id": "fine-print",
+      "number": "F",
+      "title": "Closing legal block removed",
+      "status": "dropped",
+      "summary": "The five-second freeze and legal recital are removed. Six black frames close the current cut.",
+      "segments": [
+        {
+          "id": "freeze",
+          "title": "F Freeze the exact final composed frame of C.",
+          "status": "dropped",
+          "detail": "Removed by the director’s paper-free revision. The legal contradictions now occur within W1, W2, W3 and H."
+        },
+        {
+          "id": "beat",
+          "title": "F A separate flat voice reads the exact form passages. Last six frames are black and silent.",
+          "status": "dropped",
+          "detail": "Removed by the director’s paper-free revision. The legal contradictions now occur within W1, W2, W3 and H."
+        }
+      ],
+      "next": "No final legal voiceover."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "anchor-review",
+      "title": "Review the eight anchor images",
+      "status": "decided",
+      "detail": "Director: Looks excellent. Still direction approved; W4 subsequently cut entirely for pacing."
+    },
+    {
+      "id": "paper-treatment",
+      "title": "Paper remains blank in generated anchors",
+      "status": "decided",
+      "detail": "The supplied spine requires the actual FTC form to be composited locally. All image-generation sheets stay blank."
+    },
+    {
+      "id": "form-source",
+      "title": "Finish the official form plate",
+      "status": "decided",
+      "detail": "Agent verified the unchanged current official CFR raster against the current FTC form text. Full-resolution inspection confirms VEHICLE MAKE; the earlier label discrepancy was a reading error. Use that authentic print with local blue blank-field fills. Local clean FTC download remains unavailable; provenance records the actual CFR source."
+    },
+    {
+      "id": "fixed-paper-geometry",
+      "title": "Use exact local paper placement",
+      "status": "decided",
+      "detail": "Agent inspection found inconsistent paper position in P1 and P3 despite coordinate directions. Use the supplied spine’s clean-plate and local-paper fallback to lock the sheet across every window. Original attempts are retained."
+    },
+    {
+      "id": "notice-readability",
+      "title": "Notice framing and phone readability",
+      "status": "decided",
+      "detail": "Superseded by the director’s removal of all paper and printed notices. The notice is now spoken in W2."
+    },
+    {
+      "id": "director-generation-approval",
+      "title": "W4 removed; full review edit authorized",
+      "status": "decided",
+      "detail": "Director: Looks excellent. Let's cut W4 entirely for pacing. Otherwise, ready for you to begin generation. Complete a full edit for review using your discretion. The revised duration is 45 seconds; W4 and L4 are omitted."
+    },
+    {
+      "id": "music-provider",
+      "title": "Use ElevenLabs for music",
+      "status": "decided",
+      "detail": "Director: Use ElevenLabs music. Original exotica direction retained."
+    },
+    {
+      "id": "native-edit-review-v1",
+      "title": "Review the complete native edit",
+      "status": "decided",
+      "detail": "Director reviewed v1 and requested faster Hawaiian music, no paper, native-voice clarification and scene-level quick legal voiceovers."
+    },
+    {
+      "id": "paper-free-revision",
+      "title": "Remove the paper; move its contradiction into quick voiceover",
+      "status": "decided",
+      "detail": "Director: remove the paper entirely, remove the F legal recital, use short scene-specific legal reads, and cut about a quarter-second after each. Faster ukulele-led music requested. Agent restores native Veo on-camera speech."
+    },
+    {
+      "id": "native-edit-review-v2",
+      "title": "Review the revised cut",
+      "status": "decided",
+      "detail": "Director: Very nice. Requested only more animated C overlays with distinct shapes. The v2 picture outside C, soundtrack and timing are preserved in v3."
+    },
+    {
+      "id": "closing-graphics-motion",
+      "title": "Animate C’s commercial graphics",
+      "status": "decided",
+      "detail": "Director requested pop-up motion, a little movement and different shapes, like a cheesy car commercial. The titles are overlays; the generated footage is clean."
+    },
+    {
+      "id": "native-edit-review-v3",
+      "title": "Review the animated closing graphics",
+      "status": "decided",
+      "detail": "Director: Very nice. Requested four lower-third legal subtitles and removal of the native C tail after Aloha. Animated C graphics are retained unchanged."
+    },
+    {
+      "id": "disclaimer-subtitles-and-c-tail",
+      "title": "Add legal subtitles and clean the closing audio",
+      "status": "decided",
+      "detail": "Director requested legal-commercial-style subtitles safely above the bottom, and removal of the native tuba-like tail after Aloha around C source 5.500 s while preserving music."
+    },
+    {
+      "id": "native-edit-review-v4",
+      "title": "Review subtitles and cleaned closing audio",
+      "status": "decided",
+      "detail": "Director requested a 4K upscale of the current v4 cut. Finishing is authorized; real-time listening and publication are not inferred."
+    },
+    {
+      "id": "4k-finishing",
+      "title": "Upscale the current cut to 4K",
+      "status": "decided",
+      "detail": "Director: 4k upscale please. Finish v4 at 2160 × 3840 with the same frames, graphics and soundtrack."
+    },
+    {
+      "id": "4k-master-review",
+      "title": "Review the 4K master",
+      "status": "decided",
+      "detail": "Director confirmed publication after receiving v4-4k. The public page is verified; no separate real-time listening event is inferred."
+    },
+    {
+      "id": "publication-and-closeout",
+      "title": "Published; complete post-publication closeout",
+      "status": "decided",
+      "detail": "Director supplied https://youtube.com/shorts/RxI4UR401Xs and requested the complete post-publication process. Public page title, runtime, date and final edited description were recovered."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-11-30",
+      "text": "Preserved the supplied spine, created the canonical brief, established the private production ledger and planned P0–P7. No motion or audio generated."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "P0 character reference generated and visually inspected; identity and wardrobe are suitable to carry into the lot auditions. Director review remains open."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Inspected P1 and P3–P7. All scene subjects are present; paper registration is inconsistent. Began targeted clean plates for an exact shared local paper layer; retaining every first attempt."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Completed and inspected the still audition batch, five exact-position paper composites, the wider closing pose and two form-framing studies. Opening window placement remains a specific revision before motion. A rejected rate-limited request was retained with its rejection evidence. All originals and variants preserved."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Director approved the still direction, cut W4 entirely for pacing and authorized generation through the full review edit."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Opening reframed locally to fit the paper inside actual glass. Official form print and exact legal passages verified; earlier vehicle-label misread corrected. Window motion generation began."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "All six motion takes returned. Director approved ElevenLabs music. Source inspection and local 45-second edit assembly are underway."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Completed the 45-second native edit, with W4 removed, official print composites, frame-addressed graphics, converted native dialogue, original ElevenLabs music and the final legal read. Inspected assembled joins and retained frame/context evidence; full real-time listening is not asserted."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Director requested a paper-free, faster revision with legal interruptions at the scene level. The first cut remains available while the shorter edit is prepared."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Completed the paper-free 34.37-second v2. Restored native O/C speech, added faster original music and four dry legal lines, removed the F legal block, and trimmed each window to roughly a quarter-second after its read. Source voice, frame timing, joins and audio levels checked; real-time listening is not asserted."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Director liked v2 and requested animated closing graphics with distinct shapes. Local overlay revision started; native picture timing and soundtrack stay fixed."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Completed C’s local graphic animation in v3. Inspected all changed frames, entrances, settles and adjoining cuts. Verified exact picture identity outside C and exact soundtrack identity with v2. Real-time playback and listening are not asserted."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Director liked v3 and requested four legal subtitles plus a C native-audio tail cleanup. Local revision started with timing, graphics and music preserved."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Completed v4 with all four disclaimer subtitles held from their voice onset to each cut. Applied a short fade to C’s native-audio tail only. Subtitle layout, affected joins, source timing, protected picture and mix preservation checked; real-time listening is not asserted."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Director authorized the 4K upscale. Preparing local counterparts from the exact v4 sources; the cleaned soundtrack will be copied unchanged."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Completed the requested local 4K finish. Full decode, all frame timestamps, original source ranges, BT.709 tags and exact audio packet/PCM identity verified. Finishing joins and full-resolution typography inspected; earlier versions retained."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Director confirmed publication and requested closeout. Recovered and preserved the exact published description and credits; identified v4-4k as the released master."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "All 33 project clips completed required analysis and their private backup was verified. Selected the final 4K master for local retention; exact superseded renders and complete mixes selected for cleanup. Original sources and prepared counterparts remain restorable."
+    }
+  ],
+  "drafts": [
+    {
+      "version": "v1",
+      "date": "2026-11-30",
+      "title": "Full edit for review",
+      "film": "final/v1/film.mp4",
+      "poster": "qa/render-v2/O-0200.png",
+      "fps": 30,
+      "frames": 1350,
+      "width": 1080,
+      "height": 1920,
+      "note": "W4 removed. Original exotica bed by ElevenLabs Music. Native speech timing retained; complete form legal closes the film. Review voice delivery and phone readability.",
+      "segments": [
+        {
+          "label": "O",
+          "shot": "O",
+          "frame": 0,
+          "frames": 201,
+          "sourceFrame": 0,
+          "source": "edit/render-v2/O.mp4"
+        },
+        {
+          "label": "W1",
+          "shot": "W1",
+          "frame": 201,
+          "frames": 189,
+          "sourceFrame": 0,
+          "source": "edit/render-v2/W1.mp4"
+        },
+        {
+          "label": "W2",
+          "shot": "W2",
+          "frame": 390,
+          "frames": 240,
+          "sourceFrame": 0,
+          "source": "edit/render-v2/W2.mp4"
+        },
+        {
+          "label": "W3",
+          "shot": "W3",
+          "frame": 630,
+          "frames": 210,
+          "sourceFrame": 0,
+          "source": "edit/render-v2/W3.mp4"
+        },
+        {
+          "label": "H",
+          "shot": "H",
+          "frame": 840,
+          "frames": 180,
+          "sourceFrame": 0,
+          "source": "edit/render-v2/H.mp4"
+        },
+        {
+          "label": "C",
+          "shot": "C",
+          "frame": 1020,
+          "frames": 180,
+          "sourceFrame": 0,
+          "source": "edit/render-v2/C.mp4"
+        },
+        {
+          "label": "F",
+          "shot": "F",
+          "frame": 1200,
+          "frames": 150,
+          "sourceFrame": 0,
+          "source": "edit/render-v2/F.mp4"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "date": "2026-11-30",
+      "title": "Paper-free revision",
+      "film": "final/v2/film.mp4",
+      "poster": "final/v2/shot-1.jpg",
+      "fps": 30,
+      "frames": 1031,
+      "width": 1080,
+      "height": 1920,
+      "note": "No paper or added camera moves. Native Veo on-camera speech restored. Faster music and four brief legal interruptions; each window ends about a quarter-second after its legal read. Closing legal recital removed.",
+      "segments": [
+        {
+          "label": "O",
+          "shot": "O",
+          "frame": 0,
+          "frames": 202,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/O.mp4"
+        },
+        {
+          "label": "W1",
+          "shot": "W1",
+          "frame": 202,
+          "frames": 193,
+          "sourceFrame": 0,
+          "source": "edit/render-v3b/W1.mp4"
+        },
+        {
+          "label": "W2",
+          "shot": "W2",
+          "frame": 395,
+          "frames": 217,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/W2.mp4"
+        },
+        {
+          "label": "W3",
+          "shot": "W3",
+          "frame": 612,
+          "frames": 150,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/W3.mp4"
+        },
+        {
+          "label": "H",
+          "shot": "H",
+          "frame": 762,
+          "frames": 81,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/H.mp4"
+        },
+        {
+          "label": "C",
+          "shot": "C",
+          "frame": 843,
+          "frames": 182,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/C.mp4"
+        },
+        {
+          "label": "F",
+          "shot": "F",
+          "frame": 1025,
+          "frames": 6,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/F.mp4"
+        }
+      ]
+    },
+    {
+      "version": "v3",
+      "date": "2026-11-30",
+      "title": "Animated commercial graphics",
+      "film": "final/v3/film.mp4",
+      "poster": "qa/graphics-v3/C-0100.png",
+      "fps": 30,
+      "frames": 1031,
+      "width": 1080,
+      "height": 1920,
+      "note": "C has a yellow sale burst, red folded ribbon and cream contact badge, with staggered bounces and a gentle wobble. All other picture, sound and timing are unchanged from v2.",
+      "segments": [
+        {
+          "label": "O",
+          "shot": "O",
+          "frame": 0,
+          "frames": 202,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/O.mp4"
+        },
+        {
+          "label": "W1",
+          "shot": "W1",
+          "frame": 202,
+          "frames": 193,
+          "sourceFrame": 0,
+          "source": "edit/render-v3b/W1.mp4"
+        },
+        {
+          "label": "W2",
+          "shot": "W2",
+          "frame": 395,
+          "frames": 217,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/W2.mp4"
+        },
+        {
+          "label": "W3",
+          "shot": "W3",
+          "frame": 612,
+          "frames": 150,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/W3.mp4"
+        },
+        {
+          "label": "H",
+          "shot": "H",
+          "frame": 762,
+          "frames": 81,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/H.mp4"
+        },
+        {
+          "label": "C",
+          "shot": "C",
+          "frame": 843,
+          "frames": 182,
+          "sourceFrame": 0,
+          "source": "edit/render-v4/C.mp4"
+        },
+        {
+          "label": "F",
+          "shot": "F",
+          "frame": 1025,
+          "frames": 6,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/F.mp4"
+        }
+      ]
+    },
+    {
+      "version": "v4",
+      "date": "2026-11-30",
+      "title": "Legal subtitles and clean closing audio",
+      "film": "final/v4/film.mp4",
+      "poster": "qa/subtitles-v4/W2-preview.png",
+      "fps": 30,
+      "frames": 1031,
+      "width": 1080,
+      "height": 1920,
+      "note": "All four quick disclaimers now have plain white lower-third subtitles. C’s native tail is muted after Aloha, while the song continues. Same shot timing, closing graphic animation and 34.37-second duration.",
+      "segments": [
+        {
+          "label": "O",
+          "shot": "O",
+          "frame": 0,
+          "frames": 202,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/O.mp4"
+        },
+        {
+          "label": "W1",
+          "shot": "W1",
+          "frame": 202,
+          "frames": 193,
+          "sourceFrame": 0,
+          "source": "edit/render-v5/W1.mp4"
+        },
+        {
+          "label": "W2",
+          "shot": "W2",
+          "frame": 395,
+          "frames": 217,
+          "sourceFrame": 0,
+          "source": "edit/render-v5/W2.mp4"
+        },
+        {
+          "label": "W3",
+          "shot": "W3",
+          "frame": 612,
+          "frames": 150,
+          "sourceFrame": 0,
+          "source": "edit/render-v5/W3.mp4"
+        },
+        {
+          "label": "H",
+          "shot": "H",
+          "frame": 762,
+          "frames": 81,
+          "sourceFrame": 0,
+          "source": "edit/render-v5/H.mp4"
+        },
+        {
+          "label": "C",
+          "shot": "C",
+          "frame": 843,
+          "frames": 182,
+          "sourceFrame": 0,
+          "source": "edit/render-v4/C.mp4"
+        },
+        {
+          "label": "F",
+          "shot": "F",
+          "frame": 1025,
+          "frames": 6,
+          "sourceFrame": 0,
+          "source": "edit/render-v3/F.mp4"
+        }
+      ]
+    },
+    {
+      "version": "v4-4k",
+      "date": "2026-11-30",
+      "title": "Published 4K master",
+      "film": "final/v4-4k/film.mp4",
+      "poster": "qa/4k-v4/W2-4k.png",
+      "fps": 30,
+      "frames": 1031,
+      "width": 2160,
+      "height": 3840,
+      "note": "Local 2x Lanczos upscale. Same 34.37-second cut, legal subtitles and animated closing graphics; v4’s cleaned soundtrack is copied exactly. Published December 1, 2026.",
+      "segments": [
+        {
+          "label": "O",
+          "shot": "O",
+          "frame": 0,
+          "frames": 202,
+          "sourceFrame": 0,
+          "source": "edit/finish-v4-4k/O.mp4"
+        },
+        {
+          "label": "W1",
+          "shot": "W1",
+          "frame": 202,
+          "frames": 193,
+          "sourceFrame": 0,
+          "source": "edit/finish-v4-4k/W1.mp4"
+        },
+        {
+          "label": "W2",
+          "shot": "W2",
+          "frame": 395,
+          "frames": 217,
+          "sourceFrame": 0,
+          "source": "edit/finish-v4-4k/W2.mp4"
+        },
+        {
+          "label": "W3",
+          "shot": "W3",
+          "frame": 612,
+          "frames": 150,
+          "sourceFrame": 0,
+          "source": "edit/finish-v4-4k/W3.mp4"
+        },
+        {
+          "label": "H",
+          "shot": "H",
+          "frame": 762,
+          "frames": 81,
+          "sourceFrame": 0,
+          "source": "edit/finish-v4-4k/H.mp4"
+        },
+        {
+          "label": "C",
+          "shot": "C",
+          "frame": 843,
+          "frames": 182,
+          "sourceFrame": 0,
+          "source": "edit/finish-v4-4k/C.mp4"
+        },
+        {
+          "label": "F",
+          "shot": "F",
+          "frame": 1025,
+          "frames": 6,
+          "sourceFrame": 0,
+          "source": "edit/finish-v4-4k/F.mp4"
+        }
+      ]
+    }
+  ]
+}

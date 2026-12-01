@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 1,
+  "projectId": "as-is",
+  "title": "As Is",
+  "kind": "film",
+  "status": "published",
+  "statusNote": "Published on YouTube. The verified archive retains the released 2160 × 3840 master, audio stems, references, recipes and QA. Original clips and imported derivatives remain in verified private backup; local copies were offloaded. Superseded edits and complete mixes were removed, preserving their historical metadata and hashes.",
+  "briefPath": "briefs/as-is/brief.md",
+  "descriptionPath": "briefs/as-is/description.md",
+  "descriptionSha256": "44d3f115b669d5195735805e9b871356db3fd85fe003c0e339a53ba011822d3c",
+  "decisionsPath": "briefs/as-is/decisions.md",
+  "supportingDocuments": [
+    {
+      "label": "Production page guide",
+      "path": "briefs/as-is/status.md"
+    },
+    {
+      "label": "Scene review states",
+      "path": "briefs/as-is/status.json"
+    },
+    {
+      "label": "Retention and restoration",
+      "path": "briefs/as-is/restore.md"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace-archive/as-is-v1",
+    "state": "archived-verified"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "v1",
+      "path": "final/v1/film.mp4",
+      "sha256": "5e0ce27781461444ac1caf7771d541634a7bac0952d9ebbc6f742121631fa078",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 30,
+        "denominator": 1
+      },
+      "frames": 1350,
+      "durationSeconds": 45,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v1/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "v2",
+      "path": "final/v2/film.mp4",
+      "sha256": "e0ec30adda196ab7324aa492b352ec707a7b79923e4283a55a5482f6bd91170f",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 30,
+        "denominator": 1
+      },
+      "frames": 1031,
+      "durationSeconds": 34.36666666666667,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v2/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "v3",
+      "path": "final/v3/film.mp4",
+      "sha256": "64634dcbda6ee0fe5fda523ef2025fb223053638de6a7dce6fc432f0a1c7bd83",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 30,
+        "denominator": 1
+      },
+      "frames": 1031,
+      "durationSeconds": 34.36666666666667,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v3/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "v4",
+      "path": "final/v4/film.mp4",
+      "sha256": "05a4a460300dd07281820b21e0d86fc722de1abf53607140d34264363260b0c5",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 30,
+        "denominator": 1
+      },
+      "frames": 1031,
+      "durationSeconds": 34.36666666666667,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v4/delivery.json"
+    },
+    {
+      "role": "finishing-master",
+      "version": "v4-4k",
+      "path": "final/v4-4k/film.mp4",
+      "sha256": "781fdadf39cb2cfffa7c4cece0cf0b294ca7f5dc659436bf39fc896898d3630d",
+      "width": 2160,
+      "height": 3840,
+      "fps": {
+        "numerator": 30,
+        "denominator": 1
+      },
+      "frames": 1031,
+      "durationSeconds": 34.36666666666667,
+      "publishedMaster": true,
+      "descriptionCopyPath": "final/v4-4k/description.txt",
+      "deliveryRecordPath": "final/v4-4k/delivery.json"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "images",
+        "provider": "Google",
+        "model": "Gemini 3 Pro Image"
+      },
+      {
+        "purpose": "motion",
+        "provider": "Google Vertex AI",
+        "model": "Veo 3.1, including original on-camera dialogue"
+      },
+      {
+        "purpose": "speech",
+        "provider": "ElevenLabs",
+        "model": "Eleven v3; Multilingual v2"
+      },
+      {
+        "purpose": "sound",
+        "provider": "ElevenLabs",
+        "model": "music_v2_5"
+      },
+      {
+        "purpose": "sound",
+        "provider": "ElevenLabs"
+      }
+    ],
+    "credits": [
+      {
+        "role": "Brief adaptation, direction, compositing, edit and review preparation",
+        "harness": "Codex"
+      },
+      {
+        "role": "Local picture rendering and sound mixing",
+        "harness": "FFmpeg, OpenCV and Pillow"
+      },
+      {
+        "role": "4K upscale",
+        "harness": "FFmpeg, Lanczos"
+      }
+    ]
+  },
+  "publication": {
+    "platform": "YouTube",
+    "url": "https://youtube.com/shorts/RxI4UR401Xs",
+    "evidence": "public-page-verified",
+    "recordedDate": "2026-12-01",
+    "verifiedDate": "2026-12-01",
+    "platformPublicationDate": "2026-12-01",
+    "artifactVersion": "v4-4k"
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "v1",
+      "artifactSha256": "5e0ce27781461444ac1caf7771d541634a7bac0952d9ebbc6f742121631fa078",
+      "recordedDate": "2026-11-30",
+      "evidence": "Full decode, native dimensions, 1350 frames at 30 fps and source hashes verified. Exact cut frames and dense contexts inspected; audio levels, source text and timing checked computationally. Real-time playback and listening are not asserted.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v2",
+      "artifactSha256": "e0ec30adda196ab7324aa492b352ec707a7b79923e4283a55a5482f6bd91170f",
+      "recordedDate": "2026-11-30",
+      "evidence": "Full decode, 1080x1920, 1031 frames at 30 fps, original native voice extracts and exact source mapping verified. Window tails are 0.27–0.28 seconds. Audio peak is -1.7 dBTP.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v2",
+      "artifactSha256": "e0ec30adda196ab7324aa492b352ec707a7b79923e4283a55a5482f6bd91170f",
+      "recordedDate": "2026-11-30",
+      "evidence": "Exact adjacent frames and dense every-frame contexts inspected for all ten boundaries. Native scene cuts and commercial graphic pops retained. No paper or animated digital camera moves remain.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v2",
+      "artifactSha256": "e0ec30adda196ab7324aa492b352ec707a7b79923e4283a55a5482f6bd91170f",
+      "recordedDate": "2026-11-30",
+      "evidence": "Prepared legal cues transcribe correctly and levels/timing were checked computationally. Real-time listening has not been performed.",
+      "outcome": "not-claimed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v3",
+      "artifactSha256": "64634dcbda6ee0fe5fda523ef2025fb223053638de6a7dce6fc432f0a1c7bd83",
+      "recordedDate": "2026-11-30",
+      "evidence": "Full decode, 1080x1920 and 1031 frames at 30 fps verified. All 849 decoded picture frames outside C, every frame timestamp, and the entire encoded and decoded soundtrack match v2 exactly.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v3",
+      "artifactSha256": "64634dcbda6ee0fe5fda523ef2025fb223053638de6a7dce6fc432f0a1c7bd83",
+      "recordedDate": "2026-11-30",
+      "evidence": "All 203 consecutive frames covering C and its adjoining cuts inspected. Burst, ribbon and badge entrances and settles retained after review; all graphics stay clear of the face. Real-time playback is not asserted.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v3",
+      "artifactSha256": "64634dcbda6ee0fe5fda523ef2025fb223053638de6a7dce6fc432f0a1c7bd83",
+      "recordedDate": "2026-11-30",
+      "evidence": "Soundtrack is identical to v2 by coded-packet and decoded-PCM comparison. No new real-time listening review is claimed.",
+      "outcome": "not-claimed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v4",
+      "artifactSha256": "05a4a460300dd07281820b21e0d86fc722de1abf53607140d34264363260b0c5",
+      "recordedDate": "2026-11-30",
+      "evidence": "Full decode, 1080x1920 and 1031 frames at 30 fps verified. O/C/F’s 390 decoded frames and all presentation timestamps match v3. Music stem is byte-identical; prepared mix changes only from edit 33.50 s to C end. Measured -16.6 LUFS and -1.7 dBTP.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v4",
+      "artifactSha256": "05a4a460300dd07281820b21e0d86fc722de1abf53607140d34264363260b0c5",
+      "recordedDate": "2026-11-30",
+      "evidence": "Four complete disclaimer layouts and dense context around every affected scene cut and subtitle onset inspected. Static notices stay raised above the lower edge and end at their scene cuts. C graphic motion is unchanged.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v4",
+      "artifactSha256": "05a4a460300dd07281820b21e0d86fc722de1abf53607140d34264363260b0c5",
+      "recordedDate": "2026-11-30",
+      "evidence": "Native C tail is faded from local 5.40–5.50 s and muted thereafter. Local ASR retains Aloha. Music, effects and ambience are byte-identical; real-time listening has not been performed.",
+      "outcome": "not-claimed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "781fdadf39cb2cfffa7c4cece0cf0b294ca7f5dc659436bf39fc896898d3630d",
+      "recordedDate": "2026-11-30",
+      "evidence": "Full decode, 2160x3840, 1031 frames at 30 fps and BT.709 limited-range tags verified. Every presentation timestamp and source range matches v4. All audio packets, timestamps and decoded PCM match the native soundtrack exactly.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "781fdadf39cb2cfffa7c4cece0cf0b294ca7f5dc659436bf39fc896898d3630d",
+      "recordedDate": "2026-11-30",
+      "evidence": "Representative 4K counterparts, full-resolution subtitle/graphic crops, exact boundary frames and dense context around 17 scene, subtitle and graphic transitions inspected. Original hard cuts and motion retained.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "781fdadf39cb2cfffa7c4cece0cf0b294ca7f5dc659436bf39fc896898d3630d",
+      "recordedDate": "2026-11-30",
+      "evidence": "Soundtrack copied unchanged from v4 and verified by encoded-packet and decoded-PCM identity. No new real-time listening is claimed.",
+      "outcome": "not-claimed"
+    },
+    {
+      "type": "publication",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "781fdadf39cb2cfffa7c4cece0cf0b294ca7f5dc659436bf39fc896898d3630d",
+      "recordedDate": "2026-12-01",
+      "eventDate": "2026-12-01",
+      "evidence": "Director supplied the publication URL after delivery of v4-4k. The public YouTube page reports As Is, a 34-second runtime and a December 1 publication date; its exact edited description is preserved. No local-master equivalence to the platform transcode or new listening claim is made.",
+      "outcome": "public-page-verified"
+    }
+  ],
+  "archive": {
+    "manifestPath": "data/workspace-archive/as-is-v1/workspace-archive-manifest.json",
+    "inventorySha256": "858f21e2ee01c1805530e7eb914169111bdb7a91c94fa814aead2ffdcf7e13f0",
+    "verifiedDate": "2026-12-01"
+  },
+  "legacyPaths": []
+}

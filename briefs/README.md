@@ -15,6 +15,7 @@ Shared canon: [scary-woods](forest_spirit_series_brief.md).
 | [ALPHAVILLE × MOON IS A HARSH MISTRESS](alphaville-moon/README.md) | unknown | — | [Brief](alphaville-moon/brief.md) · [Record](alphaville-moon/production.json) |
 | [ANGLES](angles/README.md) | review | — | [Brief](angles/brief.md) · [Record](angles/production.json) |
 | [APRIL](april/README.md) | unknown | monthly-etymology | [Brief](april/brief.md) · [Record](april/production.json) |
+| [As Is](as-is/README.md) | published | — | [Brief](as-is/brief.md) · [Description](as-is/description.md) · [Decisions](as-is/decisions.md) · [Record](as-is/production.json) |
 | [AUGUST](august/README.md) | planned | monthly-etymology | [Brief](august/brief.md) · [Record](august/production.json) |
 | [BALCONY](balcony/README.md) | review | — | [Brief](balcony/brief.md) · [Description](balcony/description.md) · [Record](balcony/production.json) |
 | [Borrowed Light](borrowed-light/README.md) | published | — | [Brief](borrowed-light/brief.md) · [Record](borrowed-light/production.json) |

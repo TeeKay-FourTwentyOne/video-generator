@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_bbaf75905b8cae29941587e428d647c83067170e67b35013e38eb827e7baa876",
+  "sha256": "bbaf75905b8cae29941587e428d647c83067170e67b35013e38eb827e7baa876",
+  "bytes": 18628113,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "as-is"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Present-day inexpensive local TV car advertisement, photorealistic ordinary sharp video, flat bright noon light, saturated color, no cinematic grade. Locked tripod, preserve exact first-frame camera, composition, all car and glass positions, costume and identity. Eight-second continuous take in portrait 9:16. Normal-speed movement and speech. No camera movement, cuts, zoom, subtitles, titles, logos, music, or added writing. The exact man from the anchor is a heavyset man in his late fifties with thick silver hair combed straight back, a deep tan, a wide fixed smile with large white teeth, a mustard-yellow sport coat over a red Hawaiian shirt with white hibiscus flowers, and a purple-and-white plastic flower lei around his neck. Full figure with arms raised, more pennants and both inflatable palms. Every existing white paper remains blank. Voice direction: American male, late fifties, Midwestern, brassy, fast, slightly hoarse and audibly smiling, an entirely sincere small-town car dealer. No irony, sadness, knowing pause, sinister coloring or singing. Speak the exact words with synchronized natural lips and animated but bounded open-hand selling gestures. He starts at 0.2 seconds and completes all these exact words by 5.4 seconds: \"This week only, everything must go! You have my word! Aloha!\" He raises his open palms on the last word, then from 5.5 to 8.0 seconds remains in a big, steady, open-eyed closed-mouth grin with arms held up. A real sustained smile, no blink near the ending, no additional speech. Audio is his clear loud friendly voice and barely audible lot air, no music.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_7c10848fe381a40a452c02e990d804b11db7cf02cc84b3901971738d365d91b3",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 563857222,
+      "createdAt": "2026-11-30T19:02:25.858Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "b643adf76c80a13802ce90a3294780929a59e3a294968e6f221c3bd544af7ad6",
+          "bytes": 1634143,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "c04a916419971e006ef10d82085983e0d20237332c308a53a05fed00448d0007"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}
