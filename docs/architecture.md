@@ -17,7 +17,7 @@ Codex / Claude Code / another local agent
   MCP package production/ledger.ts + provider specifications
            |
            v
-  clients/veo.ts | clients/minimax.ts | clients/runway.ts
+  clients/veo.ts | clients/minimax.ts | clients/runway.ts | clients/omni.ts
 ```
 
 The ledger owns the all-in spend limit and attempt identity. The provider adapter
@@ -92,6 +92,11 @@ changes spending authority nor publishes financial details. See
   native MP4 requests, local image checks, durable submit/poll/recovery, account
   balance and downloads. Select `provider: "runway"`; reconcile from saved
   terminal task credits. [Setup and limits](runway.md).
+- `production/omni-spec.ts` and `clients/omni.ts`: Google Cloud Omni 1.2 Flash
+  generation and editing at native 720p, with bounded token reservations,
+  immutable parent/source evidence, durable Interactions recovery and inline
+  media verification. Select `provider: "google-omni"`.
+  [Setup, supported modes and qualification status](google-omni.md).
 - `tools/production/google-image.mjs`: bounded version of the already-used Google
   image route, preserving references, usage and output hash.
 - `tools/production/edit.mjs`: hard-cut, frame-addressed local edits and a prepared

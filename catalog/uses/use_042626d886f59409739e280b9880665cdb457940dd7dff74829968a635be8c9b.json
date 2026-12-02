@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_7ef788002736a31e86e3f0e08335f156d1af821d16f93d867f652b775b85f31d",
+  "projectId": "under-glass",
+  "editVersion": "derived/bridge-01",
+  "segmentIndex": 0,
+  "shotId": "S01",
+  "status": "rendered",
+  "evidence": "hash-bound-optical-flow-endpoint",
+  "range": {
+    "unit": "frames",
+    "start": 238,
+    "length": 1,
+    "fps": 24
+  },
+  "timelineStartFrame": null,
+  "outputSha256": "4ca2ff367cb20404bdf9814afc3cb0a1a5ebc8205b67e2fca97a03bf94d25d8e",
+  "schemaVersion": 1,
+  "id": "use_042626d886f59409739e280b9880665cdb457940dd7dff74829968a635be8c9b"
+}

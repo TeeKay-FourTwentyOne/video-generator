@@ -12,6 +12,8 @@ import { miniMaxCredentialsConfigured, prepareMiniMaxRequest, submitMiniMaxGener
   downloadMiniMaxVideo, listMiniMaxTasks, recoverMiniMaxOperation } from '../../mcp/video-generator/dist/clients/minimax.js';
 import { runwayCredentialsConfigured, prepareRunwayRequest, submitRunwayGeneration, pollRunwayOperation,
   downloadRunwayVideo, getRunwayAccount, recoverRunwayOperation } from '../../mcp/video-generator/dist/clients/runway.js';
+import { omniClient, prepareOmniRequest, omniPollReceipt, downloadOmniVideo, verifyOmniOutput,
+  reconcileOmni } from '../../mcp/video-generator/dist/clients/omni.js';
 import { loadConfig } from '../../mcp/video-generator/dist/utils/config.js';
 import { PROJECT_ROOT } from '../../mcp/video-generator/dist/utils/paths.js';
 import { importClip, resolveClip, generationMetadata } from './clip-library.mjs';
@@ -83,7 +85,7 @@ export function shotRequest(root, id) {
   if (request.promptFile) {
     request.prompt = fs.readFileSync(localPath(root, request.promptFile), 'utf8'); delete request.promptFile;
   }
-  for (const k of ['firstFramePath', 'lastFramePath']) if (request[k]) request[k] = localPath(root, request[k]);
+  for (const k of ['firstFramePath', 'lastFramePath', 'sourceVideoPath']) if (request[k]) request[k] = localPath(root, request[k]);
   for (const k of ['referenceImagePaths', 'referenceVideoPaths', 'referenceAudioPaths']) {
     if (request[k] !== undefined) {
       if (!Array.isArray(request[k])) throw new Error('Reference paths must be arrays');
@@ -96,7 +98,9 @@ export function shotRequest(root, id) {
 }
 export function videoProvider(request) {
   const provider = request.provider ?? 'veo';
-  if (!['veo', 'minimax', 'runway'].includes(provider)) throw new Error('Unsupported video provider; choose veo, minimax or runway');
+  if (!['veo', 'minimax', 'runway', 'google-omni'].includes(provider)) throw new Error('Unsupported video provider; choose veo, minimax, runway or google-omni');
+  if (provider !== 'google-omni' && ['sourceVideoPath', 'previousRequestId', 'maxOutputTokens'].some(k => request[k] !== undefined))
+    throw new Error('Omni controls require provider: google-omni');
   if (provider === 'veo' && ['referenceImagePaths', 'referenceVideoPaths', 'referenceAudioPaths', 'promptExpansionMode'].some(k => request[k] !== undefined))
     throw new Error('MiniMax controls require provider: minimax');
   return provider;
@@ -144,12 +148,13 @@ function initOptions(args) {
   micros(limitUsd);
   return { limitUsd, authorization, projectId };
 }
-export async function main(argv, { catalogRoot = PROJECT_ROOT } = {}) {
+export async function main(argv, { catalogRoot = PROJECT_ROOT, omni = omniClient } = {}) {
   const [verb, location, ...args] = argv;
   if (!verb || verb === 'help') return { commands: [
     'doctor', 'init WORKSPACE LIMIT_USD AUTHORIZATION [--project-id=ID]', 'status WORKSPACE', 'plan WORKSPACE',
     'minimax-tasks [PAGE]', 'recover-minimax WORKSPACE SHOT_ID TASK_ID EVIDENCE',
     'runway-account', 'recover-runway WORKSPACE SHOT_ID TASK_ID EVIDENCE', 'reconcile-runway WORKSPACE SHOT_ID',
+    'recover-omni WORKSPACE SHOT_ID INTERACTION_ID EVIDENCE', 'reconcile-omni WORKSPACE SHOT_ID',
     'submit WORKSPACE SHOT_ID', 'poll WORKSPACE SHOT_ID [--wait[=SECONDS]] [--interval=SECONDS]',
     'reserve WORKSPACE ID USD CATEGORY PURPOSE', 'reconcile WORKSPACE ID USD EVIDENCE',
     'image WORKSPACE REQUEST_JSON [MORE_JSON...] [--reconcile] [--spacing=SECONDS]', 'reconcile-image WORKSPACE IMAGE_ID',
@@ -167,6 +172,7 @@ export async function main(argv, { catalogRoot = PROJECT_ROOT } = {}) {
       ffprobe: !!command('ffprobe', ['-version']), googleCredentialsConfigured: !!config.veoServiceAccountPath,
       minimaxCredentialsConfigured: miniMaxCredentialsConfigured(),
       runwayCredentialsConfigured: runwayCredentialsConfigured(),
+      omniCredentialsConfigured: !!config.veoServiceAccountPath,
       note: 'Read-only local checks; no installation or provider requests performed.' };
   }
   if (verb === 'minimax-tasks') {
@@ -197,7 +203,8 @@ export async function main(argv, { catalogRoot = PROJECT_ROOT } = {}) {
         const { request } = shotRequest(root, s.id);
         const provider = videoProvider(request);
         return provider === 'minimax' ? prepareMiniMaxRequest(request).quote
-          : provider === 'runway' ? prepareRunwayRequest(request).quote : qualifyVeo(request);
+          : provider === 'runway' ? prepareRunwayRequest(request).quote
+          : provider === 'google-omni' ? prepareOmniRequest(request).quote : qualifyVeo(request);
       })() : null }));
     return { title: plan.title, width: plan.width, height: plan.height, fps: plan.fps,
       seconds: plan.shots.reduce((n, s) => n + s.frames, 0) / plan.fps,
@@ -211,7 +218,8 @@ export async function main(argv, { catalogRoot = PROJECT_ROOT } = {}) {
     localPath(root, `operations/${request.requestId}.json`);
     localPath(root, `operations/${request.requestId}.request.json`);
     const result = provider === 'minimax' ? await submitMiniMaxGeneration(request)
-      : provider === 'runway' ? await submitRunwayGeneration(request) : await submitVeoGeneration(request);
+      : provider === 'runway' ? await submitRunwayGeneration(request)
+      : provider === 'google-omni' ? await omni.submit(request) : await submitVeoGeneration(request);
     return { shot: args[0], requestId: request.requestId, status: 'submitted', model: result.model };
   }
   if (verb === 'recover-minimax') {
@@ -227,6 +235,17 @@ export async function main(argv, { catalogRoot = PROJECT_ROOT } = {}) {
     localPath(root, `operations/${request.requestId}.json`);
     const result = await recoverRunwayOperation(request, args[1], args.slice(2).join(' '));
     return { shot: args[0], requestId: request.requestId, status: 'recovered', model: result.model };
+  }
+  if (verb === 'recover-omni') {
+    const { requestId } = shotAttempt(root, args[0]);
+    localPath(root, `operations/${requestId}.json`);
+    localPath(root, `operations/${requestId}.request.json`);
+    const result = await omni.recover(budget, requestId, args[1], args.slice(2).join(' '));
+    return { shot: args[0], requestId, status: 'recovered', model: result.model };
+  }
+  if (verb === 'reconcile-omni') {
+    const { requestId } = shotAttempt(root, args[0]);
+    return { shot: args[0], ...reconcileOmni(budget, requestId) };
   }
   if (verb === 'reconcile-runway') {
     const { requestId } = shotAttempt(root, args[0]);
@@ -255,8 +274,10 @@ export async function main(argv, { catalogRoot = PROJECT_ROOT } = {}) {
     // New attempts never reread mutable prompts/references or fill defaults from a later plan.
     const request = snapshot ? null : shotRequest(root, args[0]).request;
     const provider = snapshot?.provider ?? videoProvider(request);
-    if (!['veo', 'minimax', 'runway'].includes(provider) || entry.category !== provider)
+    if (!['veo', 'minimax', 'runway', 'google-omni'].includes(provider) || entry.category !== provider)
       throw new Error('Provider differs from the existing reservation');
+    if (provider === 'google-omni' && (!snapshot || operation.provider !== provider || !operation.snapshotSha256))
+      throw new Error('Omni requires its original operation and creation snapshot');
     if (!snapshot && provider === 'runway' && prepareRunwayRequest(request).fingerprint !== entry.fingerprint)
       throw new Error('Runway request changed after submission; restore its original plan before polling');
     const generationSource = operation.prompt ? 'saved-operation-request' : 'film-plan';
@@ -286,10 +307,12 @@ export async function main(argv, { catalogRoot = PROJECT_ROOT } = {}) {
     const poll = async () => {
       const result = provider === 'minimax' ? await pollMiniMaxOperation(entry.operationName, entry.model)
         : provider === 'runway' ? await pollRunwayOperation(entry.operationName, entry.model)
+        : provider === 'google-omni' ? await omni.poll(budget, requestId)
         : await pollVeoOperation(entry.operationName, entry.model);
       // Veo inline media is already preserved as the master; do not duplicate base64 in the journal.
       atomicJson(localPath(root, `operations/${requestId}.poll.json`), provider === 'veo'
-        ? { ...result, video: result.video ? { uri: result.video.gcsUri ?? result.video.uri, inline: !!result.video.bytesBase64Encoded } : undefined } : result);
+        ? { ...result, video: result.video ? { uri: result.video.gcsUri ?? result.video.uri, inline: !!result.video.bytesBase64Encoded } : undefined }
+        : provider === 'google-omni' ? omniPollReceipt(result) : result);
       return result;
     };
     let result = await poll();
@@ -316,11 +339,14 @@ export async function main(argv, { catalogRoot = PROJECT_ROOT } = {}) {
       // Resume a completed download after interruption; never generate again to repair ingestion.
       if (!fs.existsSync(output)) {
         if (provider === 'minimax') await downloadMiniMaxVideo(result, output);
+        else if (provider === 'google-omni') await downloadOmniVideo(result, output);
         else await downloadRunwayVideo(result, output);
       }
+      if (provider === 'google-omni') verifyOmniOutput(output, snapshot.parameters, result.video.sha256);
       clip = importClip(output, metadata, catalogRoot);
     }
     const asset = { clipId: clip.id, path: clip.path, sha256: clip.sha256, probe: probe(resolveClip(clip.id, catalogRoot)),
+      ...(provider === 'google-omni' ? { bytes: fs.statSync(resolveClip(clip.id, catalogRoot)).size } : {}),
       ...(snapshot ? { snapshotSha256: snapshotHash(snapshot) } : {}) };
     if (provider !== 'veo' && !asset.probe.streams?.some(s => s.codec_type === 'video' && s.width > 0 && s.height > 0))
       throw new Error('Provider output has no usable video stream; preserved for inspection');

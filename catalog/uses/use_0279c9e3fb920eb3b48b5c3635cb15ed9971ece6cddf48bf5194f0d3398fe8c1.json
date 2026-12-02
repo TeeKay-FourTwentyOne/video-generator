@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_7ef788002736a31e86e3f0e08335f156d1af821d16f93d867f652b775b85f31d",
+  "projectId": "under-glass",
+  "editVersion": "edit/v2",
+  "segmentIndex": 0,
+  "shotId": "S01",
+  "status": "rendered",
+  "evidence": "saved-frame-edit",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 239,
+    "fps": 24
+  },
+  "timelineStartFrame": 0,
+  "outputSha256": "2eba02909936603835773f4a3037d9e29a2b9d8a54aee1aad183c2e06d6b14f0",
+  "schemaVersion": 1,
+  "id": "use_0279c9e3fb920eb3b48b5c3635cb15ed9971ece6cddf48bf5194f0d3398fe8c1"
+}

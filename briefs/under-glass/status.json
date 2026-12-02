@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "projectId": "under-glass",
+  "title": "UNDER GLASS",
+  "updated": "2026-12-01",
+  "format": "30 seconds \u00b7 16:9 \u00b7 1280 \u00d7 720 \u00b7 24 fps",
+  "phase": "review",
+  "logline": "A camera glides through an abandoned greenhouse as its dormant plants wake. Three ten-second takes become one continuous scene.",
+  "overall": "V3 eases the changes in camera movement and detail at both joins. It keeps the same three takes, exact duration and existing soundtrack. Frame checks are complete; playback review remains open.",
+  "next": "Review the revised joins around 10 and 20 seconds.",
+  "statuses": {
+    "planned": {
+      "label": "Planned",
+      "tone": "muted",
+      "description": "Written and ready for production; no generated material claimed."
+    },
+    "anchored": {
+      "label": "Anchor ready",
+      "tone": "active",
+      "description": "The first frame exists and passed its frame checks."
+    },
+    "generating": {
+      "label": "Generating",
+      "tone": "active",
+      "description": "A provider request is in flight or being polled."
+    },
+    "review": {
+      "label": "Needs review",
+      "tone": "attention",
+      "description": "Material exists and waits for a creative decision."
+    },
+    "revision": {
+      "label": "Revision needed",
+      "tone": "bad",
+      "description": "A specific change was asked for and is not made yet."
+    },
+    "accepted": {
+      "label": "In the cut",
+      "tone": "good",
+      "description": "Accepted by the agent and placed in the edit; not yet approved by the director."
+    },
+    "hold": {
+      "label": "On hold",
+      "tone": "bad",
+      "description": "A decision or authorization blocks the next step."
+    },
+    "dropped": {
+      "label": "Dropped",
+      "tone": "muted",
+      "description": "Cut from the film by decision."
+    },
+    "approved": {
+      "label": "Approved",
+      "tone": "good",
+      "description": "Explicitly approved by the director."
+    }
+  },
+  "scenes": [
+    {
+      "id": "greenhouse",
+      "number": "ONE SCENE",
+      "title": "The greenhouse wakes",
+      "status": "review",
+      "summary": "One level, slow forward move through wet brick, iron ribs and gradually opening ivory flowers.",
+      "segments": [
+        {
+          "id": "s01",
+          "title": "S01 \u00b7 First movement",
+          "status": "review",
+          "detail": "The forward glide carries through the first join with its camera motion and detail corrected locally.",
+          "image": "qa/S01/frame-239.png"
+        },
+        {
+          "id": "s02",
+          "title": "S02 \u00b7 The awakening spreads",
+          "status": "review",
+          "detail": "The forward movement eases into the sideways pan through the second join.",
+          "image": "qa/S02/frame-239.png"
+        },
+        {
+          "id": "s03",
+          "title": "S03 \u00b7 Under glass",
+          "status": "review",
+          "detail": "The same final take resolves on the ivory flowers; the existing soundtrack is unchanged.",
+          "image": "qa/S03/frame-239.png"
+        }
+      ],
+      "next": "Review the revised joins around 10 and 20 seconds."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "content",
+      "title": "Creative direction",
+      "status": "decided",
+      "detail": "Director: \u201cContent at your discretion.\u201d Agent proposal: the greenhouse wakes in one continuous forward move."
+    },
+    {
+      "id": "form",
+      "title": "Continuous scene",
+      "status": "decided",
+      "detail": "Director: \u201cUse three 10s Omni generations. They should edit together into a single scene without any cuts to disguise where the clips join.\u201d"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-01",
+      "text": "Concept, three-beat plan and native review workflow prepared. Exactly three ten-second Omni generations planned."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "S01 returned at the requested native format. Its final moving frame anchors S02. The camera will curve gradually toward the flowers to keep travelling within the greenhouse."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "S02 preserves the starting view and makes a continuous arc toward the right bed. Its final frame anchors S03; a very short local motion bridge is being auditioned at the first join."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "S03 completes the continuous approach to the opening flowers. All three sources passed import decode and native-format checks; no additional generation is planned."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Native v2 rendered and checked: exact thirty-second duration, both exported joins inspected frame by frame, no cutaways or picture fades. The original joins version and silent comparison reel are preserved; full listening and artistic approval remain pending."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Director on v2: \u201cCheck the joins. They're still very noticeable.\u201d Reopened both boundaries for a deeper continuity pass; original sources and v2 remain preserved."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "V3 replaces the two-frame blur pulse and eases the camera direction change at the second join. All 720 source timeline positions are retained. Final timing, source hashes, copied picture and unchanged soundtrack are verified. Native-speed comparison retained; real-time playback remains unperformed."
+    }
+  ],
+  "drafts": [
+    {
+      "version": "v1",
+      "date": "2026-12-01",
+      "title": "Original joins comparison",
+      "film": "final/v1/film.mp4",
+      "poster": "qa/S03/frame-239.png",
+      "fps": 24,
+      "frames": 720,
+      "width": 1280,
+      "height": 720,
+      "note": "Preserved baseline before local motion correction.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 240,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 240,
+          "frames": 240,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 480,
+          "frames": 240,
+          "sourceFrame": 0
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "date": "2026-12-01",
+      "title": "Native continuity review",
+      "film": "final/v2/film.mp4",
+      "poster": "qa/S03/frame-239.png",
+      "fps": 24,
+      "frames": 720,
+      "width": 1280,
+      "height": 720,
+      "note": "Preserved earlier edit. The director found both joins noticeable; v3 supersedes this continuity attempt.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 239,
+          "sourceFrame": 0
+        },
+        {
+          "label": "J01",
+          "shot": "S01",
+          "frame": 239,
+          "frames": 2,
+          "sourceFrame": 0,
+          "source": "edit/bridge-01.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 241,
+          "frames": 239,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 480,
+          "frames": 240,
+          "sourceFrame": 0
+        }
+      ]
+    },
+    {
+      "version": "v3",
+      "date": "2026-12-01",
+      "title": "Revised joins",
+      "film": "final/v3/film.mp4",
+      "poster": "qa/S03/frame-239.png",
+      "fps": 24,
+      "frames": 720,
+      "width": 1280,
+      "height": 720,
+      "note": "Both joins revised locally after director feedback. Thirty seconds, the same three generations and unchanged audio. Dense frame review completed; full playback and artistic approval remain pending.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 240,
+          "sourceFrame": 0,
+          "source": "edit/scene-v3.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 240,
+          "frames": 240,
+          "sourceFrame": 240,
+          "source": "edit/scene-v3.mp4"
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 480,
+          "frames": 240,
+          "sourceFrame": 480,
+          "source": "edit/scene-v3.mp4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Video models worth testing next
 
+For the later Google model review, see the
+[Gemini Omni adapter and qualification status, checked 2026-12-01](google-omni.md).
+The comparison below remains the dated October research.
+
 Research checked 2026-10-03. No new-provider account, SDK, upload or generation API
 was used. Prices below are advertised API prices, before applicable tax; account
 access and actual output quality were not tested. Scenario fit is our inference

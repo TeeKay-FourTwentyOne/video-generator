@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_7359ff5a22535939f0795217aaae31c06d8c1a9c4a2f4a023a3170158305ed65",
+  "sha256": "7359ff5a22535939f0795217aaae31c06d8c1a9c4a2f4a023a3170158305ed65",
+  "bytes": 6024240,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 10,
+    "width": 1280,
+    "height": 720,
+    "frameRate": "24/1",
+    "frameCount": 240,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "under-glass"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "A single continuous photoreal cinematic take inside a long abandoned Victorian greenhouse at dawn after rain. Landscape 16:9. Grounded material detail: slender weathered dark iron ribs, dirty glass panes with condensation, a straight narrow wet red-brick aisle, low waist-high beds on both sides, muted jade foliage, delicate ivory flowers. A very slow, perfectly smooth forward dolly initially along the centre of the aisle at eye height, fixed 35mm lens, level horizon, no zoom. Soft pale morning light from the far end and upper left; restrained contrast, natural film texture. Architecture remains solid and unchanged. No people, creatures, writing, titles, logos, edits, cuts, transitions, occlusion wipes, time jumps or camera resets. The plants move delicately and organically. Audio: soft continuous rainwater dripping from the roof, faint leafy rustle, distant outdoor dawn air. No music, dialogue, voice or dramatic sound hits. This is part of one uninterrupted thirty-second scene. Maintain the same continuous forward motion through the final frame; do not stop or settle at the end.\nSECOND TEN SECONDS, immediate continuation from the supplied exact first frame. Preserve every iron rib, brick, plant placement, exposure, lens and camera position in that frame. The camera is ALREADY MOVING FORWARD at a very slow constant speed; continue at that velocity immediately, without a still opening or a new establishing shot. For the first two seconds continue straight down the SAME aisle at the incoming speed. Then gently steer the continuous dolly to the right in a wide, gradual arc, turning the camera smoothly toward the ivory flowers in the right-hand bed. This is an unbroken physical camera move, never a cut or a jump in angle. Ease into a slow sideways glide beside this right-hand bed, staying inside the aisle, with the flowers closer to the lens and the right greenhouse wall beyond. The awakening spreads gently through the beds ahead: more fern fronds uncurl and a few ivory flowers open in place. This is gradual small-scale movement, not vines crawling across the lens. Keep the distant door and greenhouse construction stable. Finish still gliding slowly beside the right-hand bed, looking obliquely across a small cluster of ivory flowers and pale buds. Keep enough room to continue the same glide for another ten seconds.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_27ced6e1e80ff1cbc476d038efd389ed8e2e24639595a011d044bda7ca3de1f1",
+      "provider": "google-omni",
+      "model": "gemini-omni-1.2-flash",
+      "seed": 43172,
+      "createdAt": "2026-12-02T03:27:58.656Z",
+      "parameters": {
+        "durationSeconds": 10,
+        "aspectRatio": "16:9",
+        "resolution": "720p",
+        "generateAudio": true,
+        "mode": "image-to-video"
+      },
+      "requestedModel": "gemini-omni-1.2-flash",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "ab7eb9a66f9cd67b0d4c9469d6e0334f9b3ca8e14c43a694d2f559954267e768",
+          "bytes": 1320370,
+          "width": 1280,
+          "height": 720,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "db8f1db590eb2f9f7a936607779a1a1c1237ac4668d0d81dae2dd1a48d0b5110"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

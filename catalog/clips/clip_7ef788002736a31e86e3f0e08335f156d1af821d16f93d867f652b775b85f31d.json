@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_7ef788002736a31e86e3f0e08335f156d1af821d16f93d867f652b775b85f31d",
+  "sha256": "7ef788002736a31e86e3f0e08335f156d1af821d16f93d867f652b775b85f31d",
+  "bytes": 8546423,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 10,
+    "width": 1280,
+    "height": 720,
+    "frameRate": "24/1",
+    "frameCount": 240,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "under-glass"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "A single continuous photoreal cinematic take inside a long abandoned Victorian greenhouse at dawn after rain. Landscape 16:9. Grounded material detail: slender weathered dark iron ribs, dirty glass panes with condensation, a straight narrow wet red-brick aisle, low waist-high beds on both sides, muted jade foliage, delicate ivory flowers. A very slow, perfectly smooth forward dolly along the exact centre of the aisle at eye height, fixed 35mm lens, level horizon, no pan or tilt, no zoom, no change in speed. Soft pale morning light from the far end and upper left; restrained contrast, natural film texture. Architecture remains solid and unchanged. No people, creatures, writing, titles, logos, edits, cuts, transitions, occlusion wipes, time jumps or camera resets. The plants move delicately and organically. Audio: soft continuous rainwater dripping from the roof, faint leafy rustle, distant outdoor dawn air. No music, dialogue, voice or dramatic sound hits. This is part of one uninterrupted thirty-second scene. Maintain the same continuous forward motion through the final frame; do not stop or settle at the end.\nFIRST TEN SECONDS. Begin already moving slowly forward through this quiet neglected space. Thin curled fern fronds and dry-looking vines line the aisle. As the camera approaches, a few fronds gently uncurl in a subtle impossible awakening, with only two or three small ivory buds beginning to open near the end. The far glass door stays closed. Understated wonder, never explosive growth. Keep the geometry clean and the speed constant; finish still travelling slowly forward down this same aisle.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_4adbbda6ebb538138b25e61d484ed0af4b875b14a47e84f6d4ce8b2ef1c9abcc",
+      "provider": "google-omni",
+      "model": "gemini-omni-1.2-flash",
+      "seed": 43171,
+      "createdAt": "2026-12-02T03:25:26.868Z",
+      "parameters": {
+        "durationSeconds": 10,
+        "aspectRatio": "16:9",
+        "resolution": "720p",
+        "generateAudio": true,
+        "mode": "text-to-video"
+      },
+      "requestedModel": "gemini-omni-1.2-flash",
+      "sources": [],
+      "snapshotSha256": "a5357e8b16ccb09d35bf096d79f45f2b6e8603a86c7a79e487ca0ea406a9f67a"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

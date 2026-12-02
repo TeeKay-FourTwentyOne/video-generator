@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_7359ff5a22535939f0795217aaae31c06d8c1a9c4a2f4a023a3170158305ed65",
+  "projectId": "under-glass",
+  "editVersion": "derived/scene-v3",
+  "segmentIndex": 1,
+  "shotId": "S02",
+  "status": "rendered",
+  "evidence": "hash-bound-camera-and-texture-recipe",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 240,
+    "fps": 24
+  },
+  "timelineStartFrame": 240,
+  "outputSha256": "03888a6a361dc1f6267789730d866690918b09398ce5f343ed9d5c066e6a9a19",
+  "schemaVersion": 1,
+  "id": "use_317d61d510d2cbb2bbc0f6c3f39747389a8dfce1a26c627d0e0e2b6da32d2615"
+}

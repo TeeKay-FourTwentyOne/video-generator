@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_4ca2ff367cb20404bdf9814afc3cb0a1a5ebc8205b67e2fca97a03bf94d25d8e",
+  "sha256": "4ca2ff367cb20404bdf9814afc3cb0a1a5ebc8205b67e2fca97a03bf94d25d8e",
+  "bytes": 923278,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 0.083333,
+    "width": 1280,
+    "height": 720,
+    "frameRate": "24/1",
+    "frameCount": 2,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "UNDER GLASS first join: two local intermediate frames"
+  ],
+  "collections": [
+    "under-glass"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [
+    "continuity-bridge",
+    "optical-flow"
+  ],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_03888a6a361dc1f6267789730d866690918b09398ce5f343ed9d5c066e6a9a19",
+  "sha256": "03888a6a361dc1f6267789730d866690918b09398ce5f343ed9d5c066e6a9a19",
+  "bytes": 19520002,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 30,
+    "width": 1280,
+    "height": 720,
+    "frameRate": "24/1",
+    "frameCount": 720,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "UNDER GLASS continuity revision"
+  ],
+  "collections": [
+    "under-glass"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [
+    "camera-path-correction",
+    "optical-flow",
+    "three-source-composite"
+  ],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

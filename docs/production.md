@@ -118,7 +118,7 @@ not guarantee identical regenerated pixels.
 
 ### Creation-time metadata
 
-Every maintained Veo, MiniMax and Runway submission writes an immutable private
+Every maintained Veo, MiniMax, Runway and Google Omni submission writes an immutable private
 `operations/<request-id>.request.json` after reservation and **before authentication,
 uploads or generation**. Failure to save it prevents the generation call. The
 snapshot preserves the exact prompt (including whitespace), requested model alias
@@ -168,6 +168,13 @@ workflow with `provider: "runway"`. Their native MP4 output is silent. Use
 `runway-account` for a read-only credit check and `reconcile-runway WORKSPACE SHOT_ID`
 to reconcile a matching terminal task's reported credit cost. See
 [Runway setup, supported controls and recovery](runway.md).
+
+Google Omni 1.2 Flash uses `provider: "google-omni"` for native 720p generation,
+visual references and uploaded-video or conversational editing. It reuses Google
+authentication and reserves bounded input/output token costs before submission.
+Use `recover-omni` for an uncertain interaction and `reconcile-omni` for consistent
+saved usage. Offline validation does not establish live account access or output
+quality. See [Omni setup and supported modes](google-omni.md).
 
 `image WORKSPACE request.json [more.json ...] [--reconcile] [--spacing=N]` exercises
 the existing Google image provider with up to three references, bounded output

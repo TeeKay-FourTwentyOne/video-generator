@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_c86d7f1ce6e7ef7798187c5bc943bf151af31d42b537928024521ab3f7188445",
+  "sha256": "c86d7f1ce6e7ef7798187c5bc943bf151af31d42b537928024521ab3f7188445",
+  "bytes": 4718451,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 10,
+    "width": 1280,
+    "height": 720,
+    "frameRate": "24/1",
+    "frameCount": 240,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "under-glass"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "FINAL TEN SECONDS of one continuous photoreal thirty-second scene. Start from the supplied exact frame and preserve its greenhouse, flowers, iron ribs, fogged glass, brick beds, camera position, lens, exposure, colour and focus. This frame is already in the middle of a very slow smooth dolly beside the RIGHT-HAND flower bed, looking diagonally across the bed toward the right greenhouse wall, with the end door at far left. Continue that same gentle forward glide and very gradual rightward camera arc immediately, with no pause, hold or reset. The foreground flowers move past slowly with natural parallax. Remain in this same space with the same fixed lens and level horizon. Do not return to the centre view and do not cut to a new angle.\n\nAs we drift beside the bed, one small ivory bud a little farther along gently opens its petals; fern fronds uncurl nearby. Keep the existing flowers and their stems intact. Near the end a bead of rainwater slips from the edge of a petal. Soft pale morning light from the upper left remains constant. Understated, tactile botanical wonder; no explosive growth, no magical particles and no large lighting change. End still moving very slowly past the living flowers, with no freeze, fade or title.\n\nLandscape 16:9, native 720p, ten continuous seconds. No people, animals, writing, logos, montage, edits, cuts, angle jumps, transition effects or occlusion wipes. Audio is the same subdued greenhouse ambience: roof-water drips, a faint leafy rustle, distant outdoor dawn air. No music, voice or dialogue. Natural movement, not slowed footage.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_2d3a16c4b070172d583d5d2c2696cd3a741827468dae18258dbfd7e0d9fe1107",
+      "provider": "google-omni",
+      "model": "gemini-omni-1.2-flash",
+      "seed": 43173,
+      "createdAt": "2026-12-02T03:31:08.728Z",
+      "parameters": {
+        "durationSeconds": 10,
+        "aspectRatio": "16:9",
+        "resolution": "720p",
+        "generateAudio": true,
+        "mode": "image-to-video"
+      },
+      "requestedModel": "gemini-omni-1.2-flash",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "a0c381a4aa841813695abfd8027f0458cbd934d1411d2568302d8ef9975cc118",
+          "bytes": 1089663,
+          "width": 1280,
+          "height": 720,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "1934503138ffc3765b5151e3726dfabb8f9c030816b39a504efc5540ea39eac9"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

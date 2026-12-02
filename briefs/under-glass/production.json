@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "projectId": "under-glass",
+  "title": "UNDER GLASS",
+  "kind": "film",
+  "status": "review",
+  "statusNote": "Native v3 revises both joins after the director found v2 noticeable. The blur pulse and abrupt camera direction change are addressed locally; exact timing and unchanged audio are verified. Normal-speed playback and director approval remain pending.",
+  "briefPath": "briefs/under-glass/brief.md",
+  "supportingDocuments": [
+    {
+      "label": "Collaboration status",
+      "path": "briefs/under-glass/status.json"
+    },
+    {
+      "label": "Status page guide",
+      "path": "briefs/under-glass/status.md"
+    },
+    {
+      "label": "Continuity treatment",
+      "path": "briefs/under-glass/continuity.md"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace/under-glass-v1",
+    "state": "active"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "v1",
+      "path": "final/v1/film.mp4",
+      "sha256": "71d0d3be230f348b0857a8d3232e8e293147f6f4f0ad54563defb114854523ab",
+      "width": 1280,
+      "height": 720,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 720,
+      "durationSeconds": 30,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v1/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "v2",
+      "path": "final/v2/film.mp4",
+      "sha256": "2eba02909936603835773f4a3037d9e29a2b9d8a54aee1aad183c2e06d6b14f0",
+      "width": 1280,
+      "height": 720,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 720,
+      "durationSeconds": 30,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v2/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "v3",
+      "path": "final/v3/film.mp4",
+      "sha256": "6be22f9714fab8961d16bf51c17e0678d6bd3baafe4a43124c76b384db4d2c4e",
+      "width": 1280,
+      "height": 720,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 720,
+      "durationSeconds": 30,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v3/delivery.json"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "motion",
+        "provider": "Google",
+        "model": "gemini-omni-1.2-flash"
+      },
+      {
+        "purpose": "sound",
+        "provider": "Google",
+        "model": "gemini-omni-1.2-flash"
+      }
+    ],
+    "credits": [
+      {
+        "role": "Concept, direction, edit and verification",
+        "harness": "Codex"
+      }
+    ]
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "v1",
+      "artifactSha256": "71d0d3be230f348b0857a8d3232e8e293147f6f4f0ad54563defb114854523ab",
+      "recordedDate": "2026-12-01",
+      "evidence": "Full decode, 1280 by 720 raster, 720 frames at 24 fps, frame timestamps and source hashes verified. Required project extraction is complete; global search refresh is explicitly deferred.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v2",
+      "artifactSha256": "2eba02909936603835773f4a3037d9e29a2b9d8a54aee1aad183c2e06d6b14f0",
+      "recordedDate": "2026-12-01",
+      "evidence": "Full decode, 1280 by 720 raster, 720 frames at 24 fps, frame timestamps and source hashes verified. Required project extraction is complete; global search refresh is explicitly deferred.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v2",
+      "artifactSha256": "2eba02909936603835773f4a3037d9e29a2b9d8a54aee1aad183c2e06d6b14f0",
+      "recordedDate": "2026-12-01",
+      "evidence": "Agent inspected all exported frames from 228 through 251 and 468 through 491, full-resolution adjacent frames, source context, and the flower movement. Both seam heuristics pass. This is frame inspection, not a full normal-speed playback claim.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v2",
+      "artifactSha256": "2eba02909936603835773f4a3037d9e29a2b9d8a54aee1aad183c2e06d6b14f0",
+      "recordedDate": "2026-12-01",
+      "evidence": "The continuous native-ambience mix passes duration and measured loudness checks. Full audio listening has not been performed.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v2",
+      "artifactSha256": "2eba02909936603835773f4a3037d9e29a2b9d8a54aee1aad183c2e06d6b14f0",
+      "recordedDate": "2026-12-01",
+      "evidence": "Native v2 is available for director review; no approval inferred from generation or technical checks.",
+      "outcome": "pending"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v2",
+      "artifactSha256": "2eba02909936603835773f4a3037d9e29a2b9d8a54aee1aad183c2e06d6b14f0",
+      "recordedDate": "2026-12-01",
+      "evidence": "Director: Check the joins. They are still very noticeable. Both boundaries reopened for revision.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v3",
+      "artifactSha256": "6be22f9714fab8961d16bf51c17e0678d6bd3baafe4a43124c76b384db4d2c4e",
+      "recordedDate": "2026-12-01",
+      "evidence": "Full decode, 1280 by 720 raster, 720 frames at 24 fps, presentation timestamps and original source hashes verified. Inspected composite pixels match the final export; compressed audio packets and decoded PCM match v2. Required extraction is complete for all five project clips; global search refresh deferred.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v3",
+      "artifactSha256": "6be22f9714fab8961d16bf51c17e0678d6bd3baafe4a43124c76b384db4d2c4e",
+      "recordedDate": "2026-12-01",
+      "evidence": "Agent inspected decoded frames 228 through 258 and 468 through 498 plus native-pixel crops and the complete-film overview. The v2 blur pulse is removed and signed camera motion changes gradually through both boundaries. No doubled roof or flower edges observed at inspected scales. This is frame inspection, not a normal-speed playback claim.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v3",
+      "artifactSha256": "6be22f9714fab8961d16bf51c17e0678d6bd3baafe4a43124c76b384db4d2c4e",
+      "recordedDate": "2026-12-01",
+      "evidence": "The v2 soundtrack was copied without re-encoding and its packet and PCM hashes match. Full listening has not been performed.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v3",
+      "artifactSha256": "6be22f9714fab8961d16bf51c17e0678d6bd3baafe4a43124c76b384db4d2c4e",
+      "recordedDate": "2026-12-01",
+      "evidence": "V3 is a local correction for director review. The director rejected the visibility of the earlier joins; no approval of v3 is inferred from technical checks.",
+      "outcome": "pending"
+    }
+  ],
+  "legacyPaths": []
+}
