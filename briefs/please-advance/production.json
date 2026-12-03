@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "projectId": "please-advance",
+  "title": "Please Advance to the Next Slide",
+  "kind": "film",
+  "status": "review",
+  "statusNote": "First 52-second native review is ready. DrawingML artwork and encoded joins inspected; real-time listening and director approval remain pending.",
+  "briefPath": "briefs/please-advance/brief.md",
+  "supportingDocuments": [
+    {
+      "label": "Working script",
+      "path": "briefs/please-advance/script.md"
+    },
+    {
+      "label": "DrawingML method",
+      "path": "briefs/please-advance/method.md"
+    },
+    {
+      "label": "Scene status",
+      "path": "briefs/please-advance/status.json"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace/please-advance-v1",
+    "state": "active"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "draft-v1",
+      "path": "final/draft-v1/film.mp4",
+      "sha256": "e862b1f9bd18226888f92e5a9cdf3bfec2c6ccebdcf92b0fe58971fb8ce69e39",
+      "width": 1920,
+      "height": 1080,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 1248,
+      "durationSeconds": 52,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/draft-v1/delivery.json"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "images",
+        "provider": "Locally authored Office Open XML DrawingML; Keynote native rendering"
+      },
+      {
+        "purpose": "motion",
+        "provider": "Local integer-frame sequence"
+      },
+      {
+        "purpose": "speech",
+        "provider": "ElevenLabs",
+        "model": "eleven_multilingual_v2"
+      },
+      {
+        "purpose": "sound",
+        "provider": "Local synthesis and mixing; CC0 recorded door"
+      }
+    ],
+    "credits": [
+      {
+        "role": "DrawingML artwork, animation and editing",
+        "harness": "Codex"
+      }
+    ]
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "draft-v1",
+      "artifactSha256": "e862b1f9bd18226888f92e5a9cdf3bfec2c6ccebdcf92b0fe58971fb8ce69e39",
+      "recordedDate": "2026-12-03",
+      "evidence": "Full decode, 1248 frames, native dimensions, source hashes, click-window invariants and audio level measurements passed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "draft-v1",
+      "artifactSha256": "e862b1f9bd18226888f92e5a9cdf3bfec2c6ccebdcf92b0fe58971fb8ce69e39",
+      "recordedDate": "2026-12-03",
+      "evidence": "Native DrawingML renders, all slide boundaries and dense jump windows inspected; 15 final encoded samples checked.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "draft-v1",
+      "artifactSha256": "e862b1f9bd18226888f92e5a9cdf3bfec2c6ccebdcf92b0fe58971fb8ce69e39",
+      "recordedDate": "2026-12-03",
+      "evidence": "Cue, transcript and signal checks are complete; uninterrupted listening has not been claimed.",
+      "outcome": "not-claimed"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "draft-v1",
+      "artifactSha256": "e862b1f9bd18226888f92e5a9cdf3bfec2c6ccebdcf92b0fe58971fb8ce69e39",
+      "recordedDate": "2026-12-03",
+      "evidence": "Director review of picture, sound and two-click escape staging remains open.",
+      "outcome": "pending"
+    }
+  ],
+  "legacyPaths": []
+}

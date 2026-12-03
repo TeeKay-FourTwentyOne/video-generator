@@ -74,6 +74,7 @@ Shared canon: [scary-woods](forest_spirit_series_brief.md).
 | [PASSENGER](passenger/README.md) | delivered | — | [Brief](passenger/brief.md) · [Decisions](passenger/decisions.md) · [Record](passenger/production.json) |
 | [PERPETUAL CHECK](perpetual-check/README.md) | published | — | [Brief](perpetual-check/brief.md) · [Description](perpetual-check/description.md) · [Decisions](perpetual-check/decisions.md) · [Record](perpetual-check/production.json) |
 | [PERSONAL BEST](personal-best/README.md) | review | — | [Brief](personal-best/brief.md) · [Record](personal-best/production.json) |
+| [Please Advance to the Next Slide](please-advance/README.md) | review | — | [Brief](please-advance/brief.md) · [Record](please-advance/production.json) |
 | [POLISH](polish/README.md) | published | — | [Brief](polish/brief.md) · [Description](polish/description.md) · [Record](polish/production.json) |
 | [Post-Training](post-training/README.md) | delivered | ai-explains-ai | [Brief](post-training/brief.md) · [Decisions](post-training/decisions.md) · [Record](post-training/production.json) |
 | [A PROACTIVE STEP](proactive-step/README.md) | published | — | [Brief](proactive-step/brief.md) · [Description](proactive-step/description.md) · [Record](proactive-step/production.json) |

@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 1,
+  "projectId": "please-advance",
+  "title": "Please Advance to the Next Slide",
+  "updated": "2026-12-03",
+  "format": "Landscape 16:9; 52-second working cut; 1920 by 1080 at 24 fps",
+  "phase": "review",
+  "logline": "A green emergency-exit figure is trapped in a corporate presentation. Each click buys exactly one stride, and the presenter has no idea.",
+  "overall": "The first 52-second native review is ready: all picture comes from 201 DrawingML images, with ElevenLabs voices and the completed sound mix. Encoded frame checks passed; listening and director approval remain pending.",
+  "next": "Review the cut with sound, especially the long Questions? hold and the two-click escape.",
+  "statuses": {
+    "planned": {
+      "label": "Planned",
+      "tone": "muted",
+      "description": "Written and scheduled; source rendering pending."
+    },
+    "anchored": {
+      "label": "Anchor ready",
+      "tone": "active",
+      "description": "The first frame exists and passed its frame checks."
+    },
+    "generating": {
+      "label": "Generating",
+      "tone": "active",
+      "description": "A provider request is in flight or being polled."
+    },
+    "review": {
+      "label": "Needs review",
+      "tone": "attention",
+      "description": "Material exists and waits for a creative decision."
+    },
+    "revision": {
+      "label": "Revision needed",
+      "tone": "bad",
+      "description": "A specific change was asked for and is not made yet."
+    },
+    "accepted": {
+      "label": "In the cut",
+      "tone": "good",
+      "description": "Accepted by the agent and placed in the edit; not yet approved by the director."
+    },
+    "hold": {
+      "label": "On hold",
+      "tone": "bad",
+      "description": "A decision or authorization blocks the next step."
+    },
+    "dropped": {
+      "label": "Dropped",
+      "tone": "muted",
+      "description": "Cut from the film by decision."
+    },
+    "approved": {
+      "label": "Approved",
+      "tone": "good",
+      "description": "Explicitly approved by the director."
+    }
+  },
+  "scenes": [
+    {
+      "id": "opening",
+      "number": "1",
+      "title": "The ordinary opening",
+      "status": "review",
+      "summary": "The cover and its exit pictogram. Five seconds of corporate music.",
+      "segments": [
+        {
+          "id": "opening-beat",
+          "title": "S01 The ordinary opening",
+          "status": "review",
+          "detail": "The cover and its exit pictogram. Five seconds of corporate music.",
+          "image": "refs/opening-v2.png"
+        }
+      ],
+      "image": "refs/opening-v2.png"
+    },
+    {
+      "id": "org-chart",
+      "number": "2",
+      "title": "Reporting structure",
+      "status": "review",
+      "summary": "Four clicks carry the figure down the reporting lines.",
+      "segments": [
+        {
+          "id": "org-chart-beat",
+          "title": "S02 Reporting structure",
+          "status": "review",
+          "detail": "Four clicks carry the figure down the reporting lines.",
+          "image": "refs/org-chart-v2.png"
+        }
+      ],
+      "image": "refs/org-chart-v2.png"
+    },
+    {
+      "id": "revenue",
+      "number": "3",
+      "title": "Quarterly revenue",
+      "status": "review",
+      "summary": "He runs up the bars and jumps for the exit.",
+      "segments": [
+        {
+          "id": "revenue-beat",
+          "title": "S03 Quarterly revenue",
+          "status": "review",
+          "detail": "He runs up the bars and jumps for the exit.",
+          "image": "refs/revenue-v2.png"
+        }
+      ],
+      "image": "refs/revenue-v2.png"
+    },
+    {
+      "id": "actuals",
+      "number": "4",
+      "title": "Prior Year Actuals",
+      "status": "review",
+      "summary": "The early slide change drops him under the chart baseline.",
+      "segments": [
+        {
+          "id": "actuals-beat",
+          "title": "S04 Prior Year Actuals",
+          "status": "review",
+          "detail": "The early slide change drops him under the chart baseline.",
+          "image": "refs/actuals-v2.png"
+        }
+      ],
+      "image": "refs/actuals-v2.png"
+    },
+    {
+      "id": "questions",
+      "number": "5",
+      "title": "Questions?",
+      "status": "review",
+      "summary": "Two strides from the door. Clicker down. A 6.4-second hold with ventilation alone.",
+      "segments": [
+        {
+          "id": "questions-beat",
+          "title": "S05 Questions?",
+          "status": "review",
+          "detail": "Two strides from the door. Clicker down. A 6.4-second hold with ventilation alone.",
+          "image": "refs/questions-v2.png"
+        }
+      ],
+      "image": "refs/questions-v2.png"
+    },
+    {
+      "id": "rewind",
+      "number": "6",
+      "title": "Could you go back one?",
+      "status": "review",
+      "summary": "The returned chart becomes a step for the jump.",
+      "segments": [
+        {
+          "id": "rewind-beat",
+          "title": "S06 Could you go back one?",
+          "status": "review",
+          "detail": "The returned chart becomes a step for the jump.",
+          "image": "refs/rewind-v2.png"
+        }
+      ],
+      "image": "refs/rewind-v2.png"
+    },
+    {
+      "id": "escape",
+      "number": "7",
+      "title": "The return click",
+      "status": "review",
+      "summary": "He exits on the forward click. Hold the empty deck; a real room door closes.",
+      "segments": [
+        {
+          "id": "escape-beat",
+          "title": "S07 The return click",
+          "status": "review",
+          "detail": "He exits on the forward click. Hold the empty deck; a real room door closes.",
+          "image": "refs/escape-v2.png"
+        }
+      ],
+      "image": "refs/escape-v2.png"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "drawingml",
+      "title": "All picture originates in DrawingML",
+      "status": "decided",
+      "detail": "Director: \u201cIt will consist entirely of images created using the DrawingML language from the Office Open XML specification.\u201d"
+    },
+    {
+      "id": "look",
+      "title": "Corporate template and figure audition",
+      "status": "open",
+      "detail": "The native review contains the proposed corporate template and pictogram. Director approval remains open."
+    },
+    {
+      "id": "ending",
+      "title": "Two-click escape staging",
+      "status": "open",
+      "detail": "The review uses the backward click to jump onto a bar and the return click to enter the Questions? doorway. This is Codex\u2019s proposed staging of the escape."
+    },
+    {
+      "id": "audio",
+      "title": "Voice and final sound treatment",
+      "status": "decided",
+      "detail": "Director: \u201cVoices should come from Elevenlabs.\u201d Use two restrained stock voices; preserve the local timing study as an alternative."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-03",
+      "text": "Director supplied the outline and DrawingML-only visual constraint. Began a local XML render proof and 52-second timing plan."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Audition inspected. Native Keynote import and 201-image export succeeded after a package compatibility correction. Director authorized ElevenLabs voices."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Eight ElevenLabs lines completed. Assembled the native review and inspected final encoded slide joins. Source analysis, transcript and signal checks passed; listening and director approval remain separate."
+    }
+  ],
+  "drafts": [
+    {
+      "version": "draft-v1",
+      "date": "2026-12-03",
+      "title": "First native review",
+      "film": "final/draft-v1/film.mp4",
+      "poster": "refs/questions-v2.png",
+      "fps": 24,
+      "frames": 1248,
+      "width": 1920,
+      "height": 1080,
+      "note": "ElevenLabs voices; five seconds of opening music; the final sound is a recorded door. Real-time listening and director approval are pending.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 120,
+          "sourceFrame": 0,
+          "source": "sources/native-v1.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 120,
+          "frames": 216,
+          "sourceFrame": 120,
+          "source": "sources/native-v1.mp4"
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 336,
+          "frames": 216,
+          "sourceFrame": 336,
+          "source": "sources/native-v1.mp4"
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 552,
+          "frames": 192,
+          "sourceFrame": 552,
+          "source": "sources/native-v1.mp4"
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 744,
+          "frames": 324,
+          "sourceFrame": 744,
+          "source": "sources/native-v1.mp4"
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 1068,
+          "frames": 72,
+          "sourceFrame": 1068,
+          "source": "sources/native-v1.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 1140,
+          "frames": 108,
+          "sourceFrame": 1140,
+          "source": "sources/native-v1.mp4"
+        }
+      ]
+    }
+  ]
+}
