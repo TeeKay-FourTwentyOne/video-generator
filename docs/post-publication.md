@@ -85,6 +85,12 @@ https://github.com/TeeKay-FourTwentyOne/video-generator
    library inputs and analysis; the sealed workspace archive is a separate local
    artifact, including the finished film and standalone audio. Source analysis
    happens before offload; a later edit must fetch its required clips first.
+   A film rendered entirely locally (authored slides, programmatic frames) may
+   have no catalog clips at all. Both commands then report `No catalog clips
+   associated with this project`, the analysis one adding advice to import
+   sources. For such a film that is the expected result, not a failed
+   checkpoint: record that nothing was analyzed or offloaded, note that the
+   archive is the only copy of its sources, and continue.
 5. Stop only the named project's writers and preview servers. Choose final names
    for documentation snapshots and finish local metadata **before** hashing. A
    running generator, renderer or watcher can invalidate the snapshot.

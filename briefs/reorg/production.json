@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "projectId": "reorg",
+  "title": "REORG",
+  "kind": "film",
+  "status": "published",
+  "statusNote": "Published 2026-12-04 from the final-v1-4k master (16:9, 32.0 s, 3840 by 2160). An ordinary slide-deck org chart turns out to be a corner of a much larger organization; each reorganization tangles the reporting lines and inflates the titles while a red pen follows one Analyst; then every box becomes its own report, the lights go out in a wave as titles turn into human words, and the Analyst ends as a wooden plaque reading Gardener among vines and flowers. Every frame is native DrawingML: 648 distinct slides authored as Office Open XML, imported and rendered by Keynote, rasterized from its vector PDF directly at 4K. The director gave notes on a first design and two animatics, approved the third animatic and look stills, and published the 4K. Music is one generated calypso take, unedited. The publication text is the director's edit of the agent's draft. Real-time listening is the director's and is not claimed by the agent.",
+  "briefPath": "briefs/reorg/brief.md",
+  "descriptionPath": "briefs/reorg/description.md",
+  "descriptionSha256": "ea1cb397311088c053efcc2a5b4146cd756d981dea530599a6438b37ce149cf6",
+  "supportingDocuments": [
+    {
+      "label": "Keynote DrawingML capability notes",
+      "path": "briefs/reorg/capability.md"
+    },
+    {
+      "label": "Collaboration status",
+      "path": "briefs/reorg/status.json"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace-archive/reorg-v1",
+    "state": "archived-verified"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "animatic-v1",
+      "path": "final/animatic-v1/reorg-animatic-v1.mp4",
+      "sha256": "b5f882f391cd3c93d792f65f7210ac61fe5b481e40dbc5f8b7f9c561dcd80caa",
+      "width": 1920,
+      "height": 1080,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 720,
+      "durationSeconds": 30,
+      "publishedMaster": false,
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "animatic-v2",
+      "path": "final/animatic-v2/reorg-animatic-v2.mp4",
+      "sha256": "68bde0057ccb8d2ececc2536fbd7d2e76dd48ee854a5a6164d72ede5228fb998",
+      "width": 1920,
+      "height": 1080,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 768,
+      "durationSeconds": 32,
+      "publishedMaster": false,
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "animatic-v3",
+      "path": "final/animatic-v3/reorg-animatic-v3.mp4",
+      "sha256": "086f2eb06ca756e4d15c568c1d8ea0a1a76d2f05c2528366d45128264198e71b",
+      "width": 1920,
+      "height": 1080,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 768,
+      "durationSeconds": 32,
+      "publishedMaster": false,
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "finishing-master",
+      "version": "final-v1-4k",
+      "path": "final/final-v1/reorg-v1-4k.mp4",
+      "sha256": "d51626f5403d2ba9340874c2ef21a9947fa9853298c0ea9584babf823883ae7d",
+      "width": 3840,
+      "height": 2160,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 768,
+      "durationSeconds": 32,
+      "publishedMaster": true,
+      "descriptionCopyPath": "final/final-v1/description.txt",
+      "deliveryRecordPath": "final/final-v1/delivery.json"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "images",
+        "provider": "Locally authored Office Open XML DrawingML; Keynote native rendering"
+      },
+      {
+        "purpose": "motion",
+        "provider": "Local integer-frame slide sequence"
+      },
+      {
+        "purpose": "sound",
+        "provider": "ElevenLabs"
+      }
+    ],
+    "credits": [
+      {
+        "role": "Design, scene model, slide authoring, animation, edit and finish",
+        "model": "Claude Fable 5.2",
+        "harness": "Claude Code"
+      }
+    ]
+  },
+  "publication": {
+    "platform": "YouTube",
+    "url": "https://youtu.be/Wh2_bOdDSSY",
+    "evidence": "public-page-verified",
+    "recordedDate": "2026-12-04",
+    "verifiedDate": "2026-12-04",
+    "platformPublicationDate": "2026-12-04",
+    "artifactVersion": "final-v1-4k"
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "animatic-v3",
+      "artifactSha256": "086f2eb06ca756e4d15c568c1d8ea0a1a76d2f05c2528366d45128264198e71b",
+      "recordedDate": "2026-12-04",
+      "eventDate": "2026-12-03",
+      "evidence": "Low-detail animatic on ones, 768 frames at 24/1 fps, 1920x1080. A contact sheet and test frames were inspected for the red-pen ring, promotion cards, human titles and garden; a font-size ladder measured label size steps under two percent with slides authored six times oversize. Music hits were measured on the picture's bar grid. Watching in real time and listening are not claimed by the agent.",
+      "outcome": "passed"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "animatic-v3",
+      "artifactSha256": "086f2eb06ca756e4d15c568c1d8ea0a1a76d2f05c2528366d45128264198e71b",
+      "recordedDate": "2026-12-04",
+      "eventDate": "2026-12-04",
+      "evidence": "After animatic v3 and the six look stills the director replied that they loved it and asked for the 4K.",
+      "outcome": "approved"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "final-v1-4k",
+      "artifactSha256": "d51626f5403d2ba9340874c2ef21a9947fa9853298c0ea9584babf823883ae7d",
+      "recordedDate": "2026-12-04",
+      "eventDate": "2026-12-04",
+      "evidence": "Full decode verified: 3840x2160, 768 frames at 24/1 fps, 32.0 s. Frames were rasterized from Keynote's vector PDFs directly at 3840x2160 with no model upscaling; a contact sheet across the film and full-resolution crops were inspected. The delivered AAC measured -13.1 LUFS integrated, loudness range 4.5 LU, with a sample peak at 0.0 dBFS; the music take was not normalized or limited. Watching in real time and listening are not claimed by the agent.",
+      "outcome": "passed"
+    },
+    {
+      "type": "publication",
+      "artifactVersion": "final-v1-4k",
+      "artifactSha256": "d51626f5403d2ba9340874c2ef21a9947fa9853298c0ea9584babf823883ae7d",
+      "recordedDate": "2026-12-04",
+      "eventDate": "2026-12-04",
+      "evidence": "The director supplied the published YouTube URL on 2026-12-04 after receiving the final-v1-4k master. The public page was fetched the same day: its title is the film's, its length is 32 seconds, its publication date is 2026-12-04, and its description equals the body of the director-edited description file. The local master hash identifies the delivered file, not the platform transcode.",
+      "outcome": "public-page-verified"
+    }
+  ],
+  "archive": {
+    "manifestPath": "data/workspace-archive/reorg-v1/workspace-archive-manifest.json",
+    "inventorySha256": "76764f4a835561431062730efa8c41fc39e3789784e5398242cf53721c0afa5d",
+    "verifiedDate": "2026-12-04"
+  },
+  "legacyPaths": []
+}

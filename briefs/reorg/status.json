@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "projectId": "reorg",
+  "title": "Reorg",
+  "updated": "2026-12-04",
+  "format": "16:9, 1920 by 1080, 32 s at 24 fps, calypso score on a 95 BPM bar grid; every frame native DrawingML through Keynote",
+  "phase": "published",
+  "logline": "An org chart is reorganized three times. Nobody leaves: the reporting lines tangle and the titles inflate, until every arrow lets go, curls home into its own box, and the lights go out. The last one lit is the Analyst, who ends as a Gardener.",
+  "overall": "Published 2026-12-04 from the native 4K master: https://youtu.be/Wh2_bOdDSSY. The director approved animatic v3 and the look stills, then published the full-quality render. Workspace archived at closeout.",
+  "next": "Nothing outstanding. A later edit starts from a restored copy of the archived workspace.",
+  "statuses": {
+    "planned": {
+      "label": "Planned",
+      "tone": "muted",
+      "description": "Written and budgeted; nothing generated yet."
+    },
+    "anchored": {
+      "label": "Anchor ready",
+      "tone": "active",
+      "description": "The first frame exists and passed its frame checks."
+    },
+    "generating": {
+      "label": "Generating",
+      "tone": "active",
+      "description": "A provider request is in flight or being polled."
+    },
+    "review": {
+      "label": "Needs review",
+      "tone": "attention",
+      "description": "Material exists and waits for a creative decision."
+    },
+    "revision": {
+      "label": "Revision needed",
+      "tone": "bad",
+      "description": "A specific change was asked for and is not made yet."
+    },
+    "accepted": {
+      "label": "In the cut",
+      "tone": "good",
+      "description": "Accepted by the agent and placed in the edit; not yet approved by the director."
+    },
+    "hold": {
+      "label": "On hold",
+      "tone": "bad",
+      "description": "A decision or authorization blocks the next step."
+    },
+    "dropped": {
+      "label": "Dropped",
+      "tone": "muted",
+      "description": "Cut from the film by decision."
+    },
+    "approved": {
+      "label": "Approved",
+      "tone": "good",
+      "description": "Explicitly approved by the director."
+    }
+  },
+  "scenes": [
+    {
+      "id": "stock",
+      "number": "1",
+      "title": "Stock, bars 1-2 (0-5.1 s)",
+      "status": "accepted",
+      "summary": "Page 4 of 212: fifteen blue boxes of a plain Office chart, with connectors running off every edge to the rest of the organization.",
+      "image": "final/hero-v3/beat1-promotion-05.9s.png",
+      "segments": [
+        {
+          "id": "stock-build",
+          "title": "B1a Build by level",
+          "status": "accepted",
+          "detail": "Boxes appear level by level in the first second, then hold. Generic titles: General Manager, Head of Operations, Engineering Lead, Analyst."
+        },
+        {
+          "id": "red-pen",
+          "title": "B1b Red pen",
+          "status": "accepted",
+          "detail": "At 1.5 s someone circles the Analyst in red pen. The ring stays with the box in space through every style until the release."
+        },
+        {
+          "id": "reorg-1",
+          "title": "R1 Reorg 1 at bar 3",
+          "status": "accepted",
+          "detail": "Nobody moves. Five extra reporting arrows grow in, three of them dotted, and every title gains a rank: Analyst becomes Senior Analyst II. A card pinned to the box strikes out the old title and shows the new one for about two and a half seconds; the same card returns at each reorg."
+        }
+      ]
+    },
+    {
+      "id": "wood",
+      "number": "2",
+      "title": "Timber, bars 3-4 (5.1-10.1 s)",
+      "status": "accepted",
+      "summary": "The camera tilts and the chart is engraved timber on ruled paper: slabs with grain that stays fixed to the wood, walnut struts with arrowheads, beads travelling toward each boss.",
+      "image": "final/hero-v3/beat2-timber-08.0s.png",
+      "segments": [
+        {
+          "id": "wood-tilt",
+          "title": "B2a Tilt and unfold",
+          "status": "accepted",
+          "detail": "Dolly-zoom off the slide; slabs gain thickness and swing on the hit, then settle. Colleagues appear at the frame edges."
+        },
+        {
+          "id": "reorg-2",
+          "title": "R2 Reorg 2 at bar 5",
+          "status": "accepted",
+          "detail": "Five more arrows, including second bosses. Titles inflate again: Lead Principal Senior Analyst II."
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "number": "3",
+      "title": "Night, bars 5-8 (10.1-20.2 s)",
+      "status": "accepted",
+      "summary": "The camera pulls back as the light drops: our fifteen lanterns sit inside several hundred colleagues, eleven levels deep. Engraved rays, ruled sky, fog, depth of field.",
+      "image": "final/hero-v3/beat3-night-12.5s.png",
+      "segments": [
+        {
+          "id": "night-reveal",
+          "title": "B3a The whole organization",
+          "status": "accepted",
+          "detail": "Pull-back to the wide view, then a slow sweep across the front of it."
+        },
+        {
+          "id": "reorg-3",
+          "title": "R3 Reorg 3 at bar 7",
+          "status": "accepted",
+          "detail": "Three heads now report to each other in a circle; the General Manager reports to the Talent Lead; a lead reports to the Analyst; one arrow points at an empty outline marked TBH. The Analyst becomes Global Lead Principal Senior Analyst II (Interim)."
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "number": "4",
+      "title": "Release, bars 9-10 (20.2-25.3 s)",
+      "status": "accepted",
+      "summary": "The band comes in. Every arrow detaches at the boss, retracts, and curls round into its own box; as each loop closes, that light flickers out. The wave runs inward from the far edges toward the Analyst while the camera pushes in.",
+      "image": "final/hero-v3/beat4-release-23.6s.png",
+      "segments": [
+        {
+          "id": "curl-home",
+          "title": "B4a Everyone becomes their own report",
+          "status": "accepted",
+          "detail": "Far colleagues first, our fourteen in order of distance, each loop taking three quarters of a second. As each loop starts, the title on that box changes to a human word in italics: Swimmer, Late Sleeper, Whistler, Sister, Stargazer, Friend. Colleagues in the wider organization do the same."
+        },
+        {
+          "id": "last-light",
+          "title": "B4b One light left",
+          "status": "accepted",
+          "detail": "The Analyst's loop closes last. Its light does not go out; it swells into paper."
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "number": "5",
+      "title": "Garden, bars 11-12 and tail (25.3-31.4 s)",
+      "status": "accepted",
+      "summary": "Frontal on the last box as an engraved garden certificate: a timber plaque with grain parting round a knot, titled Gardener; the self-reporting connector grows as a vine with leaves; flowers open on the final chord.",
+      "image": "final/hero-v3/beat5-garden-31.0s.png",
+      "segments": [
+        {
+          "id": "engrave",
+          "title": "B5a Certificate draws on",
+          "status": "accepted",
+          "detail": "Border, wave ground, plaque grain and chamfer hatching are drawn stroke by stroke; the old title dissolves and Gardener is engraved in. Former titles survive as microprint."
+        },
+        {
+          "id": "vine",
+          "title": "B5b Vine and bloom",
+          "status": "accepted",
+          "detail": "The loop grows round the plaque over one bar; blossoms and the large flower behind the plaque open at the final chord (30.3 s). Hold, black at 31.4 s, where the music stops."
+        }
+      ]
+    }
+  ],
+  "drafts": [
+    {
+      "version": "animatic-v1",
+      "date": "2026-12-03",
+      "title": "Animatic v1: low shape count, on twos",
+      "film": "final/animatic-v1/reorg-animatic-v1.mp4",
+      "posterFrame": 470,
+      "fps": 24,
+      "frames": 720,
+      "width": 1920,
+      "height": 1080,
+      "note": "275 distinct DrawingML slides in five decks, Keynote PDF export, Quartz raster. Blocking, camera and reorg timing only; depth of field, full fog and the dense engraving are in the hero stills, not here.",
+      "segments": [
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 0,
+          "frames": 120
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 120,
+          "frames": 192
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 312,
+          "frames": 240
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 552,
+          "frames": 168
+        }
+      ]
+    },
+    {
+      "version": "animatic-v2",
+      "date": "2026-12-03",
+      "title": "Animatic v2: second design, on ones, with the music edit",
+      "film": "final/animatic-v2/reorg-animatic-v2.mp4",
+      "posterFrame": 564,
+      "fps": 24,
+      "frames": 768,
+      "width": 1920,
+      "height": 1080,
+      "note": "Low-detail emit of the same scene the stills use: no depth of field, thin fog, sparse engraving. Music is a generated calypso take with its two band bars repeated once so the garden has music under it; the agent cannot audition audio, so the take and the splice at 24.9 s need a real listen.",
+      "segments": [
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 0,
+          "frames": 121
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 121,
+          "frames": 122
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 243,
+          "frames": 242
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 485,
+          "frames": 121
+        },
+        {
+          "label": "B5",
+          "shot": "B5",
+          "frame": 606,
+          "frames": 162
+        }
+      ]
+    },
+    {
+      "version": "animatic-v3",
+      "date": "2026-12-03",
+      "title": "Animatic v3: red pen, promotion cards, human titles, third music take",
+      "film": "final/animatic-v3/reorg-animatic-v3.mp4",
+      "posterFrame": 564,
+      "fps": 24,
+      "frames": 768,
+      "width": 1920,
+      "height": 1080,
+      "note": "Low-detail emit on ones. Slides are authored six times oversize so Keynote's whole-point font snapping is under two percent of a label. Music is the third generated take, unspliced: hand drums from the top, band entry at 20.2 s, stop at 31.5 s. The agent cannot audition audio.",
+      "segments": [
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 0,
+          "frames": 121
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 121,
+          "frames": 122
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 243,
+          "frames": 242
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 485,
+          "frames": 121
+        },
+        {
+          "label": "B5",
+          "shot": "B5",
+          "frame": 606,
+          "frames": 162
+        }
+      ]
+    },
+    {
+      "version": "final-v1",
+      "date": "2026-12-04",
+      "title": "Full-quality render, native 4K master",
+      "film": "final/final-v1/reorg-v1-1080p.mp4",
+      "posterFrame": 564,
+      "fps": 24,
+      "frames": 768,
+      "width": 1920,
+      "height": 1080,
+      "note": "High-detail emit on ones: 648 distinct DrawingML slides in 54 decks through Keynote, rasterized from the vector PDFs directly at 3840 by 2160 rather than upscaled. The player shows a 720p copy; the 4K master and a 1080p copy are in final/final-v1. Music is the third take. Technical checks only; the agent has not watched it in real time or heard it.",
+      "segments": [
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 0,
+          "frames": 121
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 121,
+          "frames": 122
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 243,
+          "frames": 242
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 485,
+          "frames": 121
+        },
+        {
+          "label": "B5",
+          "shot": "B5",
+          "frame": 606,
+          "frames": 162
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "look-stills-v2",
+      "title": "Sign off on the look stills",
+      "status": "decided",
+      "detail": "Six stills (stock, first promotion, timber, night, release, garden) are in final/hero-v3 with their deck. The full-quality render does not start until these are approved. Director, 2026-12-04, after animatic v3 and the stills: \"Love it.\""
+    },
+    {
+      "id": "music-listen",
+      "title": "Listen to the music",
+      "status": "decided",
+      "detail": "Three generated calypso takes exist. The cut uses the third (more drums, busier arrangement, no vocals requested), which landed on the picture's bar grid without editing. Levels, tempo and the band entry were measured; nobody has heard it yet. The authorization is now fully reserved, so a further take needs a new one. Director, 2026-12-04, after animatic v3 and the stills: \"Love it.\""
+    },
+    {
+      "id": "ones-or-twos",
+      "title": "Full render on ones",
+      "status": "decided",
+      "detail": "Animatic v2 is on ones because the camera no longer rests. Agent recommendation: keep ones for the full render. Rendered on ones."
+    },
+    {
+      "id": "human-titles",
+      "title": "The human titles",
+      "status": "decided",
+      "detail": "Agent choices: Grandfather, Swimmer, Daydreamer, Birdwatcher, Neighbor, Late Sleeper, Whistler, Stargazer, Sister, Dancer, Walker, Reader, Napper, Friend; colleagues draw from a longer list (Night Owl, Kite Flyer, Skipper of Stones, Aunt). The outline marked TBH stays TBH. Stood as built in the published film."
+    },
+    {
+      "id": "title-ladder",
+      "title": "The title ladder",
+      "status": "decided",
+      "detail": "Analyst, Senior Analyst II, Lead Principal Senior Analyst II, Global Lead Principal Senior Analyst II (Interim), Gardener. Everyone else climbs the same way: Head of, VP, SVP; Lead, Senior Lead, Principal Senior Lead. Stood as built in the published film."
+    },
+    {
+      "id": "colleague-loops",
+      "title": "Agent addition: colleagues curl home too",
+      "status": "decided",
+      "detail": "Not only our fifteen: each nearby colleague in the wider organization draws its own self-reporting loop as its light goes out. Stood as built in the published film."
+    },
+    {
+      "id": "pull-back",
+      "title": "Offered: a last pull-back to a whole garden",
+      "status": "decided",
+      "detail": "Agent idea, not built: after the bloom, pull back to show every box in the organization as its own plaque with its own vine. It would cost the sparse last frame. Not built; the published film ends on the sparse last frame."
+    },
+    {
+      "id": "look-stills",
+      "title": "Sign off on the four look stills (first design)",
+      "status": "decided",
+      "detail": "Superseded by the director's notes: the engraved look was kept and moved earlier; the rest was redesigned."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-03",
+      "text": "Capability tests through Keynote, scene model and four emitters built, animatic v1 and hero stills v1 rendered. Awaiting look approval."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Director's notes: larger organization, confused arrows, inflating titles, everyone becomes their own report with the lights going out, Analyst to Gardener, engraved look earlier, flowers and wood at the end, calypso. Scene model and emitters rewritten; two music takes generated; animatic v2 and five stills rendered."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Second notes: third music take with more drums; red-pen ring and promotion cards for the Analyst; human titles at the release; font-size stepping traced to whole-point snapping in Keynote and worked around by authoring oversize slides. Animatic v3 rendered."
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Director approved animatic v3 and the stills and asked for 4K. Full-quality render made on ones and rasterized natively at 3840 by 2160 from Keynote's vector PDFs; 1080p copy derived from it."
+    },
+    {
+      "date": "2026-12-04",
+      "text": "Director published the film and supplied the URL; the public page was checked against the description. Closeout: records, archive, source."
+    }
+  ]
+}

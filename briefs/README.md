@@ -80,6 +80,7 @@ Shared canon: [scary-woods](forest_spirit_series_brief.md).
 | [A PROACTIVE STEP](proactive-step/README.md) | published | — | [Brief](proactive-step/brief.md) · [Description](proactive-step/description.md) · [Record](proactive-step/production.json) |
 | [Book Graphs & Ramsey Numbers](ramsey-books/README.md) | delivered | ai-teaches-math | [Brief](ramsey-books/brief.md) · [Decisions](ramsey-books/decisions.md) · [Record](ramsey-books/production.json) |
 | [The Reassurance Box](reassurance-box/README.md) | unknown | — | [Brief](reassurance-box/brief.md) · [Record](reassurance-box/production.json) |
+| [REORG](reorg/README.md) | published | — | [Brief](reorg/brief.md) · [Description](reorg/description.md) · [Record](reorg/production.json) |
 | [REPEAT](repeat/README.md) | published | — | [Brief](repeat/brief.md) · [Description](repeat/description.md) · [Record](repeat/production.json) |
 | [RETAKE](retake/README.md) | published | — | [Brief](retake/brief.md) · [Description](retake/description.md) · [Record](retake/production.json) |
 | [The Last Gala](russian-ark-ending/README.md) | published | — | [Brief](russian-ark-ending/brief.md) · [Description](russian-ark-ending/description.md) · [Record](russian-ark-ending/production.json) |
