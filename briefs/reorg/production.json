@@ -161,7 +161,7 @@
   ],
   "archive": {
     "manifestPath": "data/workspace-archive/reorg-v1/workspace-archive-manifest.json",
-    "inventorySha256": "76764f4a835561431062730efa8c41fc39e3789784e5398242cf53721c0afa5d",
+    "inventorySha256": "85589259d4a80de86ba50aa1aca5ad24721cb07cfb8d3ed407389f29223f4d9a",
     "verifiedDate": "2026-12-04"
   },
   "legacyPaths": []

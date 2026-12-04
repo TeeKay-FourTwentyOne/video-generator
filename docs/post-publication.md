@@ -205,7 +205,9 @@ The cleanup command accepts video derivatives under `final/` and `finish/`, and
 `soundtrack*.wav|flac|mp3|m4a` under `edit/`; it never recursively deletes a version
 folder. Custom editor derivatives require an exact reviewed path, its SHA-256,
 and a `derivativeClass` on that removal item. Supported classes are `render-cache`
-for videos under `renders/`, `qa-render` for videos under `qa/`, and `complete-mix`
+for videos under `renders/`, `frame-cache` for PNG frames directly under
+`render/<version>/frames/` or `renders/<version>/frames/` of a locally rendered
+film whose authored sources are retained, `qa-render` for videos under `qa/`, and `complete-mix`
 for `master*`, `mix-master*`, `soundtrack*` or `mono-test-*` audio files directly
 under `audio/`. This includes the mixer's `mix-master-v1.premaster.wav`; it still
 requires an explicit derivative class and the reviewed file hash.

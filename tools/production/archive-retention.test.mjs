@@ -13,7 +13,7 @@ async function fixture(t) {
   t.after(() => fs.rm(repo, { recursive: true, force: true }));
   const source = path.join(repo, 'data/workspace/example-v1');
   const root = path.join(repo, 'data/workspace-archive/example-v1');
-  for (const dir of ['final/v1', 'final/v2-4k', 'sources', 'edit', 'refs', 'renders/cache', 'qa', 'audio', 'audio/mix-v3']) await fs.mkdir(path.join(source, dir), { recursive: true });
+  for (const dir of ['final/v1', 'final/v2-4k', 'sources', 'edit', 'refs', 'renders/cache', 'render/v1/frames', 'qa', 'audio', 'audio/mix-v3']) await fs.mkdir(path.join(source, dir), { recursive: true });
   const master = path.join(source, 'final/v2-4k/film.mp4');
   const r = spawnSync('ffmpeg', ['-v', 'error', '-f', 'lavfi', '-i', 'color=black:s=2160x3840:r=24',
     '-frames:v', '1', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', master]);
@@ -30,7 +30,8 @@ async function fixture(t) {
     'edit/mix-v1.wav', 'edit/mix-master-v2-fixed.wav', 'edit/mix-stem.wav',
     'edit/mix-master-v1-stem.wav', 'renders/source.mp4', 'audio/mix-v3/complete.wav',
     'audio/mix-v3/music.wav', 'audio/mix-v3/voice.wav', 'audio/mix-v3/effects.wav',
-    'audio/mix-v3/ambience.wav', 'audio/mix-v3/complete-stem.wav']) await fs.writeFile(path.join(source, file), `fixture ${file}`);
+    'audio/mix-v3/ambience.wav', 'audio/mix-v3/complete-stem.wav',
+    'render/v1/frames/slide-0001.png', 'render/v1/contact.png']) await fs.writeFile(path.join(source, file), `fixture ${file}`);
   const sha256 = createHash('sha256').update(await fs.readFile(master)).digest('hex');
   await archiveWorkspace(repo, 'example-v1');
   const selection = { schemaVersion: 1, slug: 'example-v1', master: { path: 'final/v2-4k/film.mp4', sha256 },
@@ -197,4 +198,20 @@ test('symlink substitutions and an existing receipt are refused', async t => {
   await fs.unlink(path.join(root, 'final/v1/film.mp4'));
   await fs.symlink(path.join(root, 'sources/take.mp4'), path.join(root, 'final/v1/film.mp4'));
   await assert.rejects(applyRetention(repo, plan, receipt), /link or special/);
+});
+
+test('frame caches are removable only as hashed PNG frames inside a version frames folder', async t => {
+  const { repo, root, selection, receipt } = await fixture(t);
+  const file = 'render/v1/frames/slide-0001.png';
+  const sha256 = createHash('sha256').update(await fs.readFile(path.join(root, file))).digest('hex');
+  const item = { path: file, sha256, derivativeClass: 'frame-cache', reason: 'Rasterized frame; authored source retained' };
+  for (const bad of [{ ...item, sha256: undefined }, { ...item, derivativeClass: undefined },
+    { ...item, path: 'render/v1/contact.png' }, { ...item, path: 'refs/portrait.png' }])
+    await assert.rejects(planRetention(repo, { ...selection, remove: [bad] }));
+  const plan = await planRetention(repo, { ...selection, remove: [item] });
+  await applyRetention(repo, plan, receipt);
+  assert.equal((await purgeRetention(repo, receipt)).removedFiles, 1);
+  await assert.rejects(fs.stat(path.join(root, file)), { code: 'ENOENT' });
+  assert.ok((await fs.stat(path.join(root, 'render/v1/contact.png'))).isFile());
+  assert.equal((await verifyArchive(repo, selection.slug)).verified, true);
 });

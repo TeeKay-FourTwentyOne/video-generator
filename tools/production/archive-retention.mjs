@@ -24,6 +24,8 @@ function removable(file, derivativeClass) {
     // Original/source locations and per-shot audio stems remain protected.
     if (/(^|\/)(?:sources?|originals?)(?:\/|\.)/.test(file)) return false;
     if (derivativeClass === 'render-cache') return /^renders\/.+/.test(file) && video.test(file);
+    // Rasterized frame sequences of a locally rendered film; the authored sources they came from stay.
+    if (derivativeClass === 'frame-cache') return /^renders?\/[^/]+\/frames\/[^/]+\.png$/.test(file);
     if (derivativeClass === 'qa-render') return /^qa\/.+/.test(file) && video.test(file);
     if (derivativeClass === 'complete-mix') {
       if (/(?:^|[-_.])stems?(?:[-_.]|$)/.test(path.posix.basename(file))) return false;
