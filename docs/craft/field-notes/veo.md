@@ -516,3 +516,29 @@ first so the room stays pixel-stable, and generate between both, which held hair
 match (`unsharp=5:5:-0.4` here) instead of rerolling for texture; (3) keep the replaced segments exactly
 frame-long in picture and sound so nothing downstream moves, and prove it with per-frame hashes and a
 per-second audio difference against the approved cut.
+
+### A face on pure black passed as a first frame; first = last book-ends make hideable seams but long takes
+RIDE (Quality, 8 s, 9:16). A head-and-shoulders anchor of a woman in clown makeup on a completely black surround, with the
+collar and sleeved shoulders filling the bottom of the frame, was accepted at the first submission and on four more; the
+earlier near-portrait refusals did not recur. Three takes used the same anchor as first and last frame: each returned to it
+by about frame 184, and the next take's frame 0 or 1 differed from it by a mean absolute 1.7 of 255, so 4-frame dissolves
+between takes left no measurable step. The cost is length: every take used nearly its full 8 s, so a beat sheet written at
+4 to 7 s a beat ran about 25% long, and a take cannot be left early because only its last frames match the anchor.
+"Her mouth stays closed the whole time" did not hold (a silent gasp, a toothy grin, an open-mouthed flinch), and "she never
+looks into the camera" failed for about 0.8 s at the tail of one take. A flinch "as if at a loud bang" and a cold light that
+"sweeps onto her face" both came back large (a scream face, a full white-out).
+**Apply:** budget a book-ended performance beat at its full 8 s when planning runtime, or ask for a 6 s take; put the beats
+that must survive in the first five seconds; expect the mouth to open on any strong reaction.
+Source: claude-code · Ride · 2026-12-06
+
+### Exit and prop return in one generation
+From the previous take's last frame, one prompt that timed the car's exit to "the first three seconds", left the stage
+empty, and then rolled a hubcap on from the same wing produced both, in order, with the hubcap wobbling and dropping flat.
+Source: claude-code · Ride · 2026-12-06
+
+- 2026-12-06 · RIDE · Claude Code. A full-figure first=last take under a strong coloured light change kept the body but lost a small costume piece (a cap shrank to a knot for two seconds) and blew out the face; the same anchor under a neutral or low light held. Plan the costume-critical action outside the brightest part of a light cue, or carry it in a closer size.
+- 2026-12-06 · RIDE · Claude Code. "A shiny domed chrome metal disc … rolls on its edge" (written to avoid the word hubcap in a shot that must show no car) returned a dome sliding flat. Name the object when its motion depends on what it is.
+
+- 2026-12-06, RIDE (Claude): a three-word scripted line in an 8 s Veo 3.1 take was followed by a second, garbled spoken sentence in two takes out of three, even with "says once" and "says nothing more for the rest of the shot" in the prompt. The first take, which gave her four seconds of silent business before the line, stayed clean. Put the business before a short line, not after, and check the level envelope and a transcript past the line before cutting.
+
+- 2026-12-06, RIDE (Claude): a seated figure who must stand and pick up the thing she was sitting on passed through it in two takes out of two (once the suitcase through her legs, once her legs through the suitcase), even when the prompt had her step clear and turn to face it. The lift, carry and set-down after that were clean. Start such a shot with her already standing beside the object, or cut in after the rise.

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_fe77186ff6b6a61c1b4bca593ba1e8a5586b970233cd3e977d7d446b51bc5bea",
+  "sha256": "fe77186ff6b6a61c1b4bca593ba1e8a5586b970233cd3e977d7d446b51bc5bea",
+  "bytes": 7473779,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Full-figure view of a woman sitting on an old suitcase, centered in a vertical frame, camera straight in front of her at the height of her chest. One hard white light from above and slightly to the right of the camera lights her and makes a soft-edged pool of light on the floor around the suitcase. Outside the pool the space is dim, not black: a bare black-painted wooden floor fades into shadow, and far behind her a plain black wall is barely visible as very dark grey. Nothing else is visible. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms; the suit is a loose one-piece with long full sleeves gathered at the wrists into small ruffles edged in red and blue, three large red pom-pom buttons down the front, and oversized round-toed red shoes. She sits on a large old tan leather suitcase with dark brown leather corners and two buckled leather straps, plain, with no stickers and no labels, standing on its long edge like a low bench. She looks off to the left. She raises one arm straight out toward the left side of the frame at shoulder height, fist closed, thumb pointing up, and holds it there, leaning a little to the left and looking hopefully to the left. She wiggles the thumb. Nothing comes. Her arm slowly sags, her shoulders drop, and she lowers her hand back to her knee. She sits upright with both hands on her knees, looking off to the left, exactly as at the start. Her mouth stays closed the whole time. She never looks into the camera. Nothing and nobody else enters the frame. Audio: near silence, soft cloth movement. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_0616def3623b7990e5da61b73d465232d1aab1106ec5ee262add58206063504c",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1331609036,
+      "createdAt": "2026-12-06T21:32:29.701Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "d226c40659cfacdb32e3ce7df93df243ca28caeaeb0ca75fadfe19a41b71501c",
+          "bytes": 1627483,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "d226c40659cfacdb32e3ce7df93df243ca28caeaeb0ca75fadfe19a41b71501c",
+          "bytes": 1627483,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "a74850acae45ca739122b80f483261d08a2106147866f4635f76d433117f408b"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

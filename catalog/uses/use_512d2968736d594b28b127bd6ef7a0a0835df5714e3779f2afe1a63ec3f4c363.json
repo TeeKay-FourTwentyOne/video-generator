@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_0f007d4f4105403e888d4da98fe880a592a42c45366b8bcae9afaf6eecbeb854",
+  "projectId": "ride",
+  "editVersion": "edit/v1",
+  "segmentIndex": 1,
+  "shotId": "WIDE",
+  "status": "rendered",
+  "evidence": "saved-frame-edit",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 300,
+    "fps": 24
+  },
+  "timelineStartFrame": 632,
+  "outputSha256": "1e737a6d5c7e02b7e67d2199a69535c1ce86f43b739132f06217381daf50b6ba",
+  "schemaVersion": 1,
+  "id": "use_512d2968736d594b28b127bd6ef7a0a0835df5714e3779f2afe1a63ec3f4c363"
+}

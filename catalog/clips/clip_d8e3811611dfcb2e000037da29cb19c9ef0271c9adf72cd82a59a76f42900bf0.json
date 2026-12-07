@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_d8e3811611dfcb2e000037da29cb19c9ef0271c9adf72cd82a59a76f42900bf0",
+  "sha256": "d8e3811611dfcb2e000037da29cb19c9ef0271c9adf72cd82a59a76f42900bf0",
+  "bytes": 11505268,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Medium close-up of a woman from the chest up, in a vertical frame, camera straight in front of her at the height of her chin. One hard white light from above and slightly to the right of the camera lights her. Behind her the space is dim, not black: a plain black wall is barely visible as very dark grey. Sharp focus on her eyes. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms. She is seated and looks off to the left. She lets out one long breath through her nose, brings one hand up from below the frame and rests her chin in it, and her eyes drift upward, bored. She lets the hand drop out of the frame. Then a strong gust of air blows across her from the left to the right: the loose strands of her hair and her ruffled collar blow toward the right, and she clamps one hand on top of her cap to hold it on. The air settles and she lowers her hand out of the frame. She looks off to the left again, exactly as at the start. Her mouth stays closed the whole time. She never looks into the camera. Nothing and nobody else enters the frame. Audio: near silence, one soft breath, one gust of air. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_4ffb741bad41e06e27cbce527c43319150776e3bd6949950f8f3182411887f05",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1717425382,
+      "createdAt": "2026-12-06T20:34:29.196Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "b566067233b51ae85901879a1e89166f4299864b7b1e4843e5c75d3f51f34fdc",
+          "bytes": 1523533,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "b566067233b51ae85901879a1e89166f4299864b7b1e4843e5c75d3f51f34fdc",
+          "bytes": 1523533,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "6d113b975396370fe41ebc26160d5f416c261652beddbb7fd906633ab1e0f5e0"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

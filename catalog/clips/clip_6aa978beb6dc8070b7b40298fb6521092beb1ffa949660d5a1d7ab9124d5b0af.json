@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_6aa978beb6dc8070b7b40298fb6521092beb1ffa949660d5a1d7ab9124d5b0af",
+  "sha256": "6aa978beb6dc8070b7b40298fb6521092beb1ffa949660d5a1d7ab9124d5b0af",
+  "bytes": 5841991,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Long view of a woman sitting on an old suitcase, small in the lower middle of a vertical frame, alone in a large dark space, camera at standing eye height far in front of her. One hard white light from above makes a soft-edged pool of light on a bare black-painted wooden floor around her. Outside the pool the space is dim, not black: the floor fades into shadow and far behind her a plain black wall is barely visible as very dark grey. The upper half of the frame is empty darkness. Nothing else is visible. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms; the suit is a loose one-piece with long full sleeves gathered at the wrists into small ruffles edged in red and blue, three large red pom-pom buttons down the front, and oversized round-toed red shoes. She sits on a large old tan leather suitcase with dark brown leather corners and two buckled leather straps, plain, with no stickers and no labels, standing on its long edge like a low bench. She sits upright with her hands on her knees and waits. She looks to the left, leans forward a little to look farther to the left, sits back upright, and looks down at her shoes. Her mouth stays closed the whole time. She never looks into the camera. Nothing and nobody else enters the frame. Audio: near silence, faint room tone. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_fa3bdb73e27840a949cbd32c02274c202234e8fcbae1f46c19b2ef441e707ec5",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1668564998,
+      "createdAt": "2026-12-06T20:33:56.724Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "608ec84520cb786efb7d2d5232095af45598a73f7e82603a8c37f63a6eb2b565",
+          "bytes": 1232285,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "a3632e10e8ed572ef3c0ea634cee8342ec046dc2516fb07e46b7da459df197d9"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

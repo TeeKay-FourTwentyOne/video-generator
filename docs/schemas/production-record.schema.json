@@ -40,7 +40,7 @@
           "type": "array", "items": {
             "type": "object", "additionalProperties": false, "required": ["purpose", "provider"],
             "properties": {
-              "purpose": { "enum": ["images", "motion", "speech", "sound", "qa"] },
+              "purpose": { "enum": ["images", "motion", "speech", "sound", "music", "qa"] },
               "provider": { "$ref": "#/$defs/text" },
               "model": { "$ref": "#/$defs/text" }
             }

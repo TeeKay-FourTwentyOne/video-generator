@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_fa8b8c28ad54cd92caaee101fb55a72afacbe995df562c98ae895fe7bcf70f4d",
+  "sha256": "fa8b8c28ad54cd92caaee101fb55a72afacbe995df562c98ae895fe7bcf70f4d",
+  "bytes": 6627194,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Low close view at floor level, in a vertical frame, of the feet of a seated woman: two oversized round-toed glossy red shoes flat on a bare black-painted wooden floor, off-white cotton trouser legs gathered at the ankles into small ruffles edged in red and blue, and behind her legs the lower half of a large old tan leather suitcase with dark brown leather corners and buckled straps. Hard white light from above; a weak yellow light from the left at floor height. Her hands and face are out of frame. Sharp focus on the shoes. The two red shoes rest flat on the floor. A shiny domed chrome metal disc about the size of a dinner plate rolls on its edge into the frame from the left, along the floorboards, toward the shoes. Both shoes lift up off the floor together, and the disc rolls underneath them and on out of the frame to the right. The shoes come back down flat on the floor side by side, exactly as at the start. Nothing else enters the frame. Audio: a metal disc rolling across wooden floorboards, two shoes landing softly. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_a9308a6c516f58fb2960b0acce6c2c48ba3340f4922be05c0811b08cff293fbb",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 21834817,
+      "createdAt": "2026-12-06T20:34:36.664Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "19acb9e6a150fa2541c4fb717da6bd15748ae459142010ce4cc50abf2223f230",
+          "bytes": 1550862,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "19acb9e6a150fa2541c4fb717da6bd15748ae459142010ce4cc50abf2223f230",
+          "bytes": 1550862,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "464a90516f4f985dfcb121fb5ee74c9fcdda1e1d37f2a57f6a21e08add035d9e"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

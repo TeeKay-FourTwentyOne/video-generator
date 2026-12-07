@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_eb20a25bac71bf8f8a4b301c0e0ae8f729a228561b44362738a6156b8e9d610f",
+  "sha256": "eb20a25bac71bf8f8a4b301c0e0ae8f729a228561b44362738a6156b8e9d610f",
+  "bytes": 7953946,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Inside a small old theater with about three hundred seats, seen from the center aisle about eight rows from the stage, camera at standing eye height, vertical frame. The bottom third of the frame is the backs of the heads and shoulders of a seated audience in dark silhouette. Above them is the stage: a bare black-painted wooden floor, a black back wall, and deep red velvet curtains drawn open at both sides under a red velvet valance with gold trim. The whole stage is brightly and evenly lit with warm white stage light. At center stage, a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms; the suit is a loose one-piece with long full sleeves gathered at the wrists into small ruffles edged in red and blue, three large red pom-pom buttons down the front, and oversized round-toed red shoes, sits on a large old tan leather suitcase with dark brown leather corners and two buckled leather straps, plain, with no stickers and no labels, standing on its long edge like a low bench, facing the audience. Immediately to the left of her is a very small rounded two-door car, about waist-high and two meters long, painted bright red with large yellow polka dots and a white roof, with small wheels and chrome hubcaps, one round headlight glowing dim yellow and the other dark, a thin trail of grey smoke from its exhaust pipe, and its windows filled with the faces of at least six people in white clown makeup, red noses and bright curly wigs, pressed against the glass, parked side-on to the audience with its nose pointing to the right. She stands up and bends her knees in one small curtsy toward the audience. Then she picks up the suitcase by its handle with both hands, takes two steps to the door on the near side of the small car, opens it, pushes the suitcase inside, ducks in head first after it, and folds herself into the crowded interior, pulling her oversized red shoes in last. She pulls the door shut. Nobody gets out of the car. The car does not move. The audience applauds; a few people raise their hands above their heads to clap. Audio: loud applause and cheering in a small theater, a small tinny car door closing. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_16334e75bfcb1dc6a25f402dc2455f8aabfdd896a632e1ccf4533524e5f8d0ab",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 59273090,
+      "createdAt": "2026-12-06T20:34:43.294Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "5bd28d9db18dd2f92097b091f22f65d1f6973750b61fd23c8df01c32e3e450bf",
+          "bytes": 1282705,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "56f54b42f255f109799349e79e87109e51d86b0649155bcd96274f979603907e"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

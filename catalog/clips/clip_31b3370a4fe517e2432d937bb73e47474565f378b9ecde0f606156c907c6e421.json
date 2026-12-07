@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_31b3370a4fe517e2432d937bb73e47474565f378b9ecde0f606156c907c6e421",
+  "sha256": "31b3370a4fe517e2432d937bb73e47474565f378b9ecde0f606156c907c6e421",
+  "bytes": 15753069,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Head-and-shoulders close-up of a woman facing the camera, centered in a vertical frame, camera at her eye level. One hard white light from above and slightly to the right of the camera lights her face and collar. Everything behind and around her is completely black. Sharp focus on her eyes. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms. She looks past the camera to the left. Suddenly she flinches hard, as if at a loud bang: her shoulders jump and her eyes squeeze shut. She opens one eye, then the other. A weak yellow light flickers on from below and to the left, lighting the underside of her chin and jaw, stuttering on and off, then mostly staying on. She looks to the left at her own eye level and finds nothing there, then lowers her eyes far down and to the left and stares at something small near the ground. Her eyebrows rise. Her eyes follow something rolling along the ground from the left, across to the right, and out of sight. She looks back down to the left. Her mouth stays closed the whole time. She never looks into the camera. Audio: near silence. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_8bef10f8dd854d237e6421a11028831ed1d4c42ab0098f58609490ad2b6062fd",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 770083710,
+      "createdAt": "2026-12-06T07:45:30.290Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "8e925246b06d4a8f9f921aadf573799cd4b8549e1d347d874f005e87603c910f",
+          "bytes": 1648126,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "23485eaba307ea28072f7ac926f4f1795c8188a8af829dafff7368439bd688f6",
+          "bytes": 1634179,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "abdc66964494fef0f28b010821a0b2c1f85b97ebbd707985b5becb50fcb3444e"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

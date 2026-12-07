@@ -1,0 +1,246 @@
+{
+ "schemaVersion": 1,
+ "projectId": "ride",
+ "title": "RIDE",
+ "kind": "film",
+ "status": "published",
+ "statusNote": "Published 2026-12-06 from the v7-4k finishing master (9:16, 19.5 s, 2160 by 3840). A clown sits on a suitcase with her thumb out. A polite off-screen driver offers heated seats; she refuses and it leaves under a red light with \"Your loss!\". Something small backfires and honks; she tells the lens \"I have a type\", the lights come up on a theater, and she climbs into a car full of clowns, leaving the suitcase on the stage. The spine was the director's; v1 followed it as a single close-up. The director then asked for wider coverage (v2), offered the agent an independent re-edit to 20 to 25 seconds with music and speaking drivers (v3), and directed the trims and retakes that followed: one ride instead of three, two further takes of the line, the look-down cut, and a second take of the reveal. The director approved v7. The line is the third take's own voice; the driver is text-to-speech; music and effects are generated. Real-time listening is the director's and is not claimed by the agent.",
+ "briefPath": "briefs/ride/brief.md",
+ "descriptionPath": "briefs/ride/description.md",
+ "descriptionSha256": "484795cc135ebd8b8819f8f02094af15c30fdba3a608b8caa28ae51a352ba539",
+ "supportingDocuments": [
+  {
+   "label": "Collaboration status",
+   "path": "briefs/ride/status.json"
+  },
+  {
+   "label": "Status page guide",
+   "path": "briefs/ride/status.md"
+  }
+ ],
+ "workspace": {
+  "path": "data/workspace-archive/ride-v1",
+  "state": "archived-verified"
+ },
+ "artifacts": [
+  {
+   "role": "native-review",
+   "version": "v1",
+   "path": "final/v1/film.mp4",
+   "sha256": "1e737a6d5c7e02b7e67d2199a69535c1ce86f43b739132f06217381daf50b6ba",
+   "width": 1080,
+   "height": 1920,
+   "fps": {
+    "numerator": 24,
+    "denominator": 1
+   },
+   "frames": 944,
+   "durationSeconds": 39.333333333333336,
+   "publishedMaster": false,
+   "deliveryRecordPath": "final/v1/delivery.json",
+   "retention": "removed-intermediate"
+  },
+  {
+   "role": "native-review",
+   "version": "v2",
+   "path": "final/v2/film.mp4",
+   "sha256": "d969862ccc65d0924477836a3e31599e71cf388920d4fc0e3846ba0346f22080",
+   "width": 1080,
+   "height": 1920,
+   "fps": {
+    "numerator": 24,
+    "denominator": 1
+   },
+   "frames": 1073,
+   "durationSeconds": 44.708333333333336,
+   "publishedMaster": false,
+   "deliveryRecordPath": "final/v2/delivery.json",
+   "retention": "removed-intermediate"
+  },
+  {
+   "role": "native-review",
+   "version": "v3",
+   "path": "final/v3/film.mp4",
+   "sha256": "33153458c257583d43ec01d26ccc8ff393b7a2807bba56b32206fbdc6a330e38",
+   "width": 1080,
+   "height": 1920,
+   "fps": {
+    "numerator": 24,
+    "denominator": 1
+   },
+   "frames": 591,
+   "durationSeconds": 24.625,
+   "publishedMaster": false,
+   "deliveryRecordPath": "final/v3/delivery.json",
+   "retention": "removed-intermediate"
+  },
+  {
+   "role": "native-review",
+   "version": "v4",
+   "path": "final/v4/film.mp4",
+   "sha256": "200f69069251f1549e5ec29002fd604ad0f9111560b998c7e2d287498606ff17",
+   "width": 1080,
+   "height": 1920,
+   "fps": {
+    "numerator": 24,
+    "denominator": 1
+   },
+   "frames": 487,
+   "durationSeconds": 20.291666666666668,
+   "publishedMaster": false,
+   "deliveryRecordPath": "final/v4/delivery.json",
+   "retention": "removed-intermediate"
+  },
+  {
+   "role": "native-review",
+   "version": "v5",
+   "path": "final/v5/film.mp4",
+   "sha256": "ebe46ae97c8a3efeb0fddd93dd64aa70755427e7a178cfb6f6d252f8e4bbe40a",
+   "width": 1080,
+   "height": 1920,
+   "fps": {
+    "numerator": 24,
+    "denominator": 1
+   },
+   "frames": 491,
+   "durationSeconds": 20.458333333333332,
+   "publishedMaster": false,
+   "deliveryRecordPath": "final/v5/delivery.json",
+   "retention": "removed-intermediate"
+  },
+  {
+   "role": "native-review",
+   "version": "v6",
+   "path": "final/v6/film.mp4",
+   "sha256": "397944f233b20a67e025c92013940dcefb4a69fc99662f64327d0dcead2155cd",
+   "width": 1080,
+   "height": 1920,
+   "fps": {
+    "numerator": 24,
+    "denominator": 1
+   },
+   "frames": 483,
+   "durationSeconds": 20.125,
+   "publishedMaster": false,
+   "deliveryRecordPath": "final/v6/delivery.json",
+   "retention": "removed-intermediate"
+  },
+  {
+   "role": "native-review",
+   "version": "v7",
+   "path": "final/v7/film.mp4",
+   "sha256": "fc2341587b59b8026c400c627044b8d47351ebee0ce3f2e8429c9f723ec894cb",
+   "width": 1080,
+   "height": 1920,
+   "fps": {
+    "numerator": 24,
+    "denominator": 1
+   },
+   "frames": 468,
+   "durationSeconds": 19.5,
+   "publishedMaster": false,
+   "deliveryRecordPath": "final/v7/delivery.json",
+   "retention": "removed-intermediate"
+  },
+  {
+   "role": "finishing-master",
+   "version": "v7-4k",
+   "path": "final/v7-4k/film.mp4",
+   "sha256": "8307ddf3e91cf7d99ec08e3003291c6bcc902f0cacf542fb11067a77389904bb",
+   "width": 2160,
+   "height": 3840,
+   "fps": {
+    "numerator": 24,
+    "denominator": 1
+   },
+   "frames": 468,
+   "durationSeconds": 19.5,
+   "publishedMaster": true,
+   "descriptionCopyPath": "final/v7-4k/description.txt",
+   "deliveryRecordPath": "final/v7-4k/delivery.json"
+  }
+ ],
+ "production": {
+  "providers": [
+   {
+    "purpose": "images",
+    "provider": "Google",
+    "model": "Gemini 3 Pro Image"
+   },
+   {
+    "purpose": "motion",
+    "provider": "Google Vertex AI",
+    "model": "Veo 3.1"
+   },
+   {
+    "purpose": "speech",
+    "provider": "ElevenLabs",
+    "model": "Voice design (eleven_ttv_v3); speech-to-speech (eleven_multilingual_sts_v2); text-to-speech (eleven_multilingual_v2)"
+   },
+   {
+    "purpose": "sound",
+    "provider": "ElevenLabs",
+    "model": "Sound effects"
+   },
+   {
+    "purpose": "music",
+    "provider": "ElevenLabs",
+    "model": "Music"
+   }
+  ],
+  "credits": [
+   {
+    "role": "Brief adaptation, coverage, direction of takes, edit, sound design, mix, 4K finish and review preparation",
+    "harness": "Claude Code"
+   },
+   {
+    "role": "Local picture rendering, sound mixing and finishing",
+    "harness": "FFmpeg, OpenCV, NumPy, SciPy and Real-ESRGAN"
+   }
+  ]
+ },
+ "publication": {
+  "platform": "YouTube",
+  "url": "https://youtube.com/shorts/wtgQIjANbycv",
+  "evidence": "public-page-verified",
+  "recordedDate": "2026-12-06",
+  "verifiedDate": "2026-12-06",
+  "platformPublicationDate": "2026-12-06",
+  "artifactVersion": "v7-4k"
+ },
+ "reviewEvents": [
+  {
+   "type": "technical-check",
+   "artifactVersion": "v7",
+   "artifactSha256": "fc2341587b59b8026c400c627044b8d47351ebee0ce3f2e8429c9f723ec894cb",
+   "recordedDate": "2026-12-06",
+   "eventDate": "2026-12-06",
+   "evidence": "Assembler verified full decode, 1080x1920, 468 frames at 24/1 fps and the source hashes. The cut was inspected on contact sheets and dense frame crops; the join from the reveal take to the exit take was chosen by frame difference. The v6 mix, which v7 changes only after the line, measured -13.8 LUFS integrated with a -1.1 dBFS peak. Playback at speed, listening and artistic review are not claimed by the agent.",
+   "outcome": "passed"
+  },
+  {
+   "type": "technical-check",
+   "artifactVersion": "v7-4k",
+   "artifactSha256": "8307ddf3e91cf7d99ec08e3003291c6bcc902f0cacf542fb11067a77389904bb",
+   "recordedDate": "2026-12-06",
+   "eventDate": "2026-12-06",
+   "evidence": "The finishing command verified full decode, 2160x3840, 468 frames at 24/1 fps, colour tags, and that the audio packets and decoded PCM equal the v7 base. Counterparts: Real-ESRGAN 2x upscales (animevideov3-x2) of the two local renders and a native 4K black. Full-resolution crops of four frames and a contact sheet of the master inspected. Listening and artistic review of the 4K file are not claimed.",
+   "outcome": "passed"
+  },
+  {
+   "type": "publication",
+   "artifactVersion": "v7-4k",
+   "artifactSha256": "8307ddf3e91cf7d99ec08e3003291c6bcc902f0cacf542fb11067a77389904bb",
+   "recordedDate": "2026-12-06",
+   "eventDate": "2026-12-06",
+   "evidence": "The director supplied the published YouTube URL on 2026-12-06 after receiving the v7-4k master. The public page was fetched the same day: its title is the film's, its length is 20 seconds, its publication date is 2026-12-06, and its description equals the body of the description file. The local master hash identifies the delivered file, not the platform transcode.",
+   "outcome": "public-page-verified"
+  }
+ ],
+ "legacyPaths": [],
+ "archive": {
+  "manifestPath": "data/workspace-archive/ride-v1/workspace-archive-manifest.json",
+  "inventorySha256": "4f513dbc3d55ef19b080cb7e1eac52ef6933e025fca7af8db5589c2fa608bd70",
+  "verifiedDate": "2026-12-06"
+ }
+}

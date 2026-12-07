@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_f21335952931f22de4a827cb25bfbb1f246e11b8e3e921ed636c7c146e82aa4a",
+  "sha256": "f21335952931f22de4a827cb25bfbb1f246e11b8e3e921ed636c7c146e82aa4a",
+  "bytes": 14736565,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Head-and-shoulders close-up of a woman facing the camera, centered in a vertical frame, camera at her eye level. One hard white light from above and slightly to the right of the camera lights her face and collar. Everything behind and around her is completely black. Sharp focus on her eyes. A weak yellow light from below and to the left flickers on the underside of her chin and jaw. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms. She is looking far down and to the left. She lets out one short sigh through her nose, her shoulders rising and dropping in a small resigned shrug. Then she lifts her eyes to the camera lens, one eyebrow slightly raised, and says once, in a low, dry, wry voice, a little resigned, at a natural unhurried conversational pace: \"I have a type.\" After the line she closes her mouth and says nothing more for the rest of the shot. She holds the look into the lens, and one corner of her closed mouth lifts in a small rueful half-smile. She speaks only that one sentence, one time. Audio: one short sigh, then her voice, quiet, close and dry; nothing else, and silence after the line. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_d1ba8fc37b237c967ac2b2c9046f862be2f21ea0bfc0dfaf961410f1ef2cd805",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 722692167,
+      "createdAt": "2026-12-07T02:32:10.650Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "23485eaba307ea28072f7ac926f4f1795c8188a8af829dafff7368439bd688f6",
+          "bytes": 1634179,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "466e97ea073f8a3052490dedeb7243addca8b879decb3ba478718c397d7ad732"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_8a64583ab7f419a4e6deddb260b444425d19abbf87ffaf2e8f1cfd88af79432b",
+  "sha256": "8a64583ab7f419a4e6deddb260b444425d19abbf87ffaf2e8f1cfd88af79432b",
+  "bytes": 9167912,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Full-figure view of a woman sitting on an old suitcase, centered in a vertical frame, camera straight in front of her at the height of her chest. One hard white light from above and slightly to the right of the camera lights her and makes a soft-edged pool of light on the floor around the suitcase. Outside the pool the space is dim, not black: a bare black-painted wooden floor fades into shadow, and far behind her a plain black wall is barely visible as very dark grey. Nothing else is visible. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms; the suit is a loose one-piece with long full sleeves gathered at the wrists into small ruffles edged in red and blue, three large red pom-pom buttons down the front, and oversized round-toed red shoes. She sits on a large old tan leather suitcase with dark brown leather corners and two buckled leather straps, plain, with no stickers and no labels, standing on its long edge like a low bench. She looks off to the left. A very bright, cold blue-white light sweeps quickly onto her from the left side of the frame at the height of her face and stays there, hard and steady, throwing her long shadow across the floor to the right. She raises one forearm in front of her eyes and leans back away from the light. She lowers the arm slowly and looks toward the light with a doubtful face. Then the blue-white light swings away and off her; for a moment a deep red glow lights her from the right side and fades. A strong gust of air blows across her from the left to the right: her ruffled collar and sleeves flap and she clamps one hand on top of her cap to hold it on. The air settles. She brushes off one knee with her hand, then sits upright with both hands on her knees, looking off to the left, exactly as at the start. Her mouth stays closed the whole time. She never looks into the camera. Nothing and nobody else enters the frame. Audio: near silence, one gust of air, cloth flapping. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_821ff6f5ba5f6cee6b581ccb94e4f3f229bcf6ad7ece9e31252b9755b719747b",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 2137637620,
+      "createdAt": "2026-12-06T20:34:09.623Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "d226c40659cfacdb32e3ce7df93df243ca28caeaeb0ca75fadfe19a41b71501c",
+          "bytes": 1627483,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "d226c40659cfacdb32e3ce7df93df243ca28caeaeb0ca75fadfe19a41b71501c",
+          "bytes": 1627483,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "b42f4a62533c0dc449e382e56e69ed1ba9f760558ad91316c713c734ee239934"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

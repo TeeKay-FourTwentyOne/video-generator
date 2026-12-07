@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_4ee958b8c548c3caa3943cf9bce1d74fba31bbe76f85d09b1d1405b406ad397e",
+  "sha256": "4ee958b8c548c3caa3943cf9bce1d74fba31bbe76f85d09b1d1405b406ad397e",
+  "bytes": 15843862,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Head-and-shoulders close-up of a woman facing the camera, centered in a vertical frame, camera at her eye level. One hard white light from above and slightly to the right of the camera lights her face and collar. Everything behind and around her is completely black. Sharp focus on her eyes. A weak yellow light from below and to the left flickers on the underside of her chin and jaw. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms. She is looking far down and to the left, at something small and ridiculous on the floor. Straight away she turns her eyes up to the camera lens, lifts one eyebrow, and with a small one-shouldered shrug says at a quick, easy, conversational pace, dry and amused, like a confession to a friend: \"I have a type.\" As she finishes the line a crooked, knowing half-smile pulls up one corner of her closed mouth and she gives one tiny helpless tilt of the head, still looking into the lens. She holds that wry look. The whole thing is light, quick and funny, never slow, never solemn. Audio: her voice, close and dry, a low, warm, wry woman's voice; nothing else. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_48e93471485c94f996349da3432394da5a429ac7c0ce7405fed57e341b8f6b6c",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 2163627715,
+      "createdAt": "2026-12-07T01:31:05.995Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "23485eaba307ea28072f7ac926f4f1795c8188a8af829dafff7368439bd688f6",
+          "bytes": 1634179,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "47f8dd413cdac68dbc64f70acbb465bacee1bb45b2b41765fa1c86b7c378cae1"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

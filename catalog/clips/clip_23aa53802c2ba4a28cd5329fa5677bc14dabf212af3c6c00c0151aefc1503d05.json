@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_23aa53802c2ba4a28cd5329fa5677bc14dabf212af3c6c00c0151aefc1503d05",
+  "sha256": "23aa53802c2ba4a28cd5329fa5677bc14dabf212af3c6c00c0151aefc1503d05",
+  "bytes": 14602608,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Head-and-shoulders close-up of a woman facing the camera, centered in a vertical frame, camera at her eye level. One hard white light from above and slightly to the right of the camera lights her face and collar. Everything behind and around her is completely black. Sharp focus on her eyes. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms. She looks past the camera to the left. A very bright, cold blue-white light sweeps quickly onto her face from the left side of the frame and stays there, hard and steady. She squints and draws her head back slightly. She looks down and to the left at something out of frame, slowly up, and slowly back down; she raises one eyebrow and gives one very small shake of her head. Then the blue-white light swings away and off her face; for a moment a deep red glow lights the right side of her face and fades. A gust of air blows the loose strands of her hair and her ruffled collar toward the right, and they settle. She looks past the camera to the left again, exactly as at the start. Her mouth stays closed the whole time. She never looks into the camera. Audio: near silence, one gust of air. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_810b32d5ec2167ca572c5bdc4ea4383e39f7a9d85f135e7c223f384de168335f",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1137606975,
+      "createdAt": "2026-12-06T07:45:23.746Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "8e925246b06d4a8f9f921aadf573799cd4b8549e1d347d874f005e87603c910f",
+          "bytes": 1648126,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "8e925246b06d4a8f9f921aadf573799cd4b8549e1d347d874f005e87603c910f",
+          "bytes": 1648126,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "fdd6a32833bcdb788999ef1587c7858479a2df27bdc28afde03455edc248a7a2"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

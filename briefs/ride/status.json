@@ -1,0 +1,1137 @@
+{
+ "schemaVersion": 1,
+ "projectId": "ride",
+ "title": "RIDE",
+ "updated": "2026-12-06",
+ "format": "Portrait · 2160 × 3840 (4K master) · 9:16 · 19.5 seconds · 24 fps (v7)",
+ "phase": "published",
+ "logline": "A clown sits on a suitcase with her thumb out. A polite car with heated seats offers a ride; no. \"Your loss!\" Something tiny backfires and honks. \"I have a type.\" The lights come up on a theater and a small car full of clowns.",
+ "overall": "Published 2026-12-06 from the 4K master of v7: https://youtube.com/shorts/wtgQIjANbycv. 19.5 seconds. The workspace is being closed out and archived.",
+ "next": "Nothing open. Later edits start from a restored copy of the archive.",
+ "statuses": {
+  "planned": {
+   "label": "Planned",
+   "tone": "muted",
+   "description": "Written and planned; no material generated for this beat."
+  },
+  "anchored": {
+   "label": "Anchor ready",
+   "tone": "active",
+   "description": "The first frame exists and passed its frame checks."
+  },
+  "generating": {
+   "label": "Generating",
+   "tone": "active",
+   "description": "A provider request is in flight or being polled."
+  },
+  "review": {
+   "label": "Needs review",
+   "tone": "attention",
+   "description": "Material exists and waits for a creative decision."
+  },
+  "revision": {
+   "label": "Revision needed",
+   "tone": "bad",
+   "description": "A specific change was asked for and is not made yet."
+  },
+  "accepted": {
+   "label": "In the cut",
+   "tone": "good",
+   "description": "Accepted by the agent and placed in the edit; not yet approved by the director."
+  },
+  "hold": {
+   "label": "On hold",
+   "tone": "bad",
+   "description": "A decision or authorization blocks the next step."
+  },
+  "dropped": {
+   "label": "Dropped",
+   "tone": "muted",
+   "description": "Cut from the film by decision."
+  },
+  "approved": {
+   "label": "Approved",
+   "tone": "good",
+   "description": "Explicitly approved by the director."
+  }
+ },
+ "scenes": [
+  {
+   "id": "identity",
+   "number": "P0",
+   "title": "Her",
+   "status": "review",
+   "summary": "From the director's reference image: same face, grey-green eyes, untidy bun, tilted cap, blue stars at the eyes, red painted nose, striped cotton ruff. New: a loose off-white cotton suit with long full sleeves, red-and-blue wrist ruffles, three red pom-pom buttons, red shoes.",
+   "image": "refs/P0-a1.png",
+   "segments": [
+    {
+     "id": "p0",
+     "title": "P0 Character sheet: front, three-quarter and full figure",
+     "status": "review",
+     "detail": "Generated once from the reference image; face, hair, cap, makeup and collar held, and the suit covers her shoulders and arms. Used as the identity reference for every anchor. Waits for the director's eye.",
+     "image": "refs/P0-a1.png"
+    }
+   ]
+  },
+  {
+   "id": "coverage",
+   "number": "P5–P9",
+   "title": "Wider coverage: the suitcase (in v2)",
+   "status": "accepted",
+   "summary": "Proposal after the director's note on v1. She waits sitting on a large old suitcase in a pool of light; the film cuts between the existing close-up, a new full view and the reveal, all on one axis. The rides stay light and sound, and nothing but her, the suitcase and black boards is seen before the reveal. Full sequence in coverage.md.",
+   "image": "refs/P5-c1.png",
+   "segments": [
+    {
+     "id": "p5",
+     "title": "P5 Full view: the neutral seat (10% closer)",
+     "status": "accepted",
+     "image": "refs/P5-c1.png",
+     "detail": "Four takes from this frame are in v2. The wait: sigh, chin in hand, a look at her bare wrist (her mouth opens on the sigh). Ride one: forearm over her eyes, then a hand on her cap under the red glow; there is a small flare point in frame and no knee brush. Ride two: she smooths her collar; she never half rises, and the wave is not used because her cap shrinks during it. Ride three: both shoes leave the floor; the suitcase front changes during the jump."
+    },
+    {
+     "id": "p9",
+     "title": "P9 Chest-up view",
+     "status": "accepted",
+     "image": "refs/P9-a1.png",
+     "detail": "One take, two uses in v2: chin in hand during the wait, and her hand coming off her cap after ride one. A tuft of hair flies off in the gust; the cut avoids those frames."
+    },
+    {
+     "id": "p6",
+     "title": "P6 Long view (optional, the agent's idea)",
+     "status": "accepted",
+     "image": "refs/P6-a1.png",
+     "detail": "Opens v2: two seconds of her small in the pool of light, then the portrait."
+    },
+    {
+     "id": "p7",
+     "title": "P7 Shoe insert (optional)",
+     "status": "accepted",
+     "image": "refs/P7-a1.png",
+     "detail": "In v2 at 1.6x. The object came out as a chrome dome sliding flat, not a hubcap rolling on its edge; her shoes lift and it passes under."
+    },
+    {
+     "id": "p8",
+     "title": "P8 The reveal, seated",
+     "status": "accepted",
+     "image": "refs/P8-a1.png",
+     "detail": "In v2. She stands, bobs, carries the suitcase to the door and climbs in. The suitcase does not go in: it is left on the stage. A new exit take was made from this take's last frame, so the car leaves, the suitcase stays, and the hubcap rolls on and drops flat beside it. Second take (R1c), in v7: generated to end on the frame the exit starts from. Her legs pass through the suitcase as she rises (frames 26-32), so the film uses it from frame 34, with her already standing behind the suitcase. Clean lift, carry and climb. Extra red spots on her trousers."
+    }
+   ]
+  },
+  {
+   "id": "close-up",
+   "number": "0.0–27.5 s",
+   "title": "The close-up",
+   "status": "review",
+   "summary": "0.00–26.33 s in v1. One unbroken head-and-shoulders take on black, three hidden seams, a slow 8% push. Two rides arrive as light and sound; ride one is held out of v1.",
+   "segments": [
+    {
+     "id": "p1",
+     "title": "P1 The neutral close-up anchor",
+     "status": "accepted",
+     "detail": "First attempt. First and last frame of O, C1 and C2, first frame of C3a. The video model accepted a face on pure black at the first submission.",
+     "image": "refs/P1-a1.png"
+    },
+    {
+     "id": "p2",
+     "title": "P2 The yellow close-up anchor",
+     "status": "accepted",
+     "detail": "Chained from P1 (only her eyes changed); the weak yellow underlight was added with a local grade.",
+     "image": "refs/P2-y1.png"
+    },
+    {
+     "id": "o",
+     "title": "O She waits",
+     "status": "accepted",
+     "detail": "In v1 at 0.00–3.38 s: she looks right, then back left, and settles."
+    },
+    {
+     "id": "c1",
+     "title": "C1 Ride one",
+     "status": "review",
+     "detail": "Shot, held out of v1, present in the three-ride alternate. The glare whites out her face for about a second, she looks up, a red glow passes, then she turns to full profile. The refusal (eyebrow, head shake) is not played. See the decision on two or three rides. Not in v4: ride one is cut."
+    },
+    {
+     "id": "c2",
+     "title": "C2 Ride two",
+     "status": "accepted",
+     "detail": "In v1 at 3.38–10.88 s. The temptation reads. Her mouth opens twice without sound (a small gasp, a toothy grin), against the mouth-closed rule. The warm light leaves to her right, comes back from the left and fades; the sound follows it (the car pulls forward, backs up for a second polite tap, then leaves)."
+    },
+    {
+     "id": "c3a",
+     "title": "C3a Ride three arrives",
+     "status": "accepted",
+     "detail": "In v1 at 10.88–18.38 s. Flinch on the backfire, yellow flicker from below, the look travels down and to the left. Flagged: for about 0.8 s near the end she stares straight ahead, close to the lens, before lowering her eyes. Not in v6: its end does not join the third take of the line."
+    },
+    {
+     "id": "c3b",
+     "title": "C3b The line",
+     "status": "accepted",
+     "detail": "In v1 at 18.38–26.33 s. Eyes shut, an upward look on the breath out, eyes to the lens, the line at 22.9–24.5 s, then a closed-lip smile (larger than \"barely\"). The laugh starts 0.3 s after the line and runs 1.5 s over her face before the cut. No burned-in subtitle. Replaced in v4 by a second take (C3c): eyes up to the lens at once, the line at 0.7–1.7 s with raised brows and an open smile, a look aside, and a smile back to the lens. The take goes on to speak a second, garbled sentence, so it is used for 2.75 s only. The take's own voice is used, not the designed one. Third take (C3d), in v5: no sigh or shrug before the line; she speaks at 0.5 s as her eyes rise, done by 1.4 s, then a level closed-mouth look. It then speaks again, garbled, so 2.9 s is used."
+    }
+   ],
+   "image": "refs/P1-a1.png"
+  },
+  {
+   "id": "reveal",
+   "number": "27.5–38.0 s",
+   "title": "The reveal",
+   "status": "review",
+   "summary": "26.33–39.33 s in v1. Dark for half a second, lights bump, she folds into the car, the car leaves right, the hubcap rolls back on and drops. Blackout. The takes are retimed to 1.25× to keep the film under 40 s.",
+   "segments": [
+    {
+     "id": "p3",
+     "title": "P3 The car sheet",
+     "status": "accepted",
+     "detail": "First attempt. Front wheel on the audience side has no hubcap.",
+     "image": "refs/P3-a1.png"
+    },
+    {
+     "id": "p4",
+     "title": "P4 The wide, lit",
+     "status": "accepted",
+     "detail": "Second attempt (the first put her in front of a larger car). The car's roof is below her chest and she stands clear of its nose.",
+     "image": "refs/P4-a2.png"
+    },
+    {
+     "id": "r1",
+     "title": "R1 Lights up, curtsy, into the car",
+     "status": "accepted",
+     "detail": "In v1 at 26.33–32.63 s. Dark frames, spotlight pool and bump made locally. No visible curtsy. She goes in head first; about a second of the climb is anatomically muddled, and one striped leg and shoe stays out under the closed door (shoes last, more or less). Nobody gets out."
+    },
+    {
+     "id": "r2",
+     "title": "R2 The exit",
+     "status": "accepted",
+     "detail": "In v1 at 32.63–35.4 s. Same generation as the hubcap. The car leaves to the right in smoke with the leg still out."
+    },
+    {
+     "id": "r3",
+     "title": "R3 The hubcap",
+     "status": "accepted",
+     "detail": "In v1 at 35.4–38.83 s. Generated, not composited: rolls on from the right, wobbles, drops flat about a third of a second before the blackout."
+    },
+    {
+     "id": "k",
+     "title": "K Blackout",
+     "status": "accepted",
+     "detail": "In v1 at 38.83–39.33 s."
+    }
+   ],
+   "image": "refs/P4-a2.png"
+  },
+  {
+   "id": "sound",
+   "number": "Sound",
+   "title": "The rides are sound",
+   "status": "review",
+   "summary": "Everything before the laugh is built: hall air, three rides, one cough, the line, a live laugh, applause. No music, no outdoor ambience.",
+   "segments": [
+    {
+     "id": "line",
+     "title": "L1 The line",
+     "status": "review",
+     "detail": "Her take's performance converted to a designed voice, so timing and lips are the take's. The voice was chosen from three candidates by measured pitch and range (lowest, flattest), not by ear: it needs the director's listen."
+    },
+    {
+     "id": "sfx",
+     "title": "S0–S20 Ride and room effects",
+     "status": "review",
+     "detail": "All effects generated once each and placed against the frames where her face reacts. One variant per effect; none auditioned by ear."
+    },
+    {
+     "id": "mix",
+     "title": "Mix",
+     "status": "review",
+     "detail": "One synthetic hall reverb shared by rides, laugh and applause; rides pan left to right. Measured: true peak −1.3 dBFS. Not listened to; the mono phone check and the earbud check are still to do."
+    }
+   ]
+  }
+ ],
+ "decisions": [
+  {
+   "id": "authorization",
+   "title": "Authorization for paid generation",
+   "status": "decided",
+   "detail": "Director, 2026-12-05: chose the whole-film allocation offered in the conversation (images, video with audio, voice and effects, QA). Amounts stay in the workspace ledger."
+  },
+  {
+   "id": "coverage",
+   "title": "Wider coverage and the suitcase",
+   "status": "decided",
+   "detail": "Director, 2026-12-06: yes to the hubcap insert and the long opening view; full view 10% closer; a chest-up size added. Built as v2."
+  },
+  {
+   "id": "rides",
+   "title": "Two rides or three",
+   "status": "decided",
+   "detail": "Three rides, per the director, 2026-12-06. v1 (two rides) stays in the workspace."
+  },
+  {
+   "id": "lens-look",
+   "title": "Ride three: the forward stare before the line",
+   "status": "decided",
+   "detail": "Near the end of C3a she looks straight ahead, close to the lens, for about 0.8 s, so the look on the line is not strictly her first. It plays as a stunned stare before her eyes close. Keep, or shoot C3a again. Closed by publication of v7, 2026-12-06."
+  },
+  {
+   "id": "mouth",
+   "title": "Open mouth before the line",
+   "status": "decided",
+   "detail": "C2 (gasp, grin) and C3a (the flinch) open her mouth silently. The spine asks for a closed mouth until the line. Keep the livelier performance, or shoot again for restraint. Closed by publication of v7, 2026-12-06."
+  },
+  {
+   "id": "her-look",
+   "title": "Her look follows the reference image, not the spine's plainer face",
+   "status": "decided",
+   "detail": "Director, 2026-12-05: \"Use that image as the basis for the main character of the video. However, update her outfit so that she's wearing something with sleeves.\" The agent reads this as replacing the spine's description, including its \"no diamonds, no tear\" rule: the blue stars, painted nose, cap and striped ruff stay. Say so if the cap or the stars should go."
+  },
+  {
+   "id": "suit",
+   "title": "The sleeved outfit",
+   "status": "decided",
+   "detail": "Agent's choice, to be judged on the character sheet: a loose off-white cotton one-piece in the collar's worn fabric, long full sleeves with small red-and-blue wrist ruffles, three red pom-pom buttons, red shoes. It replaces the spine's white satin suit with black pom-poms so the outfit belongs to the collar in the image. Closed by publication of v7, 2026-12-06."
+  },
+  {
+   "id": "face-on-black",
+   "title": "A face on pure black as a first frame",
+   "status": "decided",
+   "detail": "Accepted at the first submission and on every close-up after it; no fallback needed."
+  },
+  {
+   "id": "seams",
+   "title": "Hidden single take or stepped framing",
+   "status": "decided",
+   "detail": "Hidden single take. The three seams in v1 measure no larger than the stillness around them and show no step on the frames; the director's watch at speed is the real test."
+  },
+  {
+   "id": "line-voice",
+   "title": "The line: voice replacement or a time-fitted read",
+   "status": "decided",
+   "detail": "Voice replacement over the take's own performance. The choice of voice is open until the director listens."
+  },
+  {
+   "id": "climb",
+   "title": "The climb into the car: direct or hidden by the door",
+   "status": "decided",
+   "detail": "Direct, at the first attempt. The door-hides-her fallback is available as a retake if the muddled second reads badly at speed."
+  },
+  {
+   "id": "hubcap",
+   "title": "The hubcap: generated or composited",
+   "status": "decided",
+   "detail": "Generated, in the same take as the exit."
+  },
+  {
+   "id": "cough",
+   "title": "The cough at 10.7 s",
+   "status": "decided",
+   "detail": "Spine open item 6. Kept unless a cold viewer says it tipped the reveal. Closed by publication of v7, 2026-12-06."
+  },
+  {
+   "id": "push",
+   "title": "The slow push on the close-up",
+   "status": "decided",
+   "detail": "In v1 (100% to 108%, eased). Check her eyes for softness on a phone. Closed by publication of v7, 2026-12-06."
+  },
+  {
+   "id": "title",
+   "title": "The title",
+   "status": "decided",
+   "detail": "Spine open item 8. RIDE unless the director prefers another. Closed by publication of v7, 2026-12-06."
+  },
+  {
+   "id": "v2-flags",
+   "title": "v2: things the agent would not decide alone",
+   "status": "decided",
+   "detail": "The suitcase left on stage (unplanned; the agent kept it and shot the exit to match). The chrome dome in the insert. The lost wave and half rise in ride two. Her open-mouthed sigh. Each is one take; any reshoot is the director's call. Closed by publication of v7, 2026-12-06."
+  },
+  {
+   "id": "runtime",
+   "title": "Runtime",
+   "status": "decided",
+   "detail": "Director, 2026-12-06: cut to about 20 to 25 s. v3 runs 24.62 s."
+  },
+  {
+   "id": "v3",
+   "title": "v3: what the agent changed, for the director's verdict",
+   "status": "decided",
+   "detail": "Against the spine: the drivers now speak (ride one: \"Yo! Need a ride? Hop in!\" then \"Pff. Your loss!\"; ride two: \"Good evening. Can I offer you a lift? I have heated seats.\" then \"Okay. Get home safe.\"), and there is music (a pizzicato and clarinet waiting tune that the backfire cuts off; a circus galop from the lighting bump to a final chord on the blackout). Cut: the long view, the opening portrait, the chin-in-hand and wrist business, the shoe insert and the hubcap button. The reveal runs at 2.4x. The film ends on the suitcase left alone on the stage. Director, 2026-12-06: much better; see v4."
+  },
+  {
+   "id": "v4",
+   "title": "The line: which take",
+   "status": "decided",
+   "detail": "Director, 2026-12-06, on v3: \"Much better\"; the lights for the cars are still a little confusing and the voice-over is not quite there yet; first, one more generation of the line (more wry, funny, less slow and stilted) and cut the first ride, keeping the heated-seats offer, with the red light from the first ride's exit on her refusal and a new \"Your loss!\" in the second driver's voice. Built as v4. The agent's own choices inside that: the peel-out sound moved to the red light, the \"Okay. Get home safe.\" line dropped, and the new take's own voice used for the line instead of the designed voice. Director, later the same day: leaning towards the first take; asked for one more, wry and a little resigned, with a sigh or shrug before it. Made once (v5); it came back without the sigh or shrug. First take is in v3, second in v4, third in v5. Director, 2026-12-06: likes the third take (v5). Director, later: the lights and the voice-over are good now that they are trimmed."
+  },
+  {
+   "id": "look-down",
+   "title": "The look down before the line",
+   "status": "decided",
+   "detail": "Director, 2026-12-06: there is a noticeable jump from the look down into the line; see whether they can be joined seamlessly, and if not, cut the look down. They cannot without a 1.5 s stare into the lens first (the only frames of the look-down take that match the start of the line come after it). Cut in v6."
+  },
+  {
+   "id": "reveal-take",
+   "title": "The reveal: suitcase through her legs",
+   "status": "decided",
+   "detail": "Director, 2026-12-06: in the reveal the suitcase passes through her legs between source frames 27 and 29; try another take and prompt to avoid it. One take made, with her stepping clear, facing the suitcase and lifting it in front of her. It does not fully avoid it: her legs pass through the suitcase as she stands. The agent cut v7 to start after that, so the wide opens on her standing behind the suitcase although the close-up leaves her seated. To judge: that cheat, and the extra red spots on her trousers. Director, 2026-12-06: \"I think it works great.\""
+  }
+ ],
+ "log": [
+  {
+   "date": "2026-12-05",
+   "text": "Spine v1 and the director's reference image received. Brief adapted with her look taken from the image and sleeves added. Character sheet request written. Nothing generated; waiting for authorization."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Authorization given. Character sheet, four anchors, seven video takes (one attempt each), effects and the converted line made. v1 assembled (39.33 s, two rides) with a three-ride alternate; joins inspected on frames, mix measured. Not yet watched at speed or listened to."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director's note on v1: too close throughout; wants interleaved wider shots and physical business, starting with her sitting on a piece of luggage. Coverage addendum written; four anchors generated, one attempt each (full view, long view, shoe insert, seated reveal). No video shot."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director's notes on the anchors: full view about 10% closer; add a chest-up size for one or two detail shots. Full view enlarged locally (P5-c1); chest-up anchor generated, one attempt (P9)."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director approved the optional shots and three rides. Nine takes made, one attempt each: long view, four full views, chest-up, shoe insert, the reveal from the suitcase, and a new exit from the reveal's last frame (the earlier exit no longer joined). v2 cut with hard cuts, sound re-placed against it, assembled at 44.71 s. Cuts inspected on frames; mix measured; not watched at speed."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director's notes on v2: cut to 20 to 25 s; the lights do not read as cars, it is unclear what she is doing, most face motions are nonsensical, more effects and music. Director offered the agent an independent re-edit with an added allowance; accepted. One new take (thumb out), four driver lines, two music cues, four effects. v3 assembled at 24.62 s. Not watched at speed or listened to."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director's notes on v3: much better; lights as cars still a little confusing, voice-over not quite there; try a new take of the line and cut the first ride. One new take of the line and one new driver line made. v4 assembled at 20.29 s. Not watched at speed or listened to."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director asked for a third take of the line (wry, resigned, a sigh or shrug first). Made once; the line comes at once with no sigh. v5 assembled with it for comparison, 20.46 s."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director likes the third take of the line; reported a jump from the look down into it. Join measured, not seamless; look down cut. v6 assembled at 20.13 s."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director: lights and voice-over are good now. Reported the suitcase passing through her legs in the reveal; one new take made. Fault recurs as she rises; take used from just after it. v7 assembled at 19.5 s."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director approved v7 and asked for the 4K upscale. Sources upscaled 2x, master cut with the maintained finish command, checks passed. Description drafted."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Director published the film and supplied the link; the public page was read and matches the description file. Post-publication closeout: records, backup and offload of clips, archive, source commit."
+  }
+ ],
+ "drafts": [
+  {
+   "version": "v1",
+   "date": "2026-12-06",
+   "title": "First cut, two rides",
+   "film": "final/v1/film.mp4",
+   "posterFrame": 40,
+   "fps": 24,
+   "frames": 944,
+   "width": 1080,
+   "height": 1920,
+   "note": "Sound on. Source frames are frames of the local close-up and wide renders.",
+   "segments": [
+    {
+     "label": "O",
+     "shot": "O",
+     "frame": 0,
+     "frames": 81,
+     "sourceFrame": 0,
+     "source": "sources/closeup-two-a1.mp4"
+    },
+    {
+     "label": "C2",
+     "shot": "C2",
+     "frame": 81,
+     "frames": 180,
+     "sourceFrame": 81,
+     "source": "sources/closeup-two-a1.mp4"
+    },
+    {
+     "label": "C3a",
+     "shot": "C3a",
+     "frame": 261,
+     "frames": 180,
+     "sourceFrame": 261,
+     "source": "sources/closeup-two-a1.mp4"
+    },
+    {
+     "label": "C3b",
+     "shot": "C3b",
+     "frame": 441,
+     "frames": 191,
+     "sourceFrame": 441,
+     "source": "sources/closeup-two-a1.mp4"
+    },
+    {
+     "label": "R1",
+     "shot": "R1",
+     "frame": 632,
+     "frames": 151,
+     "sourceFrame": 0,
+     "source": "sources/wide-a1.mp4"
+    },
+    {
+     "label": "R2",
+     "shot": "R2",
+     "frame": 783,
+     "frames": 67,
+     "sourceFrame": 151,
+     "source": "sources/wide-a1.mp4"
+    },
+    {
+     "label": "R3",
+     "shot": "R3",
+     "frame": 850,
+     "frames": 82,
+     "sourceFrame": 218,
+     "source": "sources/wide-a1.mp4"
+    },
+    {
+     "label": "K",
+     "shot": "K",
+     "frame": 932,
+     "frames": 12,
+     "sourceFrame": 0,
+     "source": "sources/black-12.mp4"
+    }
+   ]
+  },
+  {
+   "version": "v2",
+   "date": "2026-12-06",
+   "title": "Second cut: three rides, wider coverage",
+   "film": "final/v2/film.mp4",
+   "posterFrame": 90,
+   "fps": 24,
+   "frames": 1073,
+   "width": 1080,
+   "height": 1920,
+   "note": "Sound on. Source frames are frames of the local pre-reveal and wide renders.",
+   "segments": [
+    {
+     "label": "Long view",
+     "shot": "L",
+     "frame": 0,
+     "frames": 48,
+     "sourceFrame": 0,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Close-up: waiting",
+     "shot": "O",
+     "frame": 48,
+     "frames": 36,
+     "sourceFrame": 48,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Full: the sigh",
+     "shot": "F0",
+     "frame": 84,
+     "frames": 30,
+     "sourceFrame": 84,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Chest-up: chin in hand",
+     "shot": "M",
+     "frame": 114,
+     "frames": 26,
+     "sourceFrame": 114,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Full: the bare wrist",
+     "shot": "F0",
+     "frame": 140,
+     "frames": 34,
+     "sourceFrame": 140,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Full: ride one, glare",
+     "shot": "F1",
+     "frame": 174,
+     "frames": 48,
+     "sourceFrame": 174,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Close-up: ride one",
+     "shot": "C1",
+     "frame": 222,
+     "frames": 28,
+     "sourceFrame": 222,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Full: red glow, hand on cap",
+     "shot": "F1",
+     "frame": 250,
+     "frames": 24,
+     "sourceFrame": 250,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Chest-up: cap settles",
+     "shot": "M",
+     "frame": 274,
+     "frames": 19,
+     "sourceFrame": 274,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Full: ride two, the collar",
+     "shot": "F2",
+     "frame": 293,
+     "frames": 48,
+     "sourceFrame": 293,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Close-up: ride two",
+     "shot": "C2",
+     "frame": 341,
+     "frames": 94,
+     "sourceFrame": 341,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Full: ride three, the jump",
+     "shot": "F3",
+     "frame": 435,
+     "frames": 76,
+     "sourceFrame": 435,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Close-up: the look down",
+     "shot": "C3a",
+     "frame": 511,
+     "frames": 48,
+     "sourceFrame": 511,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Insert: under her shoes",
+     "shot": "S",
+     "frame": 559,
+     "frames": 65,
+     "sourceFrame": 559,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Close-up: the line",
+     "shot": "C3b",
+     "frame": 624,
+     "frames": 162,
+     "sourceFrame": 624,
+     "source": "sources/pre-v2-a1.mp4"
+    },
+    {
+     "label": "Reveal: into the car",
+     "shot": "R1b",
+     "frame": 786,
+     "frames": 140,
+     "sourceFrame": 0,
+     "source": "sources/wide-v2-a1.mp4"
+    },
+    {
+     "label": "Exit, suitcase, hubcap",
+     "shot": "R23b",
+     "frame": 926,
+     "frames": 135,
+     "sourceFrame": 140,
+     "source": "sources/wide-v2-a1.mp4"
+    },
+    {
+     "label": "Black",
+     "shot": "K",
+     "frame": 1061,
+     "frames": 12,
+     "sourceFrame": 0,
+     "source": "sources/black-12.mp4"
+    }
+   ]
+  },
+  {
+   "version": "v3",
+   "date": "2026-12-06",
+   "title": "Third cut: the agent's independent re-edit",
+   "film": "final/v3/film.mp4",
+   "posterFrame": 20,
+   "fps": 24,
+   "frames": 591,
+   "width": 1080,
+   "height": 1920,
+   "note": "Sound on: music, two off-screen drivers, effects. Source frames are frames of the local pre-reveal and wide renders.",
+   "segments": [
+    {
+     "label": "Full: thumb out",
+     "shot": "T",
+     "frame": 0,
+     "frames": 49,
+     "sourceFrame": 0,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Full: ride one arrives",
+     "shot": "F1",
+     "frame": 49,
+     "frames": 44,
+     "sourceFrame": 49,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Close-up: the eye roll",
+     "shot": "C1",
+     "frame": 93,
+     "frames": 22,
+     "sourceFrame": 93,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Full: ride one leaves",
+     "shot": "F1",
+     "frame": 115,
+     "frames": 36,
+     "sourceFrame": 115,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Full: ride two arrives",
+     "shot": "F2",
+     "frame": 151,
+     "frames": 44,
+     "sourceFrame": 151,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Close-up: no, thank you",
+     "shot": "C2",
+     "frame": 195,
+     "frames": 56,
+     "sourceFrame": 195,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Full: ride three, the jump",
+     "shot": "F3",
+     "frame": 251,
+     "frames": 56,
+     "sourceFrame": 251,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Close-up: the look down",
+     "shot": "C3a",
+     "frame": 307,
+     "frames": 20,
+     "sourceFrame": 307,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Close-up: the line",
+     "shot": "C3b",
+     "frame": 327,
+     "frames": 96,
+     "sourceFrame": 327,
+     "source": "sources/pre-v3-a1.mp4"
+    },
+    {
+     "label": "Reveal: into the car",
+     "shot": "R1b",
+     "frame": 423,
+     "frames": 84,
+     "sourceFrame": 0,
+     "source": "sources/wide-v3-a1.mp4"
+    },
+    {
+     "label": "Exit; the suitcase stays",
+     "shot": "R23b",
+     "frame": 507,
+     "frames": 60,
+     "sourceFrame": 84,
+     "source": "sources/wide-v3-a1.mp4"
+    },
+    {
+     "label": "Black",
+     "shot": "K",
+     "frame": 567,
+     "frames": 24,
+     "sourceFrame": 0,
+     "source": "sources/black-12.mp4"
+    }
+   ]
+  },
+  {
+   "version": "v4",
+   "date": "2026-12-06",
+   "title": "Fourth cut: one refused ride, new take of the line",
+   "film": "final/v4/film.mp4",
+   "posterFrame": 20,
+   "fps": 24,
+   "frames": 487,
+   "width": 1080,
+   "height": 1920,
+   "note": "Sound on. Source frames are frames of the local pre-reveal and wide renders.",
+   "segments": [
+    {
+     "label": "Full: thumb out",
+     "shot": "T",
+     "frame": 0,
+     "frames": 49,
+     "sourceFrame": 0,
+     "source": "sources/pre-v4-a1.mp4"
+    },
+    {
+     "label": "Full: the offer",
+     "shot": "F2",
+     "frame": 49,
+     "frames": 44,
+     "sourceFrame": 49,
+     "source": "sources/pre-v4-a1.mp4"
+    },
+    {
+     "label": "Close-up: no, thank you",
+     "shot": "C2",
+     "frame": 93,
+     "frames": 44,
+     "sourceFrame": 93,
+     "source": "sources/pre-v4-a1.mp4"
+    },
+    {
+     "label": "Full: red light, it leaves",
+     "shot": "F1",
+     "frame": 137,
+     "frames": 40,
+     "sourceFrame": 137,
+     "source": "sources/pre-v4-a1.mp4"
+    },
+    {
+     "label": "Full: ride three, the jump",
+     "shot": "F3",
+     "frame": 177,
+     "frames": 56,
+     "sourceFrame": 177,
+     "source": "sources/pre-v4-a1.mp4"
+    },
+    {
+     "label": "Close-up: the look down",
+     "shot": "C3a",
+     "frame": 233,
+     "frames": 20,
+     "sourceFrame": 233,
+     "source": "sources/pre-v4-a1.mp4"
+    },
+    {
+     "label": "Close-up: the line (second take)",
+     "shot": "C3c",
+     "frame": 253,
+     "frames": 66,
+     "sourceFrame": 253,
+     "source": "sources/pre-v4-a1.mp4"
+    },
+    {
+     "label": "Reveal: into the car",
+     "shot": "R1b",
+     "frame": 319,
+     "frames": 84,
+     "sourceFrame": 0,
+     "source": "sources/wide-v3-a1.mp4"
+    },
+    {
+     "label": "Exit; the suitcase stays",
+     "shot": "R23b",
+     "frame": 403,
+     "frames": 60,
+     "sourceFrame": 84,
+     "source": "sources/wide-v3-a1.mp4"
+    },
+    {
+     "label": "Black",
+     "shot": "K",
+     "frame": 463,
+     "frames": 24,
+     "sourceFrame": 0,
+     "source": "sources/black-12.mp4"
+    }
+   ]
+  },
+  {
+   "version": "v5",
+   "date": "2026-12-06",
+   "title": "Fifth cut: v4 with the third take of the line",
+   "film": "final/v5/film.mp4",
+   "posterFrame": 20,
+   "fps": 24,
+   "frames": 491,
+   "width": 1080,
+   "height": 1920,
+   "note": "Sound on. Source frames are frames of the local pre-reveal and wide renders.",
+   "segments": [
+    {
+     "label": "Full: thumb out",
+     "shot": "T",
+     "frame": 0,
+     "frames": 49,
+     "sourceFrame": 0,
+     "source": "sources/pre-v5-a1.mp4"
+    },
+    {
+     "label": "Full: the offer",
+     "shot": "F2",
+     "frame": 49,
+     "frames": 44,
+     "sourceFrame": 49,
+     "source": "sources/pre-v5-a1.mp4"
+    },
+    {
+     "label": "Close-up: no, thank you",
+     "shot": "C2",
+     "frame": 93,
+     "frames": 44,
+     "sourceFrame": 93,
+     "source": "sources/pre-v5-a1.mp4"
+    },
+    {
+     "label": "Full: red light, it leaves",
+     "shot": "F1",
+     "frame": 137,
+     "frames": 40,
+     "sourceFrame": 137,
+     "source": "sources/pre-v5-a1.mp4"
+    },
+    {
+     "label": "Full: ride three, the jump",
+     "shot": "F3",
+     "frame": 177,
+     "frames": 56,
+     "sourceFrame": 177,
+     "source": "sources/pre-v5-a1.mp4"
+    },
+    {
+     "label": "Close-up: the look down",
+     "shot": "C3a",
+     "frame": 233,
+     "frames": 20,
+     "sourceFrame": 233,
+     "source": "sources/pre-v5-a1.mp4"
+    },
+    {
+     "label": "Close-up: the line (third take)",
+     "shot": "C3d",
+     "frame": 253,
+     "frames": 70,
+     "sourceFrame": 253,
+     "source": "sources/pre-v5-a1.mp4"
+    },
+    {
+     "label": "Reveal: into the car",
+     "shot": "R1b",
+     "frame": 323,
+     "frames": 84,
+     "sourceFrame": 0,
+     "source": "sources/wide-v3-a1.mp4"
+    },
+    {
+     "label": "Exit; the suitcase stays",
+     "shot": "R23b",
+     "frame": 407,
+     "frames": 60,
+     "sourceFrame": 84,
+     "source": "sources/wide-v3-a1.mp4"
+    },
+    {
+     "label": "Black",
+     "shot": "K",
+     "frame": 467,
+     "frames": 24,
+     "sourceFrame": 0,
+     "source": "sources/black-12.mp4"
+    }
+   ]
+  },
+  {
+   "version": "v6",
+   "date": "2026-12-06",
+   "title": "Sixth cut: straight from the backfire to the line",
+   "film": "final/v6/film.mp4",
+   "posterFrame": 20,
+   "fps": 24,
+   "frames": 483,
+   "width": 1080,
+   "height": 1920,
+   "note": "Sound on. Source frames are frames of the local pre-reveal and wide renders.",
+   "segments": [
+    {
+     "label": "Full: thumb out",
+     "shot": "T",
+     "frame": 0,
+     "frames": 49,
+     "sourceFrame": 0,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Full: the offer",
+     "shot": "F2",
+     "frame": 49,
+     "frames": 44,
+     "sourceFrame": 49,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Close-up: no, thank you",
+     "shot": "C2",
+     "frame": 93,
+     "frames": 44,
+     "sourceFrame": 93,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Full: red light, it leaves",
+     "shot": "F1",
+     "frame": 137,
+     "frames": 40,
+     "sourceFrame": 137,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Full: ride three, the jump",
+     "shot": "F3",
+     "frame": 177,
+     "frames": 68,
+     "sourceFrame": 177,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Close-up: the line (third take)",
+     "shot": "C3d",
+     "frame": 245,
+     "frames": 70,
+     "sourceFrame": 245,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Reveal: into the car",
+     "shot": "R1b",
+     "frame": 315,
+     "frames": 84,
+     "sourceFrame": 0,
+     "source": "sources/wide-v3-a1.mp4"
+    },
+    {
+     "label": "Exit; the suitcase stays",
+     "shot": "R23b",
+     "frame": 399,
+     "frames": 60,
+     "sourceFrame": 84,
+     "source": "sources/wide-v3-a1.mp4"
+    },
+    {
+     "label": "Black",
+     "shot": "K",
+     "frame": 459,
+     "frames": 24,
+     "sourceFrame": 0,
+     "source": "sources/black-12.mp4"
+    }
+   ]
+  },
+  {
+   "version": "v7",
+   "date": "2026-12-06",
+   "title": "Seventh cut: second take of the reveal",
+   "film": "final/v7/film.mp4",
+   "posterFrame": 20,
+   "fps": 24,
+   "frames": 468,
+   "width": 1080,
+   "height": 1920,
+   "note": "Sound on. Source frames are frames of the local pre-reveal and wide renders.",
+   "segments": [
+    {
+     "label": "Full: thumb out",
+     "shot": "T",
+     "frame": 0,
+     "frames": 49,
+     "sourceFrame": 0,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Full: the offer",
+     "shot": "F2",
+     "frame": 49,
+     "frames": 44,
+     "sourceFrame": 49,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Close-up: no, thank you",
+     "shot": "C2",
+     "frame": 93,
+     "frames": 44,
+     "sourceFrame": 93,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Full: red light, it leaves",
+     "shot": "F1",
+     "frame": 137,
+     "frames": 40,
+     "sourceFrame": 137,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Full: ride three, the jump",
+     "shot": "F3",
+     "frame": 177,
+     "frames": 68,
+     "sourceFrame": 177,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Close-up: the line (third take)",
+     "shot": "C3d",
+     "frame": 245,
+     "frames": 70,
+     "sourceFrame": 245,
+     "source": "sources/pre-v6-a1.mp4"
+    },
+    {
+     "label": "Reveal: into the car (second take)",
+     "shot": "R1c",
+     "frame": 315,
+     "frames": 69,
+     "sourceFrame": 0,
+     "source": "sources/wide-v7-a1.mp4"
+    },
+    {
+     "label": "Exit; the suitcase stays",
+     "shot": "R23b",
+     "frame": 384,
+     "frames": 60,
+     "sourceFrame": 69,
+     "source": "sources/wide-v7-a1.mp4"
+    },
+    {
+     "label": "Black",
+     "shot": "K",
+     "frame": 444,
+     "frames": 24,
+     "sourceFrame": 0,
+     "source": "sources/black-12.mp4"
+    }
+   ]
+  }
+ ]
+}

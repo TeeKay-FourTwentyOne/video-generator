@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_5f4b86412b925f5bfcb956371b421a63c8b5b96784f54464bfa6997c5c78fe82",
+  "sha256": "5f4b86412b925f5bfcb956371b421a63c8b5b96784f54464bfa6997c5c78fe82",
+  "bytes": 128719845,
+  "extension": ".mp4",
+  "kind": "unknown",
+  "technical": {
+    "durationSeconds": 33.833333,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 812,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

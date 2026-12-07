@@ -83,6 +83,7 @@ Shared canon: [scary-woods](forest_spirit_series_brief.md).
 | [REORG](reorg/README.md) | published | — | [Brief](reorg/brief.md) · [Description](reorg/description.md) · [Record](reorg/production.json) |
 | [REPEAT](repeat/README.md) | published | — | [Brief](repeat/brief.md) · [Description](repeat/description.md) · [Record](repeat/production.json) |
 | [RETAKE](retake/README.md) | published | — | [Brief](retake/brief.md) · [Description](retake/description.md) · [Record](retake/production.json) |
+| [RIDE](ride/README.md) | published | — | [Brief](ride/brief.md) · [Description](ride/description.md) · [Record](ride/production.json) |
 | [The Last Gala](russian-ark-ending/README.md) | published | — | [Brief](russian-ark-ending/brief.md) · [Description](russian-ark-ending/description.md) · [Record](russian-ark-ending/production.json) |
 | [Scary Woods — Episode 01](scary-woods-episode-01/README.md) | published | scary-woods | [Brief](scary-woods-episode-01/brief.md) · [Record](scary-woods-episode-01/production.json) |
 | [Scary Woods — Episode 02: Shorten Sail](scary-woods-episode-02/README.md) | published | scary-woods | [Brief](scary-woods-episode-02/brief.md) · [Record](scary-woods-episode-02/production.json) |

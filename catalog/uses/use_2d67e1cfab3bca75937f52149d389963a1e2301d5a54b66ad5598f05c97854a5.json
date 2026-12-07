@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_a9aca8bdd90b8d11abeae1e50c392cbbe81830b5ae9e4643c318a77114319f5a",
+  "projectId": "ride",
+  "editVersion": "finish/v7-4k",
+  "segmentIndex": 1,
+  "shotId": "WIDE7",
+  "status": "rendered",
+  "evidence": "saved-finishing-master",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 129,
+    "fps": 24
+  },
+  "timelineStartFrame": 315,
+  "outputSha256": "8307ddf3e91cf7d99ec08e3003291c6bcc902f0cacf542fb11067a77389904bb",
+  "schemaVersion": 1,
+  "id": "use_2d67e1cfab3bca75937f52149d389963a1e2301d5a54b66ad5598f05c97854a5"
+}

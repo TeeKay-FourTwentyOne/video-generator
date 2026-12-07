@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_945cc65dfd9e1ba098fbf563750b5dbd3953e6e724bea9f4ae2349cbef852c56",
+  "sha256": "945cc65dfd9e1ba098fbf563750b5dbd3953e6e724bea9f4ae2349cbef852c56",
+  "bytes": 8952540,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "ride"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Full-figure view of a woman sitting on an old suitcase, centered in a vertical frame, camera straight in front of her at the height of her chest. One hard white light from above and slightly to the right of the camera lights her and makes a soft-edged pool of light on the floor around the suitcase. Outside the pool the space is dim, not black: a bare black-painted wooden floor fades into shadow, and far behind her a plain black wall is barely visible as very dark grey. Nothing else is visible. She is a young woman with grey-green eyes and dark brown hair pinned up in a loose, untidy bun, loose strands around her face, a small patterned cloth cap tilted on one side of her head, wearing white-face clown makeup: a matte white face, a round red painted nose, thin black eyebrows painted in high arches, a small blue four-pointed star painted around each eye, a red mouth with a small black dot at each corner, a wide off-white pleated cotton ruffled collar edged with one red stripe and one blue stripe, and below the collar a loose off-white cotton suit that covers her shoulders and arms; the suit is a loose one-piece with long full sleeves gathered at the wrists into small ruffles edged in red and blue, three large red pom-pom buttons down the front, and oversized round-toed red shoes. She sits on a large old tan leather suitcase with dark brown leather corners and two buckled leather straps, plain, with no stickers and no labels, standing on its long edge like a low bench. She looks off to the left. Suddenly she is startled hard, as if by a loud bang: her whole body jumps, both red shoes fly up off the floor, and she grabs the edges of the suitcase with both hands. Her shoes come back down. A weak yellow light flickers on from the left side of the frame, very low, at the height of her shoes, lighting the left side of her shoes, her trouser legs and the side of the suitcase, stuttering on and off, then mostly staying on. She looks to the left at her own eye level and finds nothing there, then lowers her eyes and stares down at the floor to the left beside the suitcase, her eyebrows raised. Her mouth stays closed the whole time. She never looks into the camera. Nothing and nobody else enters the frame. Audio: near silence, her shoes landing on wood, the suitcase creaking. Camera is fixed on a tripod, no camera movement, no zoom. No music. No on-screen text, no captions, no subtitles, no signs or writing anywhere, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_dd3ee2917344d68632201660ecc25feecd9ce28df848edbfe8e5de194b81667a",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1014081873,
+      "createdAt": "2026-12-06T20:34:23.553Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "d226c40659cfacdb32e3ce7df93df243ca28caeaeb0ca75fadfe19a41b71501c",
+          "bytes": 1627483,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "95fc26379a62ee5a5fa8758acb496e613e49111984a69eb017ae15eb69d2d4a6"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}
