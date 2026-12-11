@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_663b609324c7269d8c5287e003347743d8f2dc999a1686a8fec6224d8dda72c0",
+  "sha256": "663b609324c7269d8c5287e003347743d8f2dc999a1686a8fec6224d8dda72c0",
+  "bytes": 10980991,
+  "extension": ".mp4",
+  "kind": "unknown",
+  "technical": {
+    "durationSeconds": 7.916667,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 190,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [
+    "S03 Flow source"
+  ],
+  "collections": [
+    "ah-humbug"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [
+    "director-supplied",
+    "flow",
+    "prompt-unreconciled"
+  ],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

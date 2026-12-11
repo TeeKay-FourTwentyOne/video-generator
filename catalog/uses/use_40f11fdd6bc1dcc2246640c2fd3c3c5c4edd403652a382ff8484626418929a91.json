@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_d203481ceea37bc9cf138ca1e2862bd4d19a63e79943d47495aea5bc39240b6e",
+  "projectId": "ah-humbug",
+  "editVersion": "v2",
+  "segmentIndex": 6,
+  "shotId": "S07",
+  "status": "rendered",
+  "evidence": "custom-edit/rough-v2",
+  "range": {
+    "unit": "frames",
+    "start": 12,
+    "length": 108,
+    "fps": 24
+  },
+  "timelineStartFrame": 336,
+  "outputSha256": "1838f0d6a985c2ba1a8218e5cbb7c78403059f17324c493f500178d19620ff01",
+  "schemaVersion": 1,
+  "id": "use_40f11fdd6bc1dcc2246640c2fd3c3c5c4edd403652a382ff8484626418929a91"
+}

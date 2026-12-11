@@ -219,6 +219,8 @@ protected. It also accepts the exact `audio/mix-vN/complete` filename with those
 audio extensions, an explicit `complete-mix` class and a reviewed hash; neighboring
 voice, music, effects and ambience files remain protected. Inspect the mixer
 recipe before classifying a file as a complete mix.
+Custom editor caches also accept exact hash-reviewed `edit/vN/NN-Sxx.mp4` or `NN-Txx.mp4`, `picture.mp4`, and `edit/vN-4k/counterpart.mp4` with `render-cache`. Reusable `title.mp4` and source files stay protected. `edit/vN/complete.wav` (or the same supported audio extensions) accepts `complete-mix`; adjacent score and stem files stay protected.
+
 Original/source paths, per-shot stems, metadata and other locations remain
 protected. These classes are review assertions, not permission to select every
 file in a directory: retain reusable shot/title assets and inspect dependencies.

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_d3cb44686bac732546231b4a126e612595912b3da758f8911eaa6608b07d3450",
+  "sha256": "d3cb44686bac732546231b4a126e612595912b3da758f8911eaa6608b07d3450",
+  "bytes": 13395013,
+  "extension": ".mp4",
+  "kind": "unknown",
+  "technical": {
+    "durationSeconds": 7.916667,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 190,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [
+    "S06 Flow source"
+  ],
+  "collections": [
+    "ah-humbug"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [
+    "director-supplied",
+    "flow",
+    "prompt-unreconciled"
+  ],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

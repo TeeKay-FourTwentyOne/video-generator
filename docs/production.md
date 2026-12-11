@@ -369,6 +369,8 @@ ID, and let the maintained editor cut the approved edit again:
 npm run film -- finish data/workspace/my-film-v1 v2 v2-4k --sources=edit/finish-v2.json
 ```
 
+Use `--defer-search-refresh` with `finish` to complete project analysis without rebuilding the whole-library search index. Required media checks are unchanged; refresh search separately when needed.
+
 `finish` reads the verified `final/v2/delivery.json` and refuses a changed base
 hash, an existing output version, a missing counterpart, or a counterpart whose
 frame count, frame rate or aspect ratio differs from its base source; all

@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_4f44e0296d94301175706d6c2c8e16102656a0704fdb8f94ad0a9283c9acd8c7",
+  "projectId": "ah-humbug",
+  "editVersion": "finish/v4-4k",
+  "segmentIndex": 0,
+  "shotId": "MASTER",
+  "status": "rendered",
+  "evidence": "saved-finishing-master",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 762,
+    "fps": 24
+  },
+  "timelineStartFrame": 0,
+  "outputSha256": "78c0e82af2588089872fef0c7160d22ce63a9648700f04552aa6ce9b1c713b18",
+  "schemaVersion": 1,
+  "id": "use_05674e62a7ee348a469ad742496f0dd3a6dcec2eefad6f62df627fc16ef1d541"
+}

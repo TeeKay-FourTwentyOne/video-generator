@@ -23,7 +23,8 @@ function removable(file, derivativeClass) {
     // A class is an explicit review assertion, never an automatic classifier.
     // Original/source locations and per-shot audio stems remain protected.
     if (/(^|\/)(?:sources?|originals?)(?:\/|\.)/.test(file)) return false;
-    if (derivativeClass === 'render-cache') return /^renders\/.+/.test(file) && video.test(file);
+    if (derivativeClass === 'render-cache') return /^renders\/.+/.test(file) && video.test(file) ||
+      /^edit\/v\d+(?:-4k)?\/(?:\d{2}-(?:S|T)\d{2}|picture|counterpart)\.mp4$/.test(file);
     // Rasterized frame sequences of a locally rendered film; the authored sources they came from stay.
     if (derivativeClass === 'frame-cache') return /^renders?\/[^/]+\/frames\/[^/]+\.png$/.test(file);
     if (derivativeClass === 'qa-render') return /^qa\/.+/.test(file) && video.test(file);
@@ -31,6 +32,7 @@ function removable(file, derivativeClass) {
       if (/(?:^|[-_.])stems?(?:[-_.]|$)/.test(path.posix.basename(file))) return false;
       return /^audio\/(?:(?:mix-)?master(?:-[^/]+)?|soundtrack(?:-[^/]+)?|mono-test-[^/]+)\.(wav|flac|mp3|m4a)$/.test(file) ||
         /^audio\/mix-v\d+\/complete\.(wav|flac|mp3|m4a)$/.test(file) ||
+        /^edit\/v\d+\/complete\.(wav|flac|mp3|m4a)$/.test(file) ||
         /^(?:edit|audio)\/mix-(?:master-)?v\d+(?:[.-][a-z0-9]+)*\.(wav|flac|mp3|m4a)$/.test(file);
     }
     return false;

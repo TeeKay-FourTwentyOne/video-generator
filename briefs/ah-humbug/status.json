@@ -1,0 +1,829 @@
+{
+  "schemaVersion": 1,
+  "projectId": "ah-humbug",
+  "title": "AAH! HUMBUG!",
+  "updated": "2026-12-10",
+  "format": "9:16 \u00b7 approximately 31 seconds \u00b7 black-and-white creature-feature trailer",
+  "phase": "published",
+  "logline": "A giant insect from Scrooge\u2019s counting-house terrorizes Christmas in Victorian London. A straight-faced 1950s trailer builds to a practical-monster reveal and subtitled insect threats.",
+  "overall": "Published and archived. Final4K master verified and retained; original/unused clips backed up. Superseded local edits retired. Audio stems, references, score, recipes and QA retained.",
+  "next": "Production closed. Use the archived master player; restore into a new working copy for future edits.",
+  "statuses": {
+    "planned": {
+      "label": "Planned",
+      "tone": "muted",
+      "description": "Planned; no generated motion received for this beat."
+    },
+    "anchored": {
+      "label": "Anchor ready",
+      "tone": "active",
+      "description": "Reference image received and visually reviewed by the agent; motion remains pending."
+    },
+    "generating": {
+      "label": "Generating",
+      "tone": "active",
+      "description": "A provider request is in flight or being polled."
+    },
+    "review": {
+      "label": "Needs review",
+      "tone": "attention",
+      "description": "Material exists and waits for a creative decision."
+    },
+    "revision": {
+      "label": "Revision needed",
+      "tone": "bad",
+      "description": "A specific change was asked for and is not made yet."
+    },
+    "accepted": {
+      "label": "In the cut",
+      "tone": "good",
+      "description": "Accepted by the agent and placed in the edit; not yet approved by the director."
+    },
+    "hold": {
+      "label": "On hold",
+      "tone": "bad",
+      "description": "A decision or authorization blocks the next step."
+    },
+    "dropped": {
+      "label": "Dropped",
+      "tone": "muted",
+      "description": "Cut from the film by decision."
+    },
+    "approved": {
+      "label": "Approved",
+      "tone": "good",
+      "description": "Explicitly approved by the director."
+    }
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "number": "1",
+      "title": "Christmas Eve",
+      "status": "accepted",
+      "summary": "0\u20132 seconds in v4",
+      "segments": [
+        {
+          "id": "s01-beat",
+          "title": "S01 Christmas Eve",
+          "status": "accepted",
+          "detail": "Snow, gaslight and carolers in a narrow London street. A huge insect shadow climbs the wall. Overlay: THIS CHRISTMAS\u2026"
+        }
+      ],
+      "image": "refs/A02-v01.jpg",
+      "next": "No separate opening clip found. Use the calm opening of S06 in the first rough cut; no generated shadow is present."
+    },
+    {
+      "id": "s02",
+      "number": "2",
+      "title": "The counting-house",
+      "status": "accepted",
+      "summary": "2\u20136 seconds in v4",
+      "segments": [
+        {
+          "id": "s02-beat",
+          "title": "S02 The counting-house",
+          "status": "accepted",
+          "detail": "Scrooge recoils at his ledger as an unseen presence darkens the frosted glass. Announcer: It came from old man Scrooge's counting-house!"
+        }
+      ],
+      "image": "refs/A03-v01.jpg",
+      "next": "Strong Scrooge performance and set. Recognizable monster face through window reveals too much early; plan local darkening or tighter framing, preserving source."
+    },
+    {
+      "id": "s03",
+      "number": "3",
+      "title": "First scream",
+      "status": "accepted",
+      "summary": "6\u20137.5 seconds in v4",
+      "segments": [
+        {
+          "id": "s03-beat",
+          "title": "S03 First scream",
+          "status": "accepted",
+          "detail": "Tight close-up of a bonneted woman screaming toward something high offscreen."
+        }
+      ],
+      "image": "refs/A04-v01.jpg",
+      "next": "Strong sincere theatrical scream, clear upward eyeline. Use as separate citizen; do not assume same identity as street caroler."
+    },
+    {
+      "id": "s04",
+      "number": "4",
+      "title": "Christmas underfoot",
+      "status": "accepted",
+      "summary": "7.5\u20139.5 seconds in v4",
+      "segments": [
+        {
+          "id": "s04-beat",
+          "title": "S04 Christmas underfoot",
+          "status": "accepted",
+          "detail": "One enormous segmented insect foot crushes a wrapped parcel beside fallen holly. Do not show the body."
+        }
+      ]
+    },
+    {
+      "id": "s05",
+      "number": "5",
+      "title": "Second scream",
+      "status": "accepted",
+      "summary": "9.5\u201311 seconds in v4",
+      "segments": [
+        {
+          "id": "s05-beat",
+          "title": "S05 Second scream",
+          "status": "accepted",
+          "detail": "A stout Victorian gentleman screams; his pince-nez hang crookedly."
+        }
+      ],
+      "image": "refs/A05-v01.jpg",
+      "next": "Strong contrasting scream and crooked spectacles. Use as separate citizen; do not assume same identity as street caroler."
+    },
+    {
+      "id": "s06",
+      "number": "6",
+      "title": "Panic",
+      "status": "accepted",
+      "summary": "11\u201314 seconds in v4",
+      "segments": [
+        {
+          "id": "s06-beat",
+          "title": "S06 Panic",
+          "status": "accepted",
+          "detail": "Carolers flee the street. Two successive white overlays: GOODWILL TO NONE! / TERROR TO ALL!"
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "number": "7",
+      "title": "Tiny Tim sounds the alarm",
+      "status": "accepted",
+      "summary": "14\u201317.75 seconds in v4",
+      "segments": [
+        {
+          "id": "s10-beat",
+          "title": "S10 Tiny Tim",
+          "status": "accepted",
+          "detail": "Straight-on street view. Tiny Tim points directly into the lens as the camera zooms in and he shouts: AHH! HUMBUG! Overlay title spelling: AAH! HUMBUG!"
+        }
+      ],
+      "image": "qa/intake/s10.jpg",
+      "next": "Moved after S06 at director request. Full source frames12\u2013101 and native audio timing preserved."
+    },
+    {
+      "id": "s07",
+      "number": "8",
+      "title": "The Humbug",
+      "status": "accepted",
+      "summary": "17.75\u201322.25 seconds in v4",
+      "segments": [
+        {
+          "id": "s07-beat",
+          "title": "S07 The Humbug",
+          "status": "accepted",
+          "detail": "Full low-angle reveal: a three-storey practical insect towers between miniature buildings. Snagged street garland and one bell between its antennae."
+        }
+      ],
+      "image": "refs/A06-v01.jpg",
+      "next": "New director-supplied take in v3; previous source preserved as an alternative."
+    },
+    {
+      "id": "s08",
+      "number": "9",
+      "title": "Its terrible message",
+      "status": "accepted",
+      "summary": "22.25\u201326.25 seconds in v4",
+      "segments": [
+        {
+          "id": "s08-beat",
+          "title": "S08 Its terrible message",
+          "status": "accepted",
+          "detail": "Close-up of mandibles making strange clicks. Subtitle: MUST DESTROY CHRISTMAS! Music briefly drops out; one tiny bell jingle."
+        }
+      ],
+      "image": "refs/A07-v01.jpg",
+      "next": "Animate short mandible-click bursts, preserve facial design and bell; add subtitles locally."
+    },
+    {
+      "id": "t01",
+      "number": "10",
+      "title": "Title",
+      "status": "accepted",
+      "summary": "26.25\u201330.25 seconds in v4",
+      "segments": [
+        {
+          "id": "t01-beat",
+          "title": "T01 Title",
+          "status": "accepted",
+          "detail": "Local optical-style title over the monster or smoky black: AAH! HUMBUG! Below: A MONSTER OF A CHRISTMAS! Announcer bellows the title."
+        }
+      ],
+      "next": "New oversized irregular white title with heavy offset shadow and radiating burst; spelling AAH! HUMBUG!"
+    },
+    {
+      "id": "s09",
+      "number": "11",
+      "title": "Sting",
+      "status": "accepted",
+      "summary": "30.25\u201331.75 seconds in v4",
+      "segments": [
+        {
+          "id": "s09-beat",
+          "title": "S09 Sting",
+          "status": "accepted",
+          "detail": "Return to the monster close-up: one irritated mandible click. Subtitle: NO REFUNDS. Abrupt final brass hit."
+        }
+      ],
+      "image": "refs/A07-v01.jpg",
+      "next": "Use the late mouth movement from S08 for the sting; a distinct final snap is not yet confirmed by listening."
+    },
+    {
+      "id": "creature-reference",
+      "number": "REF",
+      "title": "Humbug design reference",
+      "status": "anchored",
+      "summary": "Director-supplied A01; preserve the visual design in subsequent prompts.",
+      "image": "refs/A01-v01.jpg",
+      "segments": [
+        {
+          "id": "a01-reference",
+          "title": "A01 Creature master",
+          "status": "anchored",
+          "detail": "Strong practical rubber-monster look, striped abdomen, holly and bell. Anatomy has more visible limb pairs than the six-leg prose proposal; preserve supplied design rather than treating the original prose as actual generation evidence."
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "look",
+      "title": "Creature and monochrome look",
+      "status": "open",
+      "detail": "Agent proposes monochrome practical creature, humbug-sweet shell bands and a snagged garland bell. Await image audition."
+    },
+    {
+      "id": "sting",
+      "title": "Final sting",
+      "status": "open",
+      "detail": "Agent proposes NO REFUNDS after the main title."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-09",
+      "text": "Director requested Flow asset generation with agent prompts and local editing/SFX. Initial treatment and anchor package prepared."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Director supplied A01\u2013A06 in Downloads and deferred reconciliation of modified prompts. Originals preserved with matching hashes; all six visually reviewed. A03 early-reveal concern recorded; A07 remains outstanding."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "A07 supplied, copied without modification and visually reviewed against A06. Creature continuity and subtitle placement are usable. All seven look anchors received; motion remains ungenerated."
+    },
+    {
+      "date": "2026-12-09",
+      "text": "Added local collaboration server with full shot-specific motion prompts, reference images, persistent actual-prompt fields, revision history and individual clip uploads/playback. Original image prompts remain blank until supplied by the director."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Director renamed the title AAH! HUMBUG! and requested Tiny Tim pointing into camera during a zoom-in, shouting AHH! HUMBUG! Seven Flow motion downloads identified by filename and inspected as contact sheets. Motion prompts for Tiny Tim added; assembly of current clips started."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Rough v1 rendered: 1080x1920, 24 fps, 672 frames / 28 seconds. Seven supplied clips, local overlays and title, temporary original synth cues and native sound. Source hashes and edit uses retained. Tiny Tim remains a separate pending shot."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Read-only analysis verification complete for all nine assets: seven supplied source clips, local title and rough cut. Earlier attempt/lock reporting failures retained. Real-time playback/listening and director approval remain separate."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Director requested larger, cheesier period sci-fi lettering and supplied Tiny Tim. V2 adds his native pointing/zoom/shout performance before the title and replaces uniform text with irregular monster capitals, slanted baselines, heavy shadows and word-size emphasis. Earlier v1 retained."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Director liked v2 and requested replacement S07, Tiny Tim after S04 and music throughout. V3 preserves other shot ranges and typography; adds an original local orchestral/theremin score."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Director moved Tiny Tim after S06 and authorized a 4K upscale. Native edit and local 2160x3840 counterpart prepared; no new generated footage."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "4K delivery checks complete; all17 project assets verified. Exact audio packet and PCM match to revised native v4. Project-scoped nondestructive private backup started."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Director confirmed publication; YouTube page matches title, rounded duration and exact canonical description. Post-publication closeout authorized."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "All17 project clip analyses and private backups verified. Standing post-publication offload removed29 backed-up local copies and preserved the published master. Final4K, native audio stems, score, references, recipes and QA retained."
+    }
+  ],
+  "drafts": [
+    {
+      "version": "v1",
+      "date": "2026-12-10",
+      "title": "First rough cut \u2014 current clips",
+      "film": "final/v1/film.mp4",
+      "fps": 24,
+      "frames": 672,
+      "width": 1080,
+      "height": 1920,
+      "note": "28 seconds. Tiny Tim not yet included. Counting-house line is on-screen text; announcer pending. Temporary local score/native sound. Decode, frame count, join-frame review and required project analysis verified; real-time listening and director approval pending. Historical version; local video retired during closeout.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 48,
+          "frames": 96,
+          "sourceFrame": 48,
+          "source": "clips/flow-uploads/s02/95734d0a2821f5802ac25ab391708add.mp4"
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 144,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s03/663b609324c7269d8c5287e003347743.mp4"
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 180,
+          "frames": 48,
+          "sourceFrame": 24,
+          "source": "clips/flow-uploads/s04/5c5fede6fe8d7e54209d67e13c6f3e27.mp4"
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 228,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s05/6bcccc0fd06525db77a6ef8837549014.mp4"
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 264,
+          "frames": 72,
+          "sourceFrame": 72,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 336,
+          "frames": 108,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s07/d203481ceea37bc9cf138ca1e2862bd4.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 444,
+          "frames": 96,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        },
+        {
+          "label": "T01",
+          "shot": "T01",
+          "frame": 540,
+          "frames": 96,
+          "sourceFrame": 0,
+          "source": "edit/v1/title.mp4"
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 636,
+          "frames": 36,
+          "sourceFrame": 144,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        }
+      ]
+    },
+    {
+      "version": "v2",
+      "date": "2026-12-10",
+      "title": "Big lurid lettering + Tiny Tim",
+      "film": "final/v2/film.mp4",
+      "fps": 24,
+      "frames": 762,
+      "width": 1080,
+      "height": 1920,
+      "note": "31.75 seconds. Tiny Tim uses source frames 12\u2013101 with synchronized native audio. Bigger irregular lettering, tilted words, heavy shadows and a title burst. Announcer still pending; temporary score and no real-time listening claim. Decode, frame count, revised join-frame review and required project analysis verified. Historical version; local video retired during closeout.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 48,
+          "frames": 96,
+          "sourceFrame": 48,
+          "source": "clips/flow-uploads/s02/95734d0a2821f5802ac25ab391708add.mp4"
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 144,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s03/663b609324c7269d8c5287e003347743.mp4"
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 180,
+          "frames": 48,
+          "sourceFrame": 24,
+          "source": "clips/flow-uploads/s04/5c5fede6fe8d7e54209d67e13c6f3e27.mp4"
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 228,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s05/6bcccc0fd06525db77a6ef8837549014.mp4"
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 264,
+          "frames": 72,
+          "sourceFrame": 72,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 336,
+          "frames": 108,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s07/d203481ceea37bc9cf138ca1e2862bd4.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 444,
+          "frames": 96,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 540,
+          "frames": 90,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s10/860233725e8ccdd4c4bec01f28af01d1.mp4"
+        },
+        {
+          "label": "T01",
+          "shot": "T01",
+          "frame": 630,
+          "frames": 96,
+          "sourceFrame": 0,
+          "source": "edit/v2/title.mp4"
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 726,
+          "frames": 36,
+          "sourceFrame": 144,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        }
+      ]
+    },
+    {
+      "version": "v3",
+      "date": "2026-12-10",
+      "title": "Revised monster + earlier Tiny Tim + continuous score",
+      "film": "final/v3/film.mp4",
+      "fps": 24,
+      "frames": 762,
+      "width": 1080,
+      "height": 1920,
+      "note": "New S07; Tiny Tim follows S04. Continuous original orchestral/theremin score ducks beneath his native shout. Earlier cuts retained. Announcer and real-time listening pending. Technical checks and all fourteen project assets verified. Historical version; local video retired during closeout.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 48,
+          "frames": 96,
+          "sourceFrame": 48,
+          "source": "clips/flow-uploads/s02/95734d0a2821f5802ac25ab391708add.mp4"
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 144,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s03/663b609324c7269d8c5287e003347743.mp4"
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 180,
+          "frames": 48,
+          "sourceFrame": 24,
+          "source": "clips/flow-uploads/s04/5c5fede6fe8d7e54209d67e13c6f3e27.mp4"
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 228,
+          "frames": 90,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s10/860233725e8ccdd4c4bec01f28af01d1.mp4"
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 318,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s05/6bcccc0fd06525db77a6ef8837549014.mp4"
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 354,
+          "frames": 72,
+          "sourceFrame": 72,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 426,
+          "frames": 108,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s07/1dd911a1a17d9206275d6c4eedb9.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 534,
+          "frames": 96,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        },
+        {
+          "label": "T01",
+          "shot": "T01",
+          "frame": 630,
+          "frames": 96,
+          "sourceFrame": 0,
+          "source": "edit/v2/title.mp4"
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 726,
+          "frames": 36,
+          "sourceFrame": 144,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        }
+      ]
+    },
+    {
+      "version": "v4",
+      "date": "2026-12-10",
+      "title": "Tiny Tim after S06",
+      "film": "final/v4/film.mp4",
+      "fps": 24,
+      "frames": 762,
+      "width": 1080,
+      "height": 1920,
+      "note": "31.75 seconds. All v3 picture segments preserved and reordered; native dialogue preserved, music duck follows Tim. Authorized 4K finishing underway. Historical version; local video retired during closeout.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 48,
+          "frames": 96,
+          "sourceFrame": 48,
+          "source": "clips/flow-uploads/s02/95734d0a2821f5802ac25ab391708add.mp4"
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 144,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s03/663b609324c7269d8c5287e003347743.mp4"
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 180,
+          "frames": 48,
+          "sourceFrame": 24,
+          "source": "clips/flow-uploads/s04/5c5fede6fe8d7e54209d67e13c6f3e27.mp4"
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 228,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s05/6bcccc0fd06525db77a6ef8837549014.mp4"
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 264,
+          "frames": 72,
+          "sourceFrame": 72,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 336,
+          "frames": 90,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s10/860233725e8ccdd4c4bec01f28af01d1.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 426,
+          "frames": 108,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s07/1dd911a1a17d9206275d6c4eedb9.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 534,
+          "frames": 96,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        },
+        {
+          "label": "T01",
+          "shot": "T01",
+          "frame": 630,
+          "frames": 96,
+          "sourceFrame": 0,
+          "source": "edit/v2/title.mp4"
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 726,
+          "frames": 36,
+          "sourceFrame": 144,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        }
+      ]
+    },
+    {
+      "version": "v4-4k",
+      "date": "2026-12-10",
+      "title": "4K master \u2014 Tiny Tim after S06",
+      "film": "final/v4-4k/film.mp4",
+      "fps": 24,
+      "frames": 762,
+      "width": 2160,
+      "height": 3840,
+      "note": "2160x3840 local upscale, 24 fps, 31.75 seconds. Tiny Tim after S06. Revised native audio copied exactly. Decode, final-resolution join review and required project analysis complete. Listening/director review pending.",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 48,
+          "frames": 96,
+          "sourceFrame": 48,
+          "source": "clips/flow-uploads/s02/95734d0a2821f5802ac25ab391708add.mp4"
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 144,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s03/663b609324c7269d8c5287e003347743.mp4"
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 180,
+          "frames": 48,
+          "sourceFrame": 24,
+          "source": "clips/flow-uploads/s04/5c5fede6fe8d7e54209d67e13c6f3e27.mp4"
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 228,
+          "frames": 36,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s05/6bcccc0fd06525db77a6ef8837549014.mp4"
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 264,
+          "frames": 72,
+          "sourceFrame": 72,
+          "source": "clips/flow-uploads/s06/d3cb44686bac732546231b4a126e6125.mp4"
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 336,
+          "frames": 90,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s10/860233725e8ccdd4c4bec01f28af01d1.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 426,
+          "frames": 108,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s07/1dd911a1a17d9206275d6c4eedb9.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 534,
+          "frames": 96,
+          "sourceFrame": 12,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        },
+        {
+          "label": "T01",
+          "shot": "T01",
+          "frame": 630,
+          "frames": 96,
+          "sourceFrame": 0,
+          "source": "edit/v2/title.mp4"
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 726,
+          "frames": 36,
+          "sourceFrame": 144,
+          "source": "clips/flow-uploads/s08/ddd774219d377a2fe1f8ef84d0a15c4a.mp4"
+        }
+      ]
+    }
+  ],
+  "publication": {
+    "url": "https://youtube.com/shorts/rgRi2_2eq_k",
+    "evidence": "public-page-verified"
+  }
+}

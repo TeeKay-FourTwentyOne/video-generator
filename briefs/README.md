@@ -11,6 +11,7 @@ Shared canon: [scary-woods](forest_spirit_series_brief.md).
 | Project | Status | Series | Documents |
 | --- | --- | --- | --- |
 | [AFTER HOURS](after-hours/README.md) | delivered | — | [Brief](after-hours/brief.md) · [Decisions](after-hours/decisions.md) · [Record](after-hours/production.json) |
+| [AAH! HUMBUG!](ah-humbug/README.md) | published | — | [Brief](ah-humbug/brief.md) · [Description](ah-humbug/description.md) · [Record](ah-humbug/production.json) |
 | [AI Explains Steganography](ai-explains-steganography/README.md) | delivered | ai-explains-ai | [Brief](ai-explains-steganography/brief.md) · [Decisions](ai-explains-steganography/decisions.md) · [Record](ai-explains-steganography/production.json) |
 | [ALPHAVILLE × MOON IS A HARSH MISTRESS](alphaville-moon/README.md) | unknown | — | [Brief](alphaville-moon/brief.md) · [Record](alphaville-moon/production.json) |
 | [ANGLES](angles/README.md) | review | — | [Brief](angles/brief.md) · [Record](angles/production.json) |

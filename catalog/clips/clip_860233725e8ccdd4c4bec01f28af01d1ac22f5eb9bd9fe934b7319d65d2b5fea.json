@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_860233725e8ccdd4c4bec01f28af01d1ac22f5eb9bd9fe934b7319d65d2b5fea",
+  "sha256": "860233725e8ccdd4c4bec01f28af01d1ac22f5eb9bd9fe934b7319d65d2b5fea",
+  "bytes": 13062956,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 7.916667,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 190,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [
+    "S10 Tiny Tim Flow source"
+  ],
+  "collections": [
+    "ah-humbug"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [
+    "director-supplied",
+    "flow",
+    "prompt-unreconciled"
+  ],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

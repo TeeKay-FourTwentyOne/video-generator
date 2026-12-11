@@ -31,7 +31,12 @@ async function fixture(t) {
     'edit/mix-master-v1-stem.wav', 'renders/source.mp4', 'audio/mix-v3/complete.wav',
     'audio/mix-v3/music.wav', 'audio/mix-v3/voice.wav', 'audio/mix-v3/effects.wav',
     'audio/mix-v3/ambience.wav', 'audio/mix-v3/complete-stem.wav',
-    'render/v1/frames/slide-0001.png', 'render/v1/contact.png']) await fs.writeFile(path.join(source, file), `fixture ${file}`);
+    'render/v1/frames/slide-0001.png', 'render/v1/contact.png',
+    'edit/v4/00-S01.mp4', 'edit/v4/09-T01.mp4', 'edit/v4/picture.mp4', 'edit/v4-4k/counterpart.mp4',
+    'edit/v4/title.mp4', 'edit/v4/source.mp4', 'edit/v4/complete.wav', 'edit/v4/score.wav', 'edit/v4/complete-stem.wav']) {
+    await fs.mkdir(path.dirname(path.join(source, file)), { recursive: true });
+    await fs.writeFile(path.join(source, file), `fixture ${file}`);
+  }
   const sha256 = createHash('sha256').update(await fs.readFile(master)).digest('hex');
   await archiveWorkspace(repo, 'example-v1');
   const selection = { schemaVersion: 1, slug: 'example-v1', master: { path: 'final/v2-4k/film.mp4', sha256 },
@@ -213,5 +218,22 @@ test('frame caches are removable only as hashed PNG frames inside a version fram
   assert.equal((await purgeRetention(repo, receipt)).removedFiles, 1);
   await assert.rejects(fs.stat(path.join(root, file)), { code: 'ENOENT' });
   assert.ok((await fs.stat(path.join(root, 'render/v1/contact.png'))).isFile());
+  assert.equal((await verifyArchive(repo, selection.slug)).verified, true);
+});
+
+test('versioned edit caches require hashes and preserve reusable titles and stems', async t => {
+  const { repo, root, selection, receipt } = await fixture(t);
+  const paths = ['edit/v4/00-S01.mp4', 'edit/v4/09-T01.mp4', 'edit/v4/picture.mp4', 'edit/v4-4k/counterpart.mp4', 'edit/v4/complete.wav'];
+  const digest = async file => createHash('sha256').update(await fs.readFile(path.join(root, file))).digest('hex');
+  const remove = await Promise.all(paths.map(async file => ({ path: file, sha256: await digest(file), derivativeClass: file.endsWith('.wav') ? 'complete-mix' : 'render-cache', reason: 'Reviewed custom edit derivative' })));
+  for (const item of remove) for (const bad of [{ ...item, sha256: undefined }, { ...item, sha256: 'a'.repeat(64) }, { ...item, derivativeClass: undefined }])
+    await assert.rejects(planRetention(repo, { ...selection, remove: [bad] }), /reviewed|removal path|mismatch/i);
+  const protectedPaths = ['edit/v4/title.mp4', 'edit/v4/source.mp4', 'edit/v4/score.wav', 'edit/v4/complete-stem.wav'];
+  for (const file of protectedPaths)
+    await assert.rejects(planRetention(repo, { ...selection, remove: [{ path: file, derivativeClass: file.endsWith('.wav') ? 'complete-mix' : 'render-cache', sha256: await digest(file), reason: 'Must stay protected' }] }), /protected removal path/);
+  const plan = await planRetention(repo, { ...selection, remove });
+  await applyRetention(repo, plan, receipt);
+  assert.equal((await purgeRetention(repo, receipt)).removedFiles, paths.length);
+  for (const file of protectedPaths) assert.ok((await fs.stat(path.join(root, file))).isFile());
   assert.equal((await verifyArchive(repo, selection.slug)).verified, true);
 });

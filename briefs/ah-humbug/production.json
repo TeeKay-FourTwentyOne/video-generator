@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "projectId": "ah-humbug",
+  "title": "AAH! HUMBUG!",
+  "kind": "film",
+  "status": "published",
+  "statusNote": "Published and archived. Verified private backup retains all17 catalog assets, including unused takes. Final4K master, native audio stems, score, references, recipes and QA retained locally; superseded review edits retired. Publication and technical checks do not assert real-time listening.",
+  "briefPath": "briefs/ah-humbug/brief.md",
+  "descriptionPath": "briefs/ah-humbug/description.md",
+  "descriptionSha256": "884530a4859df32d2dc1489c827b4149cdee7f2e07ff315489d06f5c1ad9e15c",
+  "supportingDocuments": [
+    {
+      "label": "Collaboration status",
+      "path": "briefs/ah-humbug/status.json"
+    },
+    {
+      "label": "Restore and rebuild",
+      "path": "briefs/ah-humbug/restore.md"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace-archive/ah-humbug-v1",
+    "state": "archived-verified"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "v1",
+      "path": "final/v1/film.mp4",
+      "sha256": "dca2c2314edc02eae0048d11a19bc55d3f83b6c329e6e945d6b0480f91385fe0",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 672,
+      "durationSeconds": 28,
+      "publishedMaster": false,
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "v2",
+      "path": "final/v2/film.mp4",
+      "sha256": "1838f0d6a985c2ba1a8218e5cbb7c78403059f17324c493f500178d19620ff01",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 762,
+      "durationSeconds": 31.75,
+      "publishedMaster": false,
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "v3",
+      "path": "final/v3/film.mp4",
+      "sha256": "f3cd4cb11f73d260c298abff132937211c9807d6f8978fcb5bd56d59a58e9460",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 762,
+      "durationSeconds": 31.75,
+      "publishedMaster": false,
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "v4",
+      "path": "final/v4/film.mp4",
+      "sha256": "66c9ffd0e72097b6a7f0bcb66bd10aa7716d5faf1527ec83fe89f19e5b8c423a",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 762,
+      "durationSeconds": 31.75,
+      "publishedMaster": false,
+      "descriptionCopyPath": "final/v4/description.txt",
+      "deliveryRecordPath": "final/v4/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "finishing-master",
+      "version": "v4-4k",
+      "path": "final/v4-4k/film.mp4",
+      "sha256": "78c0e82af2588089872fef0c7160d22ce63a9648700f04552aa6ce9b1c713b18",
+      "width": 2160,
+      "height": 3840,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 762,
+      "durationSeconds": 31.75,
+      "publishedMaster": true,
+      "descriptionCopyPath": "final/v4-4k/description.txt",
+      "deliveryRecordPath": "final/v4-4k/delivery.json"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "images",
+        "provider": "Google Flow"
+      },
+      {
+        "purpose": "motion",
+        "provider": "Google Flow"
+      }
+    ],
+    "credits": []
+  },
+  "publication": {
+    "platform": "YouTube",
+    "url": "https://youtube.com/shorts/rgRi2_2eq_k",
+    "evidence": "public-page-verified",
+    "recordedDate": "2026-12-10",
+    "verifiedDate": "2026-12-10",
+    "platformPublicationDate": "2026-12-10",
+    "artifactVersion": "v4-4k"
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "v1",
+      "artifactSha256": "dca2c2314edc02eae0048d11a19bc55d3f83b6c329e6e945d6b0480f91385fe0",
+      "recordedDate": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "evidence": "Full video/audio decode passed; 1080x1920, 24 fps, 672 decoded frames. Source selection and exact join frames inspected. Real-time playback/listening and artistic approval not claimed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v2",
+      "artifactSha256": "1838f0d6a985c2ba1a8218e5cbb7c78403059f17324c493f500178d19620ff01",
+      "recordedDate": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "evidence": "Full decode passed; 1080x1920, 24 fps, 762 frames. Revised join contexts and typography inspected. Required project analysis complete for twelve assets. Real-time playback/listening and artistic approval not claimed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v3",
+      "artifactSha256": "f3cd4cb11f73d260c298abff132937211c9807d6f8978fcb5bd56d59a58e9460",
+      "recordedDate": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "evidence": "Full decode: 1080x1920, 24fps, 762 frames. Changed join contexts inspected; all other picture segments byte-identical to v2. Audio measured -16.4 LUFS and -1.9 dB true peak. Required project analysis complete for fourteen assets; real-time listening and director approval not claimed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "78c0e82af2588089872fef0c7160d22ce63a9648700f04552aa6ce9b1c713b18",
+      "recordedDate": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "evidence": "Full decode,2160x3840,24fps,762frames and BT.709 tags verified. Audio packets and decoded PCM match revised native v4 exactly. All final-resolution join contexts and typography transitions inspected; no real-time listening or artistic approval claimed.",
+      "outcome": "passed"
+    },
+    {
+      "type": "publication",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "78c0e82af2588089872fef0c7160d22ce63a9648700f04552aa6ce9b1c713b18",
+      "recordedDate": "2026-12-10",
+      "eventDate": "2026-12-10",
+      "evidence": "Director confirmed publication and supplied URL; public page title,32-second rounded duration and exact canonical description match. Platform transcode not compared to local bytes.",
+      "outcome": "public-page-verified"
+    }
+  ],
+  "legacyPaths": [],
+  "archive": {
+    "manifestPath": "data/workspace-archive/ah-humbug-v1/workspace-archive-manifest.json",
+    "inventorySha256": "b6b2c33c1d74c7f939efcdf9bcb4a25f35829037dad2bb4a93ed939e4d6387b3",
+    "verifiedDate": "2026-12-10"
+  }
+}

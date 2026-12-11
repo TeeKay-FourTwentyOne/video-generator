@@ -4734,6 +4734,25 @@
       }
     },
     {
+      "id": "clip_1838f0d6a985c2ba1a8218e5cbb7c78403059f17324c493f500178d19620ff01",
+      "metadata": "clips/clip_1838f0d6a985c2ba1a8218e5cbb7c78403059f17324c493f500178d19620ff01.json",
+      "labels": [
+        "AAH HUMBUG rough-v2"
+      ],
+      "kind": "delivery",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 31.75,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_18470b8bc28fe3a722454366bfb05615337fed1a3249d7343b001b3fb252abb2",
       "metadata": "clips/clip_18470b8bc28fe3a722454366bfb05615337fed1a3249d7343b001b3fb252abb2.json",
       "labels": [
@@ -5867,6 +5886,25 @@
       "uses": {
         "planned": 3,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_1dd911a1a17d9206275d6c4eedb908a0d562829b61d4598e2a2bddb0984864c4",
+      "metadata": "clips/clip_1dd911a1a17d9206275d6c4eedb908a0d562829b61d4598e2a2bddb0984864c4.json",
+      "labels": [
+        "S07 revised Flow source"
+      ],
+      "kind": "source",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -16411,6 +16449,23 @@
       }
     },
     {
+      "id": "clip_4f44e0296d94301175706d6c2c8e16102656a0704fdb8f94ad0a9283c9acd8c7",
+      "metadata": "clips/clip_4f44e0296d94301175706d6c2c8e16102656a0704fdb8f94ad0a9283c9acd8c7.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 31.75,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_4f5766b033fbc8de93ad621116716129cdb2b804ff1e73e023dc8491d8d3ced0",
       "metadata": "clips/clip_4f5766b033fbc8de93ad621116716129cdb2b804ff1e73e023dc8491d8d3ced0.json",
       "labels": [
@@ -19696,6 +19751,25 @@
       }
     },
     {
+      "id": "clip_5c5fede6fe8d7e54209d67e13c6f3e276586b1b84bd77b06e8b659dfed4f18d8",
+      "metadata": "clips/clip_5c5fede6fe8d7e54209d67e13c6f3e276586b1b84bd77b06e8b659dfed4f18d8.json",
+      "labels": [
+        "S04 Flow source"
+      ],
+      "kind": "unknown",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
+      }
+    },
+    {
       "id": "clip_5c7712f7c798a45bd96d1de375588a66c16d8d0c6ee1d4efed634c81d181c18a",
       "metadata": "clips/clip_5c7712f7c798a45bd96d1de375588a66c16d8d0c6ee1d4efed634c81d181c18a.json",
       "labels": [],
@@ -21896,6 +21970,25 @@
       }
     },
     {
+      "id": "clip_663b609324c7269d8c5287e003347743d8f2dc999a1686a8fec6224d8dda72c0",
+      "metadata": "clips/clip_663b609324c7269d8c5287e003347743d8f2dc999a1686a8fec6224d8dda72c0.json",
+      "labels": [
+        "S03 Flow source"
+      ],
+      "kind": "unknown",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
+      }
+    },
+    {
       "id": "clip_6654e5f65a38f306df70429aedd30e19bdb2db87075345bd53dcde7d0fe53eab",
       "metadata": "clips/clip_6654e5f65a38f306df70429aedd30e19bdb2db87075345bd53dcde7d0fe53eab.json",
       "labels": [],
@@ -22037,6 +22130,25 @@
       "uses": {
         "planned": 0,
         "rendered": 3
+      }
+    },
+    {
+      "id": "clip_66c9ffd0e72097b6a7f0bcb66bd10aa7716d5faf1527ec83fe89f19e5b8c423a",
+      "metadata": "clips/clip_66c9ffd0e72097b6a7f0bcb66bd10aa7716d5faf1527ec83fe89f19e5b8c423a.json",
+      "labels": [
+        "AAH HUMBUG revised native v4"
+      ],
+      "kind": "delivery",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 31.75,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
       }
     },
     {
@@ -23138,6 +23250,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_6bcccc0fd06525db77a6ef883754901437996f88f1cb2cb9495a0022d9d38393",
+      "metadata": "clips/clip_6bcccc0fd06525db77a6ef883754901437996f88f1cb2cb9495a0022d9d38393.json",
+      "labels": [
+        "S05 Flow source"
+      ],
+      "kind": "unknown",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
       }
     },
     {
@@ -26413,6 +26544,23 @@
       }
     },
     {
+      "id": "clip_78c0e82af2588089872fef0c7160d22ce63a9648700f04552aa6ce9b1c713b18",
+      "metadata": "clips/clip_78c0e82af2588089872fef0c7160d22ce63a9648700f04552aa6ce9b1c713b18.json",
+      "labels": [],
+      "kind": "delivery",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 31.75,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_78ce337c45532e14fe6ce2ee24e32c2b652511b2a5e3d2ae1db24ba105cd44cd",
       "metadata": "clips/clip_78ce337c45532e14fe6ce2ee24e32c2b652511b2a5e3d2ae1db24ba105cd44cd.json",
       "labels": [
@@ -29247,6 +29395,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_860233725e8ccdd4c4bec01f28af01d1ac22f5eb9bd9fe934b7319d65d2b5fea",
+      "metadata": "clips/clip_860233725e8ccdd4c4bec01f28af01d1ac22f5eb9bd9fe934b7319d65d2b5fea.json",
+      "labels": [
+        "S10 Tiny Tim Flow source"
+      ],
+      "kind": "source",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -32091,6 +32258,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_95734d0a2821f5802ac25ab391708add6d00e1398663f7cf8c1c0e6b97c16128",
+      "metadata": "clips/clip_95734d0a2821f5802ac25ab391708add6d00e1398663f7cf8c1c0e6b97c16128.json",
+      "labels": [
+        "S02 Flow source"
+      ],
+      "kind": "unknown",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
       }
     },
     {
@@ -35795,6 +35981,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_a6a477dceb5dd9ad296109ec83e732d4b25f146ff19b71f188c239fff464bcc0",
+      "metadata": "clips/clip_a6a477dceb5dd9ad296109ec83e732d4b25f146ff19b71f188c239fff464bcc0.json",
+      "labels": [
+        "AAH HUMBUG title"
+      ],
+      "kind": "source",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -44833,6 +45038,25 @@
       }
     },
     {
+      "id": "clip_d203481ceea37bc9cf138ca1e2862bd4d19a63e79943d47495aea5bc39240b6e",
+      "metadata": "clips/clip_d203481ceea37bc9cf138ca1e2862bd4d19a63e79943d47495aea5bc39240b6e.json",
+      "labels": [
+        "S07 Flow source"
+      ],
+      "kind": "unknown",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_d215955ec8fd6b2c2f2adb2946621b83af9526773a96a44d2d15a5de21908262",
       "metadata": "clips/clip_d215955ec8fd6b2c2f2adb2946621b83af9526773a96a44d2d15a5de21908262.json",
       "labels": [
@@ -45141,6 +45365,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_d3cb44686bac732546231b4a126e612595912b3da758f8911eaa6608b07d3450",
+      "metadata": "clips/clip_d3cb44686bac732546231b4a126e612595912b3da758f8911eaa6608b07d3450.json",
+      "labels": [
+        "S06 Flow source"
+      ],
+      "kind": "unknown",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 8
       }
     },
     {
@@ -47166,6 +47409,25 @@
       }
     },
     {
+      "id": "clip_dca2c2314edc02eae0048d11a19bc55d3f83b6c329e6e945d6b0480f91385fe0",
+      "metadata": "clips/clip_dca2c2314edc02eae0048d11a19bc55d3f83b6c329e6e945d6b0480f91385fe0.json",
+      "labels": [
+        "AAH HUMBUG rough-v1"
+      ],
+      "kind": "delivery",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 28,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_dcce495df6e0aa25e089a6eaaffdddfc68474e797c0216ce23f93b4ab70ea12d",
       "metadata": "clips/clip_dcce495df6e0aa25e089a6eaaffdddfc68474e797c0216ce23f93b4ab70ea12d.json",
       "labels": [],
@@ -47330,6 +47592,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_ddd774219d377a2fe1f8ef84d0a15c4ac35e0687714696f579ae1fd71218e736",
+      "metadata": "clips/clip_ddd774219d377a2fe1f8ef84d0a15c4ac35e0687714696f579ae1fd71218e736.json",
+      "labels": [
+        "S08 Flow source"
+      ],
+      "kind": "unknown",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 8
       }
     },
     {
@@ -47630,6 +47911,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_dfca484c447f35f89950bd3d68f887b5c6f1a7bbe5c8cc3248f4c53d4cc7eaf9",
+      "metadata": "clips/clip_dfca484c447f35f89950bd3d68f887b5c6f1a7bbe5c8cc3248f4c53d4cc7eaf9.json",
+      "labels": [
+        "AAH HUMBUG title-v2"
+      ],
+      "kind": "source",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -51915,6 +52215,25 @@
       "durationSeconds": 8,
       "width": 720,
       "height": 1280,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_f3cd4cb11f73d260c298abff132937211c9807d6f8978fcb5bd56d59a58e9460",
+      "metadata": "clips/clip_f3cd4cb11f73d260c298abff132937211c9807d6f8978fcb5bd56d59a58e9460.json",
+      "labels": [
+        "AAH HUMBUG rough-v3"
+      ],
+      "kind": "delivery",
+      "collections": [
+        "ah-humbug"
+      ],
+      "durationSeconds": 31.75,
+      "width": 1080,
+      "height": 1920,
       "hasPrompt": false,
       "uses": {
         "planned": 0,

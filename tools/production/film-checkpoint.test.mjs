@@ -20,3 +20,14 @@ test('a complete first pass is not repeated, and a second failure is reported as
   assert.equal((await projectCheckpoint('a', '/r', { process: async () => { n += 1; return { status: 'incomplete' }; } })).status, 'incomplete');
   assert.equal(n, 2);
 });
+
+test('project-only finishing defers global search on both checkpoint passes', async () => {
+  const options = [];
+  const run = async (id, root, o) => { options.push(o); return { status: options.length === 1 ? 'incomplete' : 'complete' }; };
+  await quiet(() => projectCheckpoint('film', '/repo', { process: run, deferSearchRefresh: true }));
+  assert.equal(options.length, 2);
+  assert.ok(options.every(o => o.deferSearchRefresh === true && typeof o.progress === 'function'));
+  let defaultOption;
+  await projectCheckpoint('film', '/repo', { process: async (id, root, o) => { defaultOption = o.deferSearchRefresh; return { status: 'complete' }; } });
+  assert.equal(defaultOption, false);
+});

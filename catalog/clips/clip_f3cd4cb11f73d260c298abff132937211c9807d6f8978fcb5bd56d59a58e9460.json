@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_f3cd4cb11f73d260c298abff132937211c9807d6f8978fcb5bd56d59a58e9460",
+  "sha256": "f3cd4cb11f73d260c298abff132937211c9807d6f8978fcb5bd56d59a58e9460",
+  "bytes": 69750915,
+  "extension": ".mp4",
+  "kind": "delivery",
+  "technical": {
+    "durationSeconds": 31.75,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 762,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [
+    "AAH HUMBUG rough-v3"
+  ],
+  "collections": [
+    "ah-humbug"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [
+    "local-render",
+    "rough-cut"
+  ],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

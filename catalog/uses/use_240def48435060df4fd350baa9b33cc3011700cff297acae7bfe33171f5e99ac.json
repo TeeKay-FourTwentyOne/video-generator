@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_a6a477dceb5dd9ad296109ec83e732d4b25f146ff19b71f188c239fff464bcc0",
+  "projectId": "ah-humbug",
+  "editVersion": "v1",
+  "segmentIndex": 8,
+  "shotId": "T01",
+  "status": "rendered",
+  "evidence": "custom-edit/rough-v1",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 96,
+    "fps": 24
+  },
+  "timelineStartFrame": 540,
+  "outputSha256": "dca2c2314edc02eae0048d11a19bc55d3f83b6c329e6e945d6b0480f91385fe0",
+  "schemaVersion": 1,
+  "id": "use_240def48435060df4fd350baa9b33cc3011700cff297acae7bfe33171f5e99ac"
+}
