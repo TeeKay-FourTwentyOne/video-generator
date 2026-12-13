@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_510aae9c721381621e4c8bdfe1b1172c5b527ca1896de61e983ef87a93c22db9",
+  "sha256": "510aae9c721381621e4c8bdfe1b1172c5b527ca1896de61e983ef87a93c22db9",
+  "bytes": 10192843,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 4.5,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 108,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "December untying the single front knot at first light"
+  ],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

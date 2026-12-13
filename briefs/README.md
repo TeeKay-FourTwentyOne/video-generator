@@ -28,6 +28,7 @@ Shared canon: [scary-woods](forest_spirit_series_brief.md).
 | [THE CHURCH GRIM](church-grim/README.md) | published | — | [Brief](church-grim/brief.md) · [Record](church-grim/production.json) |
 | [Coming Attractions](coming-attractions/README.md) | published | — | [Brief](coming-attractions/brief.md) · [Description](coming-attractions/description.md) · [Record](coming-attractions/production.json) |
 | [Da Derga’s Hostel](da-derga/README.md) | planned | — | [Brief](da-derga/brief.md) · [Record](da-derga/production.json) |
+| [DECEMBER](december/README.md) | published | monthly-etymology | [Brief](december/brief.md) · [Description](december/description.md) · [Record](december/production.json) |
 | [THE DIGNITY OF WORK](dignity-of-work/README.md) | unknown | — | [Brief](dignity-of-work/brief.md) · [Record](dignity-of-work/production.json) |
 | [EVERY WAY HOME](every-way-home/README.md) | published | — | [Brief](every-way-home/brief.md) · [Description](every-way-home/description.md) · [Record](every-way-home/production.json) |
 | [FACE DOWN](face-down/README.md) | published | — | [Brief](face-down/brief.md) · [Description](face-down/description.md) · [Record](face-down/production.json) |

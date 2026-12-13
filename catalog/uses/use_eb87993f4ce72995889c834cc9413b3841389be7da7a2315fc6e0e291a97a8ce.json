@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_0ac9b4091e2c26ca5040c04834dec8375f8046ac09a49164dfa42a80898dd1ba",
+  "shotId": "B4",
+  "editVersion": "source/B4m-v1",
+  "range": {
+    "unit": "frames",
+    "start": 1,
+    "length": 117,
+    "fps": 24
+  },
+  "outputSha256": "41460ecf430ad60088b641530e5ecc4f3c0df879e4a7436872b905eaeb6aabe8",
+  "segmentIndex": 1,
+  "timelineStartFrame": 41,
+  "projectId": "december",
+  "status": "rendered",
+  "evidence": "source-span-for-timed-composite",
+  "schemaVersion": 1,
+  "id": "use_eb87993f4ce72995889c834cc9413b3841389be7da7a2315fc6e0e291a97a8ce"
+}

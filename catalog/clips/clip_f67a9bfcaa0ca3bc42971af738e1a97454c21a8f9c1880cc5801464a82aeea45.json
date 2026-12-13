@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_f67a9bfcaa0ca3bc42971af738e1a97454c21a8f9c1880cc5801464a82aeea45",
+  "sha256": "f67a9bfcaa0ca3bc42971af738e1a97454c21a8f9c1880cc5801464a82aeea45",
+  "bytes": 16462491,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nA single view from straight overhead looking vertically down at a stone doorstep in a narrow lane. A dice game with exactly three adult men crouching down. Each wears a plain brimless dome-shaped cap of thick off-white wool felt, close-fitting, pulled down to just above the eyebrows. Only the three bowed heads and three arms and hands. All three stay bent over at all times. We never see their faces. Two small bone dice on the stone. The man in grey scoops them up and tosses them back down. The pair of dice rattle to a stop on the paving stone.\nJust then ONE large white domestic goose enters from the LEFT, orange beak first, strides briskly from LEFT to RIGHT across the middle of the game between their hands, right past the two dice, and walks completely out of sight to the RIGHT, tail and all. The single white goose crosses in two seconds with purpose, webbed feet slapping stone, long neck stretched out. Hands draw back to let it through. Nobody touches it. No wings opening. Nothing else enters. Three plain felt caps never come off. Normal speed. No cut.\nAudio: close rattling sound of two dice on stone, then the little flat slap-slap of webbed feet, men laughing heartily without speaking and a distant street crowd. The bird makes no call. No words, no intelligible voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_8a411450e958981b212372c6fcc485fcd80d5a959c33fc4dd2314fc86a7a6398",
+      "provider": "veo",
+      "model": "veo-3.1-fast-generate-001",
+      "seed": 1333738450,
+      "createdAt": "2026-12-13T17:23:43.148Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-fast-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "20ae286e24a3ad739559fe6c552b70dfdbea163ab98998b0e643c4d5160a4d0f",
+          "bytes": 1235298,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "1ea4f40f151713cbc84f65825af0e7d8bba13c9d2d6422b5a2601e054243abf8"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

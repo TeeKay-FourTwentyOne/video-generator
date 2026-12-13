@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_f8aad53796fbc5fdc5192ea62acac25e77b4d6b8016f7657c87f695de9a934a9",
+  "sha256": "f8aad53796fbc5fdc5192ea62acac25e77b4d6b8016f7657c87f695de9a934a9",
+  "bytes": 3617304,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nA single fixed shot at ground level in a muddy winter vineyard at dusk. A man's two bare feet stand still in wet brown mud, one black iron ring around each ankle, the two iron rings joined by a short U of heavy iron links. The feet remain planted, the iron stays exactly as it is, both shins cut off by the top of frame throughout. Bare vines stir very slightly in cold wind.\nFrom the top RIGHT edge a hand carved from old yellowed ivory with fine brown age cracks, held open and flat with the palm up, the fingers rigid descends, carrying a plain clay cup, unglazed, no handles filled with dark red wine, standing upright on its flat open palm. The whole hard carving and the cup together lower in one smooth, level, deliberate downward movement and stop just above the iron. Fingers pointing left, absolutely rigid as one piece of carved ivory, stiff straight thumb, pale yellowed old material. The wrist remains beyond the right frame edge throughout. The palm holds quite still as in the last image. The cup remains upright on the palm, no spilling. No other hands enter. No sleeves, knees or faces. Real time, a single continuous shot with no cuts.\nAudio: only a little wind over an open field, faint rattle of iron links and a soft suction of wet earth. No crowd, no voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_c6b718efd61243ae972c7de982eb8d0fcab8275939cf1fb88d3b497cf4e6450b",
+      "provider": "veo",
+      "model": "veo-3.1-fast-generate-001",
+      "seed": 2649245639,
+      "createdAt": "2026-12-13T17:22:36.578Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-fast-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "4271659277f58b3556640046844f50f4bf7f3f532696a91fc8868ee28cfa0cba",
+          "bytes": 1247228,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "2f180f5e312b76bdbaa5cfefee43654f31382d7ecf1f0f1b69e2fd62f90632b0",
+          "bytes": 1233049,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "0dbf9c9d62f7eff0c808d9f5675446e210f6dfe50c23b23a3e4e68742aba59c8"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

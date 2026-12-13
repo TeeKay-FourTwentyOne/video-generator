@@ -1,0 +1,1247 @@
+{
+  "schemaVersion": 1,
+  "projectId": "december",
+  "title": "DECEMBER",
+  "updated": "2026-12-13",
+  "format": "Monthly etymology series  ·  9:16  ·  34.667 seconds  ·  24 fps  ·  Wordless",
+  "phase": "published",
+  "logline": "At dawn a servant unties the wool around a statue’s feet and goes out to celebrate. When he comes back to tie it at night, the feet are covered in mud.",
+  "overall": "December 2026 was published on YouTube Shorts on December 13, 2026. The servant comes back to tie the wool over wet mud. This time he looks at us.",
+  "next": "Watch the released film below. The shot list jumps to each cut. The earlier stills preserve the casting and design choices.",
+  "statuses": {
+    "planned": {
+      "label": "Planned",
+      "tone": "muted",
+      "description": "The beat is written. Its picture is still to come."
+    },
+    "anchored": {
+      "label": "Anchor ready",
+      "tone": "active",
+      "description": "The first frame exists and passed its frame checks."
+    },
+    "generating": {
+      "label": "Generating",
+      "tone": "active",
+      "description": "A provider request is in flight or being polled."
+    },
+    "review": {
+      "label": "For review",
+      "tone": "attention",
+      "description": "A performance or choice waiting for the director’s review."
+    },
+    "revision": {
+      "label": "Revision needed",
+      "tone": "bad",
+      "description": "A specific change to this shot is in progress."
+    },
+    "accepted": {
+      "label": "In the cut",
+      "tone": "good",
+      "description": "Selected for this edit. The director can still change it."
+    },
+    "hold": {
+      "label": "On hold",
+      "tone": "bad",
+      "description": "A decision or authorization blocks the next step."
+    },
+    "dropped": {
+      "label": "Alternate",
+      "tone": "muted",
+      "description": "Kept for comparison. Outside the current cut."
+    },
+    "approved": {
+      "label": "Chosen",
+      "tone": "good",
+      "description": "Explicitly approved by the director."
+    }
+  },
+  "scenes": [
+    {
+      "id": "servant",
+      "number": "Cast",
+      "title": "The servant",
+      "status": "approved",
+      "summary": "The director chose A. The cap hides his brow at the door. We see his profile over the wine and the whole face only after he ties the knot.",
+      "segments": [
+        {
+          "id": "p2a",
+          "title": "P2a  A · Cast",
+          "status": "approved",
+          "detail": "The director’s choice. The narrow bridge, heavy lids and cleft chin survive the turn. At the end let us see the strain of keeping his head still as his eyes lift.",
+          "image": "refs/P2a.png"
+        },
+        {
+          "id": "p2b",
+          "title": "P2b  B · The level gaze",
+          "status": "dropped",
+          "detail": "A stronger brow and a worn, square jaw. The low cap opens a band of shadow across his eyes. The most direct of the three.",
+          "image": "refs/P2b.png"
+        },
+        {
+          "id": "p2c",
+          "title": "P2c  C · The hollow cheek",
+          "status": "dropped",
+          "detail": "The light falls away under the cheekbones. The way his eyes drop is already quite specific. Check how much sadness it brings to the last shot.",
+          "image": "refs/P2c.png"
+        }
+      ]
+    },
+    {
+      "id": "month",
+      "number": "T",
+      "title": "The series card",
+      "status": "accepted",
+      "summary": "DECEMBER 2026. The sound of the room reaches us before we see the stone.",
+      "segments": [
+        {
+          "id": "t",
+          "title": "T  DECEMBER",
+          "status": "dropped",
+          "detail": "The earlier month-only card is kept here for comparison.",
+          "image": "refs/T.png"
+        },
+        {
+          "id": "t2",
+          "title": "T2  DECEMBER 2026",
+          "status": "accepted",
+          "detail": "The month and year share a line in light grey Optima. Thirty-six frames on black. We hear the air of the hall from the start.",
+          "image": "refs/T-2026.png"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "number": "A",
+      "title": "The knot and the door",
+      "status": "accepted",
+      "summary": "His hands pull apart. The cream of the wool returns in the felt cap as he opens the door. Footsteps pass, cups knock together and someone laughs.",
+      "segments": [
+        {
+          "id": "a1",
+          "title": "A1  Three turns, two loose ends",
+          "status": "dropped",
+          "detail": "My pick. The knot has two ends he can actually pull. In the cooler light the hair on the cord stands out against the worn ivory.",
+          "image": "review/A1.png"
+        },
+        {
+          "id": "a1b",
+          "title": "A1b  Raking light",
+          "status": "dropped",
+          "detail": "More wear on the stone, bluer light from the right and a loose tail. The cream of the carving runs warmer here.",
+          "image": "review/A1b.png"
+        },
+        {
+          "id": "a1c",
+          "title": "A1c  The loose ends in his hands",
+          "status": "accepted",
+          "detail": "He already knows the knot. Start with the ends between his thumbs.",
+          "image": "review/AA1.png"
+        },
+        {
+          "id": "a1d",
+          "title": "A1d  Clear of the wool",
+          "status": "dropped",
+          "detail": "The former ending let the loose cord separate as the hands cleared the frame. The cut now comes on the pull.",
+          "image": "review/AA1free.png"
+        },
+        {
+          "id": "a1e",
+          "title": "A1e  Last pull",
+          "status": "accepted",
+          "detail": "Source frame 57 at 2.375 seconds. The knot is open and the wool still runs in one line between his hands. Cut here.",
+          "image": "review/DV-A1e.jpg"
+        },
+        {
+          "id": "a2",
+          "title": "A2  B · The cap",
+          "status": "dropped",
+          "detail": "He puts on the colour he has just taken off. A thin seam of daylight will widen when he pushes the door and leaves it open.",
+          "image": "review/A2.png"
+        },
+        {
+          "id": "a2b",
+          "title": "A2b  B · The open door",
+          "status": "dropped",
+          "detail": "A wider study of the daylight and the scale of the opening. In the film, keep one fixed view from cap to crossing. Let the noise arrive before we see the street.",
+          "image": "review/A2b.png"
+        },
+        {
+          "id": "a2a",
+          "title": "A2a  A · On the threshold",
+          "status": "dropped",
+          "detail": "The cap went on here in the first two edits. The current cut comes in a second later, on the push.",
+          "image": "review/AA2.png"
+        },
+        {
+          "id": "a2c",
+          "title": "A2c  A · The push",
+          "status": "accepted",
+          "detail": "The first frame of the new A2. His cap is on, his arm is at the door and daylight falls across the floor.",
+          "image": "review/DV-A2c.jpg"
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "number": "B · I",
+      "title": "His place at the table",
+      "status": "accepted",
+      "summary": "He has a place on a couch, and someone else is pouring. Cut straight back to the place he left behind.",
+      "segments": [
+        {
+          "id": "b1",
+          "title": "B1  Wider · At ease",
+          "status": "dropped",
+          "detail": "Here the whole face is softly visible beyond the cup. It lets us recognise him in his cap, but spends some of the surprise of the last shot.",
+          "image": "review/B1.png"
+        },
+        {
+          "id": "b1b",
+          "title": "B1b  At the edge of the frame",
+          "status": "dropped",
+          "detail": "Keep the narrow slice of cheek and the two grooves on the rim. Recast this view with A.",
+          "image": "review/B1b.png"
+        },
+        {
+          "id": "b1a",
+          "title": "B1a  A · Before the pour",
+          "status": "accepted",
+          "detail": "The clean hand with the heavy ring pours. The jug withdraws and A takes a sip. Watch what the rim and the two grooves look like in the field.",
+          "image": "review/AB1.png"
+        },
+        {
+          "id": "b2",
+          "title": "B2  The empty block",
+          "status": "accepted",
+          "detail": "Two dark clean patches in the dust, toes nearest us. The wool has stayed behind. The room is almost silent again.",
+          "image": "review/B2.png"
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "number": "B · II",
+      "title": "The doorstep",
+      "status": "accepted",
+      "summary": "A fingertip rests on one of the walnuts, touches the hand holding the dice and withdraws. Watch the two dice settle before we cut away.",
+      "segments": [
+        {
+          "id": "b3",
+          "title": "B3  The game",
+          "status": "dropped",
+          "detail": "Three heads and two dice, seen straight down. A crack in the stone marks the goose’s way through. The cap seams are more prominent here than at the door.",
+          "image": "review/B3.png"
+        },
+        {
+          "id": "b3b",
+          "title": "B3b  Across the game",
+          "status": "dropped",
+          "detail": "The goose nearly steps on the dice. There is just enough air between the white feathers and the upper hand now. All three caps have a raised seam.",
+          "image": "review/B3b-clear.png"
+        },
+        {
+          "id": "b3c",
+          "title": "B3c  The wider doorstep",
+          "status": "dropped",
+          "detail": "The whole goose and its next step are visible here, and the cap shapes match. The bird passes beside the dice, so the interruption feels gentler.",
+          "image": "review/B3c.png"
+        },
+        {
+          "id": "b3d",
+          "title": "B3d  One more roll",
+          "status": "dropped",
+          "detail": "My pick. The caps have the same smooth felt as the servant’s. The goose is about to put a foot on a die. There is just enough room for it to keep walking.",
+          "image": "review/B3d.png"
+        },
+        {
+          "id": "b3e",
+          "title": "B3e  A lane for the goose",
+          "status": "dropped",
+          "detail": "First edit only. The goose and its footsteps have been replaced by the bet and the throw in B3g and B3h.",
+          "image": "review/AB3.png"
+        },
+        {
+          "id": "b3f",
+          "title": "B3f  A handful of walnuts",
+          "status": "accepted",
+          "detail": "Two bone dice in the palm. He plays for the nuts on the pale step. The man in red has a finger on his stake.",
+          "image": "review/DV-wager.png"
+        },
+        {
+          "id": "b3g",
+          "title": "B3g  The bet",
+          "status": "accepted",
+          "detail": "His finger moves from the walnuts to the two dice in the other man’s palm.",
+          "image": "review/DV-B3g.jpg"
+        },
+        {
+          "id": "b3h",
+          "title": "B3h  The roll",
+          "status": "accepted",
+          "detail": "Both dice come to rest on the dark stone. There is just enough time to see them before the laughter stops.",
+          "image": "review/DV-B3h.jpg"
+        }
+      ]
+    },
+    {
+      "id": "vineyard",
+      "number": "B · III",
+      "title": "Where the noise stops",
+      "status": "accepted",
+      "summary": "The ivory thumb holds the base of the cup. The worker closes his hand around the bowl. Once he has the weight, the carved fingers let go. The chain moves when he shifts his foot.",
+      "segments": [
+        {
+          "id": "b4",
+          "title": "B4  Before the offer",
+          "status": "dropped",
+          "detail": "Two closed bands joined by a short chain. Here the feet can shift their weight. The wind takes over from the street.",
+          "image": "review/B4-wrist.png"
+        },
+        {
+          "id": "b4a",
+          "title": "B4a  Front view",
+          "status": "dropped",
+          "detail": "First edit only. The open palm gave way to the moving grip in the second cut.",
+          "image": "review/B4a-wrist.png"
+        },
+        {
+          "id": "b4b",
+          "title": "B4b  First contact",
+          "status": "dropped",
+          "detail": "I’d keep this angle. A dirty hand reaches from the upper left. The cup still rests on the carving. In motion the worker must lift it clear while the ivory fingers stay rigid.",
+          "image": "review/B4b-wrist.png"
+        },
+        {
+          "id": "b4c",
+          "title": "B4c  The empty palm",
+          "status": "dropped",
+          "detail": "First edit only. B4e and B4f show the new grip and release.",
+          "image": "review/B4c-wrist.png"
+        },
+        {
+          "id": "p6h",
+          "title": "P6h  Material study",
+          "status": "dropped",
+          "detail": "The open carving and the twin-grooved clay cup, isolated for scale and material. This is a reference for the exchange, outside the film.",
+          "image": "refs/P6h.png"
+        },
+        {
+          "id": "b4d",
+          "title": "B4d  One cup, two hands",
+          "status": "accepted",
+          "detail": "The ivory fingers close around the foot of the cup. The man takes the upper part. We should see the moment one hand feels the other.",
+          "image": "review/DV-level.png"
+        },
+        {
+          "id": "b4e",
+          "title": "B4e  The weight of the cup",
+          "status": "accepted",
+          "detail": "The worker has closed his hand. The ivory thumb still presses against the clay.",
+          "image": "review/DV-B4e.jpg"
+        },
+        {
+          "id": "b4f",
+          "title": "B4f  The release",
+          "status": "accepted",
+          "detail": "His fingers lift the wine away. The carved hand opens and draws back empty.",
+          "image": "review/DV-B4f.jpg"
+        }
+      ]
+    },
+    {
+      "id": "courtyard",
+      "number": "G",
+      "title": "Bread in the courtyard",
+      "status": "accepted",
+      "summary": "After the handoff, a gold coin disappears into bread. Six light steps fade across an empty court.",
+      "segments": [
+        {
+          "id": "g1",
+          "title": "G1  The coin",
+          "status": "accepted",
+          "detail": "A thumb and forefinger lower a gold coin into the split in a small roll. Follow the last glint into the crumb.",
+          "image": "review/DG-crumb-small.jpg"
+        },
+        {
+          "id": "g2",
+          "title": "G2  The empty court",
+          "status": "accepted",
+          "detail": "Loaves set apart within easy reach of anyone sleeping under the portico. A single person walks away, heard but unseen.",
+          "image": "review/DG-court-small.jpg"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "number": "C · I–II",
+      "title": "What he brought back",
+      "status": "accepted",
+      "summary": "Wet bare prints lead back to the plinth. He knots the same wool over the dirt.",
+      "segments": [
+        {
+          "id": "c1",
+          "title": "C1  Reading the trail",
+          "status": "dropped",
+          "detail": "Four wet prints lead away from us. The mud thins at each step. The top edge cuts across the base of the stone so the feet are still a surprise.",
+          "image": "review/C1a.png"
+        },
+        {
+          "id": "c1b",
+          "title": "C1b  Light falling away",
+          "status": "accepted",
+          "detail": "I prefer this quieter fall into shadow. The floor is still wet, the strides point to the block and the last trace of earth all but disappears.",
+          "image": "review/C1b.png"
+        },
+        {
+          "id": "c2",
+          "title": "C2  Before the knot",
+          "status": "dropped",
+          "detail": "The identical camera sees the feet again. The toes are still ivory where the earth has rubbed off. Nothing gets washed.",
+          "image": "review/C2open.png"
+        },
+        {
+          "id": "c2a",
+          "title": "C2a  The first turn",
+          "status": "accepted",
+          "detail": "Let the taut line run right across the mud on both shins. Keep the toes in view.",
+          "image": "review/CC2.png"
+        },
+        {
+          "id": "c2b",
+          "title": "C2b  The knot over the mud",
+          "status": "accepted",
+          "detail": "The wool catches in the mud. He lets go of the two ends. Hold the knot long enough to see the dirt underneath.",
+          "image": "review/C2bound.png"
+        }
+      ]
+    },
+    {
+      "id": "lamplight",
+      "number": "C · III",
+      "title": "The last look",
+      "status": "accepted",
+      "summary": "A blinks and meets our eyes. The director chose the take on the right of the comparison. He holds that look for two seconds.",
+      "segments": [
+        {
+          "id": "c3",
+          "title": "C3  The look",
+          "status": "dropped",
+          "detail": "His eyes stay down for 17 frames and rise over 19 to someone high above the lens. Hold for 48 more. Cut sound and picture together."
+        },
+        {
+          "id": "c3a",
+          "title": "C3a  A · Near the surface",
+          "status": "dropped",
+          "detail": "The first audition. For the film, see C3d, with A looking farther down at his hands.",
+          "image": "review/C3a.png"
+        },
+        {
+          "id": "c3b",
+          "title": "C3b  B · Still at work",
+          "status": "dropped",
+          "detail": "A study of how far the eyes could travel with the head still.",
+          "image": "review/C3b.png"
+        },
+        {
+          "id": "c3c",
+          "title": "C3c  C · In shadow",
+          "status": "dropped",
+          "detail": "The shadow is beautiful. The line between his brows gives the look a head start.",
+          "image": "review/C3c.png"
+        },
+        {
+          "id": "h3a",
+          "title": "H3a  A · The hold",
+          "status": "dropped",
+          "detail": "The first edit ended above us. Compare it to the director’s choice in C3e.",
+          "image": "review/H3a.png"
+        },
+        {
+          "id": "h3b",
+          "title": "H3b  B · The hold",
+          "status": "dropped",
+          "detail": "The mouth stays closed. The light in the eyes lifts above us. Keep this small, with neither a nod nor a blink in the held look.",
+          "image": "review/H3b.png"
+        },
+        {
+          "id": "h3c",
+          "title": "H3c  C · The hold",
+          "status": "dropped",
+          "detail": "The light just catches his far eye. The crease stays between his brows, and the look feels like a challenge.",
+          "image": "review/H3c.png"
+        },
+        {
+          "id": "c3d",
+          "title": "C3d  A · The knot below him",
+          "status": "accepted",
+          "detail": "A starts looking down. One blink, then his eyes rise to meet ours.",
+          "image": "review/AC3.png"
+        },
+        {
+          "id": "c3e",
+          "title": "C3e  A · Into the lens",
+          "status": "approved",
+          "detail": "The director’s choice from the side-by-side comparison. He looks down, blinks once, then meets our eyes and stays there.",
+          "image": "review/DV-gaze.png"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "casting",
+      "title": "The servant is A",
+      "status": "decided",
+      "detail": "“Let's cast A please.” The director chose A and asked for the first full edit."
+    },
+    {
+      "id": "stone",
+      "title": "Which dawn light should return?",
+      "status": "decided",
+      "detail": "Use the daylight from A1 across the same stone in B2, then let the lamp catch the mud in C2."
+    },
+    {
+      "id": "exchange",
+      "title": "How does the wine change hands?",
+      "status": "decided",
+      "detail": "The director asked for a hand in scale with the feet, holding and giving the cup. We see both hands close around the clay before the carved fingers open."
+    },
+    {
+      "id": "angle",
+      "title": "What takes the place of the goose?",
+      "detail": "I chose walnuts for the bet. The man in red touches his stake, then points to the dice. Nobody collects before the cut.",
+      "status": "decided"
+    },
+    {
+      "id": "edit",
+      "title": "How does the handoff read?",
+      "detail": "Watch the ivory thumb around 15 seconds. The man has the weight before the carved fingers open. His feet make the last movement.",
+      "status": "decided"
+    },
+    {
+      "id": "eyes",
+      "title": "Where should he look?",
+      "detail": "The director chose the direct gaze. The right side of the comparison is now the closing performance.",
+      "status": "decided"
+    },
+    {
+      "id": "sound",
+      "title": "How does the threshold sound?",
+      "detail": "The street rises under the push at the door. The original listening question was whether the passing feet and clay were audible on a phone and earbuds. No separate listening report was recorded.",
+      "status": "open"
+    },
+    {
+      "id": "streetmix",
+      "title": "What is on the other side of the door?",
+      "detail": "The director wanted the sounds of a street party. The voices overlap at different distances. The opening is gentler and we hear the first cup before we see it.",
+      "status": "decided"
+    },
+    {
+      "id": "threshold",
+      "title": "When do we first see the door?",
+      "detail": "The director chose A2 source frame 27 at 1.125 seconds. His arm reaches the door as it opens. The next cut still follows source frame 62.",
+      "status": "decided"
+    },
+    {
+      "id": "card",
+      "title": "What appears on the card?",
+      "detail": "The director chose DECEMBER 2026 on a single line. The first cut remains at 1.5 seconds.",
+      "status": "decided"
+    },
+    {
+      "id": "pull",
+      "title": "Where do we leave the knot?",
+      "detail": "The last frame of A1 is source 57 at 2.375 seconds. The director chose the instant before the wool separates. Step from edit frame 93 to 94 to check the cut.",
+      "status": "decided"
+    },
+    {
+      "id": "courtyard-edit",
+      "title": "Where do we leave the gift?",
+      "detail": "The director placed the two shots after B4. The wind follows the cup into the lamplight. The coin goes in silently. Six steps fade into the empty court.",
+      "status": "decided"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-12",
+      "text": "Adapted the December spine. Checked the opening against October and November. Kept the full thirty seconds after the card and the off-lens ending."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Two dawn studies, three six-view casting sheets and the series title proof reviewed."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Refined the wool knot and tested all three faces in the crop of the last shot."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Checked the opening, empty and muddy views against five points along the block. The vineyard now has its first view of the iron."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Studied B at the door and table. The return now has a matched view from before and after the knot."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Tried a tighter pour, matched the clay cup on the ivory palm and opened a path across the doorstep."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The white goose crosses above the dice. A trail of four prints returns to the block. Set aside a field image with an impossible chain."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The offer and the worker’s first touch now keep both ankle bands connected. Added a nine-frame reading of the body of the film."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Compared a wider goose crossing and a darker view of the wet prints. The frontal field angle keeps the chain clear."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Auditioned B looking up off-lens. Cropped the field studies at the wrist so the rest of the carving stays out of sight."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "Tested the full turn of the eyes for all three candidates and the light beyond the open door."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The upper hand clears the goose. The second study of the worker taking the cup repeats the moment of contact."
+    },
+    {
+      "date": "2026-12-12",
+      "text": "The goose now comes within a toe of the die. Paired the offer with the empty hand and set out all nine beats for a still review."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The director cast A and requested the first full edit. Retained the other auditions for comparison."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Recast the doorway and the table with A. Lowered the starting eyeline for the last look."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "A gives us one blink and then a long, steady look. The worker lifts the cup clear in the second half of the farm shot."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The goose clears the step just before the dice settle. One look straight into the lens is set aside for comparison. The first take looking up stays in the cut."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The last loose ends now pass in front of the ivory. The stone aligns within one pixel in all three views. The palm stays dry as the cup leaves."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "First full edit ready. The handoff holds on the empty ivory palm. A looks up. A separate comparison shows the direct gaze alongside the same moment in the edit."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The director chose the direct gaze. The street, game and handoff are back in production."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The direct look is locked. The new ivory grip sits below the two grooves in the cup. Smaller conversations, sandals on stone and earthenware have been recorded for the lane."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Both reshoots are in. The player points from the stake to the dice. Both hands support the cup for a moment before the carved fingers open."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Second edit ready. Small groups pass the doorway. Walnuts are at stake in the game. The ivory hand moves to give the worker his cup. A ends the film looking straight at us."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The director requested the cut at source frame 27 and a 4K finish. The cap is on when we cut to the door. A2 is one second shorter. The rest of the picture is unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "After seeing the 4K preview, the director added 2026 to the card and cut A1 at source frame 57. A2 keeps its first push at source frame 27. The trim takes out 50 frames."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The revised 4K master matches the corrected preview. All nine cuts and the copied soundtrack have been checked."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The director requested a separate night scene with a gold coin, bread and retreating footsteps. Both compositions are here for reference."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The courtyard study is ready to watch on its own. The 4K cut remains unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "Added the coin and courtyard after B4. Removed the bread crunch and let the final step fall beneath the night air. All earlier 4K shots are unchanged."
+    },
+    {
+      "date": "2026-12-13",
+      "text": "The director published December 2026 on YouTube Shorts. The public page matches the 35-second rounded runtime and the final description, including the technical credits. https://youtube.com/shorts/6JcrBnJeyO8"
+    }
+  ],
+  "drafts": [
+    {
+      "version": "v1-native",
+      "date": "2026-12-13",
+      "title": "First full edit",
+      "film": "final/v1-native/film.mp4",
+      "posterFrame": 42,
+      "fps": 24,
+      "frames": 756,
+      "width": 1080,
+      "height": 1920,
+      "segments": [
+        {
+          "label": "T",
+          "shot": "T",
+          "frame": 0,
+          "frames": 36,
+          "sourceFrame": 0,
+          "source": "plates/T.mp4"
+        },
+        {
+          "label": "A1",
+          "shot": "A1",
+          "frame": 36,
+          "frames": 108,
+          "sourceFrame": 0,
+          "source": "plates/A1.mp4"
+        },
+        {
+          "label": "A2",
+          "shot": "A2",
+          "frame": 144,
+          "frames": 60,
+          "sourceFrame": 3
+        },
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 204,
+          "frames": 72,
+          "sourceFrame": 0,
+          "source": "plates/B1.mp4"
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 276,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "plates/B2.mp4"
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 324,
+          "frames": 60,
+          "sourceFrame": 3
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 384,
+          "frames": 120,
+          "sourceFrame": 0,
+          "source": "plates/B4m.mp4"
+        },
+        {
+          "label": "C1",
+          "shot": "C1",
+          "frame": 504,
+          "frames": 60,
+          "sourceFrame": 0,
+          "source": "plates/C1.mp4"
+        },
+        {
+          "label": "C2",
+          "shot": "C2",
+          "frame": 564,
+          "frames": 108,
+          "sourceFrame": 19
+        },
+        {
+          "label": "C3",
+          "shot": "C3",
+          "frame": 672,
+          "frames": 84,
+          "sourceFrame": 18
+        }
+      ],
+      "note": "Watch once straight through with sound. At 16 seconds the laughter stops. After the last turn of the wool, give his eyes the full two seconds."
+    },
+    {
+      "version": "v2-native",
+      "date": "2026-12-13",
+      "title": "Second edit",
+      "film": "final/v2-native/film.mp4",
+      "posterFrame": 42,
+      "fps": 24,
+      "frames": 756,
+      "width": 1080,
+      "height": 1920,
+      "segments": [
+        {
+          "label": "T",
+          "shot": "T",
+          "frame": 0,
+          "frames": 36,
+          "sourceFrame": 0,
+          "source": "plates/T.mp4"
+        },
+        {
+          "label": "A1",
+          "shot": "A1",
+          "frame": 36,
+          "frames": 108,
+          "sourceFrame": 0,
+          "source": "plates/A1.mp4"
+        },
+        {
+          "label": "A2",
+          "shot": "A2",
+          "frame": 144,
+          "frames": 60,
+          "sourceFrame": 3
+        },
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 204,
+          "frames": 72,
+          "sourceFrame": 0,
+          "source": "plates/B1.mp4"
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 276,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "plates/B2.mp4"
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 324,
+          "frames": 60,
+          "sourceFrame": 2
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 384,
+          "frames": 120,
+          "sourceFrame": 7
+        },
+        {
+          "label": "C1",
+          "shot": "C1",
+          "frame": 504,
+          "frames": 60,
+          "sourceFrame": 0,
+          "source": "plates/C1.mp4"
+        },
+        {
+          "label": "C2",
+          "shot": "C2",
+          "frame": 564,
+          "frames": 108,
+          "sourceFrame": 19
+        },
+        {
+          "label": "C3",
+          "shot": "C3",
+          "frame": 672,
+          "frames": 84,
+          "sourceFrame": 6
+        }
+      ],
+      "note": "Watch with sound. Listen as the door opens, then watch the hands at the game and in the field. At 28 seconds we come back to A."
+    },
+    {
+      "version": "v3-native",
+      "date": "2026-12-13",
+      "title": "Trimmed edit",
+      "film": "final/v3-native/film.mp4",
+      "posterFrame": 42,
+      "fps": 24,
+      "frames": 732,
+      "width": 1080,
+      "height": 1920,
+      "segments": [
+        {
+          "label": "T",
+          "shot": "T",
+          "frame": 0,
+          "frames": 36,
+          "sourceFrame": 0,
+          "source": "plates/T.mp4"
+        },
+        {
+          "label": "A1",
+          "shot": "A1",
+          "frame": 36,
+          "frames": 108,
+          "sourceFrame": 0,
+          "source": "plates/A1.mp4"
+        },
+        {
+          "label": "A2",
+          "shot": "A2",
+          "frame": 144,
+          "frames": 36,
+          "sourceFrame": 27
+        },
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 180,
+          "frames": 72,
+          "sourceFrame": 0,
+          "source": "plates/B1.mp4"
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 252,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "plates/B2.mp4"
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 300,
+          "frames": 60,
+          "sourceFrame": 2
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 360,
+          "frames": 120,
+          "sourceFrame": 7
+        },
+        {
+          "label": "C1",
+          "shot": "C1",
+          "frame": 480,
+          "frames": 60,
+          "sourceFrame": 0,
+          "source": "plates/C1.mp4"
+        },
+        {
+          "label": "C2",
+          "shot": "C2",
+          "frame": 540,
+          "frames": 108,
+          "sourceFrame": 19
+        },
+        {
+          "label": "C3",
+          "shot": "C3",
+          "frame": 648,
+          "frames": 84,
+          "sourceFrame": 6
+        }
+      ],
+      "note": "A2 begins at 6 seconds on source frame 27. Step back one frame for the loose wool, then forward for the push. The wine begins to pour at 7.5 seconds."
+    },
+    {
+      "version": "v4-native",
+      "date": "2026-12-13",
+      "title": "Revised native edit",
+      "film": "final/v4-native/film.mp4",
+      "posterFrame": 42,
+      "fps": 24,
+      "frames": 682,
+      "width": 1080,
+      "height": 1920,
+      "segments": [
+        {
+          "label": "T",
+          "shot": "T",
+          "frame": 0,
+          "frames": 36,
+          "sourceFrame": 0,
+          "source": "plates/T-2026.mp4"
+        },
+        {
+          "label": "A1",
+          "shot": "A1",
+          "frame": 36,
+          "frames": 58,
+          "sourceFrame": 0,
+          "source": "plates/A1.mp4"
+        },
+        {
+          "label": "A2",
+          "shot": "A2",
+          "frame": 94,
+          "frames": 36,
+          "sourceFrame": 27
+        },
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 130,
+          "frames": 72,
+          "sourceFrame": 0,
+          "source": "plates/B1.mp4"
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 202,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "plates/B2.mp4"
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 250,
+          "frames": 60,
+          "sourceFrame": 2
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 310,
+          "frames": 120,
+          "sourceFrame": 7
+        },
+        {
+          "label": "C1",
+          "shot": "C1",
+          "frame": 430,
+          "frames": 60,
+          "sourceFrame": 0,
+          "source": "plates/C1.mp4"
+        },
+        {
+          "label": "C2",
+          "shot": "C2",
+          "frame": 490,
+          "frames": 108,
+          "sourceFrame": 19
+        },
+        {
+          "label": "C3",
+          "shot": "C3",
+          "frame": 598,
+          "frames": 84,
+          "sourceFrame": 6
+        }
+      ],
+      "note": "The opening card reads DECEMBER 2026. Choose A2 and step back once for the last intact pull of wool, A1 source frame 57. Step forward for the push, A2 source frame 27."
+    },
+    {
+      "version": "v4-4k",
+      "date": "2026-12-13",
+      "title": "4K master",
+      "film": "final/v4-4k/film.mp4",
+      "posterFrame": 42,
+      "fps": 24,
+      "frames": 682,
+      "width": 2160,
+      "height": 3840,
+      "segments": [
+        {
+          "label": "T",
+          "shot": "T",
+          "frame": 0,
+          "frames": 36,
+          "sourceFrame": 0,
+          "source": "finish/v4/T.mp4"
+        },
+        {
+          "label": "A1",
+          "shot": "A1",
+          "frame": 36,
+          "frames": 58,
+          "sourceFrame": 0,
+          "source": "finish/v3/A1.mp4"
+        },
+        {
+          "label": "A2",
+          "shot": "A2",
+          "frame": 94,
+          "frames": 36,
+          "sourceFrame": 27,
+          "source": "finish/v3-native-colour/A2.mp4"
+        },
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 130,
+          "frames": 72,
+          "sourceFrame": 0,
+          "source": "finish/v3/B1.mp4"
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 202,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "finish/v3/B2.mp4"
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 250,
+          "frames": 60,
+          "sourceFrame": 2,
+          "source": "finish/v3-native-colour/B3.mp4"
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 310,
+          "frames": 120,
+          "sourceFrame": 7,
+          "source": "finish/v3-native-colour/B4.mp4"
+        },
+        {
+          "label": "C1",
+          "shot": "C1",
+          "frame": 430,
+          "frames": 60,
+          "sourceFrame": 0,
+          "source": "finish/v3/C1.mp4"
+        },
+        {
+          "label": "C2",
+          "shot": "C2",
+          "frame": 490,
+          "frames": 108,
+          "sourceFrame": 19,
+          "source": "finish/v3-native-colour/C2.mp4"
+        },
+        {
+          "label": "C3",
+          "shot": "C3",
+          "frame": 598,
+          "frames": 84,
+          "sourceFrame": 6,
+          "source": "finish/v3-native-colour/C3.mp4"
+        }
+      ],
+      "note": "The opening card reads DECEMBER 2026. Choose A2 and step back once for the last intact pull of wool, A1 source frame 57. Step forward for the push, A2 source frame 27."
+    },
+    {
+      "version": "v5-4k",
+      "date": "2026-12-13",
+      "title": "December 2026 · Published 4K master",
+      "film": "final/v5-4k/film.mp4",
+      "posterFrame": 42,
+      "fps": 24,
+      "frames": 832,
+      "width": 2160,
+      "height": 3840,
+      "segments": [
+        {
+          "label": "T",
+          "shot": "T",
+          "frame": 0,
+          "frames": 36,
+          "sourceFrame": 0,
+          "source": "finish/v4/T.mp4"
+        },
+        {
+          "label": "A1",
+          "shot": "A1",
+          "frame": 36,
+          "frames": 58,
+          "sourceFrame": 0,
+          "source": "finish/v3/A1.mp4"
+        },
+        {
+          "label": "A2",
+          "shot": "A2",
+          "frame": 94,
+          "frames": 36,
+          "sourceFrame": 27,
+          "source": "finish/v3-native-colour/A2.mp4"
+        },
+        {
+          "label": "B1",
+          "shot": "B1",
+          "frame": 130,
+          "frames": 72,
+          "sourceFrame": 0,
+          "source": "finish/v3/B1.mp4"
+        },
+        {
+          "label": "B2",
+          "shot": "B2",
+          "frame": 202,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "finish/v3/B2.mp4"
+        },
+        {
+          "label": "B3",
+          "shot": "B3",
+          "frame": 250,
+          "frames": 60,
+          "sourceFrame": 2,
+          "source": "finish/v3-native-colour/B3.mp4"
+        },
+        {
+          "label": "B4",
+          "shot": "B4",
+          "frame": 310,
+          "frames": 120,
+          "sourceFrame": 7,
+          "source": "finish/v3-native-colour/B4.mp4"
+        },
+        {
+          "label": "G1",
+          "shot": "G1",
+          "frame": 430,
+          "frames": 78,
+          "sourceFrame": 0
+        },
+        {
+          "label": "G2",
+          "shot": "G2",
+          "frame": 508,
+          "frames": 72,
+          "sourceFrame": 2
+        },
+        {
+          "label": "C1",
+          "shot": "C1",
+          "frame": 580,
+          "frames": 60,
+          "sourceFrame": 0,
+          "source": "finish/v3/C1.mp4"
+        },
+        {
+          "label": "C2",
+          "shot": "C2",
+          "frame": 640,
+          "frames": 108,
+          "sourceFrame": 19,
+          "source": "finish/v3-native-colour/C2.mp4"
+        },
+        {
+          "label": "C3",
+          "shot": "C3",
+          "frame": 748,
+          "frames": 84,
+          "sourceFrame": 6,
+          "source": "finish/v3-native-colour/C3.mp4"
+        }
+      ],
+      "note": "The 4K cut holds the dated title for 36 frames. G1 at 17.917 seconds follows the handoff. G2 at 21.167 seconds begins the six departing steps. The final gaze lasts two seconds."
+    }
+  ]
+}

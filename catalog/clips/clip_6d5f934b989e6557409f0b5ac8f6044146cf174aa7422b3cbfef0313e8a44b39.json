@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_6d5f934b989e6557409f0b5ac8f6044146cf174aa7422b3cbfef0313e8a44b39",
+  "sha256": "6d5f934b989e6557409f0b5ac8f6044146cf174aa7422b3cbfef0313e8a44b39",
+  "bytes": 7892345,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nA single view at night, low side light from one small oil lamp out of frame. The bare feet of a statue carved from old yellowed ivory, life size, side by side, with fine brown age cracks and a dull polish on a dark block of stone. Thick wet dark mud clings to the feet right up to their ankle bones. The carving, the hem and mud are immovable. A thick soft cord of undyed off-white wool, about a finger thick, lies across both ankles. One man's two work-worn hands in plain sleeves grip the wool. The left hand passes the full soft coil around BEHIND BOTH SHINS to his right hand, bringing the three strands around the front together, level and snug. He gathers the two free ends and deftly TIES a single central knot with a simple over and under of the two ends. One brisk tug apart. Then both hands let go, lifting clear out of frame leaving the soft cord snugly bound in place, over the dirt. The same two hands do all the work at normal speed. Nobody wipes the feet. Nothing moves except the wool and hands. A single continuous take in real time. Audio: the soft rough sound of wool drawing tight over wet earth, tiny lamp flicker. Quiet stone room, no voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_92536ae0747c1371f0497b8540ae560e548a18f724798dd6f0092e4277c1aea2",
+      "provider": "veo",
+      "model": "veo-3.1-fast-generate-001",
+      "seed": 397770788,
+      "createdAt": "2026-12-13T17:33:42.124Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-fast-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "6235487623a29bb02f0118ac70f490ac4988bc260b5f46536abaeae17b7f5d6d",
+          "bytes": 1471850,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "d9398736b61d03624faee65425d71e788dc8ba52099a1dacab35dd877859869b",
+          "bytes": 1383152,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "4ed50629e11e063d5efcf01a07c1753ad2a94c855ea66d94c8668f4f450b4e53"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

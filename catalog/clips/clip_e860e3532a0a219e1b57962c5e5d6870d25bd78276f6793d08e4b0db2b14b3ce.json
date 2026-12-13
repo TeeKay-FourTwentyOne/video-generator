@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_e860e3532a0a219e1b57962c5e5d6870d25bd78276f6793d08e4b0db2b14b3ce",
+  "sha256": "e860e3532a0a219e1b57962c5e5d6870d25bd78276f6793d08e4b0db2b14b3ce",
+  "bytes": 5575995,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nExtreme close single view of a lean man in his early thirties with cropped dark hair, dark eyes, a clean-shaven face with hollow cheeks, and a plain undyed wool tunic, bareheaded. His forehead and lower lip fill the height of the frame, his head inclined down and very still. Soft flicker of a single small oil lamp out of sight, low to his left. He is quietly finishing some work beneath him. He looks down for a moment, then raises ONLY his eyes in one natural uninterrupted movement and looks up at a point HIGH ABOVE and just beyond us, slightly to picture left, as in the last frame. By the middle of the shot he has already raised his eyes. He simply stays there looking up, motionless, for the rest of the shot, no blink. His chin and eyebrows stay still, his lips stay gently closed the entire time. No head lift, no tear, no smile, no speech, no look into the lens. Subtle warm light from below on skin and eyes. No other movement, no cut.\nAudio: absolute hush of a large stone room, the slightest wick flicker and one soft slow nasal breath through closed lips, close and very quiet.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_54811f1718603803abd94c2e514d3aa2a27db3b2578ee0cc0320dc0c467ceeb5",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 2544002279,
+      "createdAt": "2026-12-13T17:22:22.535Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "c0ad98ee085b6a5f610bf22d13b8de4bf3c78a64badb4cd3d52d0c04ed352f31",
+          "bytes": 1313412,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "ce4a94346a3935d2c2bc53aa987e87129b56a0035f4e221c97f13c457887d14a",
+          "bytes": 1308388,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "fa4ecf4abaa2a1addaf85dc83c8f980e99b39f6e08b83d3eb0218b2b1932f25d"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

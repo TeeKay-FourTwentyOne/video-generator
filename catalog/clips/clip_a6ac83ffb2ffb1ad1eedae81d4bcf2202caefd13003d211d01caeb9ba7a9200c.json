@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_a6ac83ffb2ffb1ad1eedae81d4bcf2202caefd13003d211d01caeb9ba7a9200c",
+  "sha256": "a6ac83ffb2ffb1ad1eedae81d4bcf2202caefd13003d211d01caeb9ba7a9200c",
+  "bytes": 1603752,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 2.5,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 60,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "December muddy prints in lamplight"
+  ],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

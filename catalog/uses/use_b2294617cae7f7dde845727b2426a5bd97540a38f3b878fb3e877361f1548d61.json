@@ -1,0 +1,19 @@
+{
+  "projectId": "december",
+  "clipId": "clip_e617b0ac28ab355219df93c5dbd3978bcb1ef6eb9ffc935d2b8703f14368a4b5",
+  "shotId": "A1",
+  "segmentIndex": 7,
+  "editVersion": "audio/v1",
+  "status": "rendered",
+  "evidence": "native-sound-from-saved-cue-sheet",
+  "range": {
+    "unit": "seconds",
+    "start": 1.72,
+    "length": 1.5716666666666668,
+    "fps": null
+  },
+  "timelineStartFrame": 77,
+  "outputSha256": "6b11932a900582995878a896a1dc8939e78aa4be919258c4c27ecda52f05e045",
+  "schemaVersion": 1,
+  "id": "use_b2294617cae7f7dde845727b2426a5bd97540a38f3b878fb3e877361f1548d61"
+}

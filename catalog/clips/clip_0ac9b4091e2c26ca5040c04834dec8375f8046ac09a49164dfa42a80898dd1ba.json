@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_0ac9b4091e2c26ca5040c04834dec8375f8046ac09a49164dfa42a80898dd1ba",
+  "sha256": "0ac9b4091e2c26ca5040c04834dec8375f8046ac09a49164dfa42a80898dd1ba",
+  "bytes": 4854688,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nA single moment in a muddy vineyard at dusk. A man's bare feet planted in mud. A black iron ring at each ankle and a short chain hanging in a U between the rings. Both bare shins continue beyond the top edge throughout. In front, a hand carved from old yellowed ivory with fine brown age cracks, held open and flat with the palm up, the fingers rigid. It is one solid carving. It remains absolutely motionless from the start to the end. On the palm stands a plain clay cup, unglazed, no handles filled with dark wine.\nImmediately, from the TOP LEFT edge, one living man's weathered, tan, rough dirty hand with short broken nails reaches DOWN, fingers wrap round the OUTSIDE of the cup and lift the cup straight UP off the rigid ivory palm, carrying the upright cup up and out through the TOP LEFT edge of the shot. All one quick ordinary movement. The cup clears the ivory cleanly without spilling a drop. The cup goes away with the rough hand. For the final two seconds the open carved palm is empty and still suspended over the unbroken iron links. No movement at all of the ivory thumb or fingers. The feet stay planted, the links hang from ankle to ankle throughout. Only that one rough hand moves. Nobody else enters, no faces or knees. No cut, no slow motion. Audio: cold wind over an open field, fingertips on fired clay, a tiny click of clay on hard ivory, faint iron and mud. No voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_67d27433206effcdaf3ec18984548b645b37633f97c5f5fb82a0ffd93e3a4d11",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1165265818,
+      "createdAt": "2026-12-13T17:24:47.002Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "2f180f5e312b76bdbaa5cfefee43654f31382d7ecf1f0f1b69e2fd62f90632b0",
+          "bytes": 1233049,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "ac055fac67362377f9bf11894d821d078a8b57f746d27bb8a259f5b4461359cf",
+          "bytes": 1211990,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "37c8e41fde5eee584d2fc51a1e953b905f7beb20e316264491e5c1e1d2f0320d"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

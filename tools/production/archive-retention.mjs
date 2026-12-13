@@ -30,7 +30,13 @@ function removable(file, derivativeClass) {
     if (derivativeClass === 'qa-render') return /^qa\/.+/.test(file) && video.test(file);
     if (derivativeClass === 'complete-mix') {
       if (/(?:^|[-_.])stems?(?:[-_.]|$)/.test(path.posix.basename(file))) return false;
+      if (/(?:^|\/)(?:sources?|originals?|stems?)-(?:r[1-9]\d*-)?\d{2}\//.test(file)) return false;
       return /^audio\/(?:(?:mix-)?master(?:-[^/]+)?|soundtrack(?:-[^/]+)?|mono-test-[^/]+)\.(wav|flac|mp3|m4a)$/.test(file) ||
+        // Only the named complete mix inside a versioned stem set or a matching QA pass.
+        /^audio\/stems\/(?:v[1-9]\d*-(?:native|4k)|[a-z]+-(?:r[1-9]\d*-)?\d{2})\/complete-mix\.wav$/.test(file) ||
+        /^qa\/([a-z]+-\d{2})\/(?:mix-pass|timing-test\/audio\/stems\/\1)\/complete-mix\.wav$/.test(file) ||
+        /^audio\/tests\/native(?:r[1-9]\d*-)?\d{2}\.(?:wav|m4a)$/.test(file) ||
+        /^qa\/revision-\d{2}\/assets\/(?:mix(?:-ms)?|roundtrip)\.m4a$/.test(file) ||
         /^audio\/mix-v\d+\/complete\.(wav|flac|mp3|m4a)$/.test(file) ||
         /^edit\/v\d+\/complete\.(wav|flac|mp3|m4a)$/.test(file) ||
         /^(?:edit|audio)\/mix-(?:master-)?v\d+(?:[.-][a-z0-9]+)*\.(wav|flac|mp3|m4a)$/.test(file);

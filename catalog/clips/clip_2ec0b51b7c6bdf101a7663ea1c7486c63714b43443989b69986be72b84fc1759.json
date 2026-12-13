@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_2ec0b51b7c6bdf101a7663ea1c7486c63714b43443989b69986be72b84fc1759",
+  "sha256": "2ec0b51b7c6bdf101a7663ea1c7486c63714b43443989b69986be72b84fc1759",
+  "bytes": 8387872,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 3,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 72,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "December a ringed hand pours and the man in a felt cap drinks"
+  ],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

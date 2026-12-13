@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_e38b0de17e5fa70f454efe8c3882e1bf043885878055791371329044c6b125a8",
+  "sha256": "e38b0de17e5fa70f454efe8c3882e1bf043885878055791371329044c6b125a8",
+  "bytes": 904687,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 2,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 48,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "December empty block with two clear shapes in dust"
+  ],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

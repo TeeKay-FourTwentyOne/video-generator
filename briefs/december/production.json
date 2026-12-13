@@ -1,0 +1,442 @@
+{
+  "schemaVersion": 1,
+  "projectId": "december",
+  "title": "DECEMBER",
+  "kind": "film",
+  "seriesId": "monthly-etymology",
+  "status": "published",
+  "statusNote": "Published December 13, 2026 on YouTube Shorts as December 2026. The 4K cut runs 832 frames at 24 fps. The archive keeps the released film, sound stems and edit history. All 48 catalog clips are backed up privately.",
+  "briefPath": "briefs/december/brief.md",
+  "descriptionPath": "briefs/december/description.md",
+  "descriptionSha256": "91261d23ba5e74fd50279d0c92cdfdde404be2496f423d32e3a8a8dd8a903046",
+  "supportingDocuments": [
+    {
+      "label": "Production page guide",
+      "path": "briefs/december/status.md"
+    },
+    {
+      "label": "Edits, scene timings and look choices",
+      "path": "briefs/december/status.json"
+    },
+    {
+      "label": "Restoring the cut and its source clips",
+      "path": "briefs/december/restore.md"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace-archive/december-v1",
+    "state": "archived-verified"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "v1-native",
+      "path": "final/v1-native/film.mp4",
+      "sha256": "48c1bb5a7cb0b9d02494c7704cb1fb658d5e48292d006420c29084b5d4a7f937",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 756,
+      "durationSeconds": 31.5,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v1-native/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "v2-native",
+      "path": "final/v2-native/film.mp4",
+      "sha256": "7eaef92df07d26d2e4650188d79c0a83502be3bc08a11c108238e57a0e2257a8",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 756,
+      "durationSeconds": 31.5,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v2-native/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "v3-native",
+      "path": "final/v3-native/film.mp4",
+      "sha256": "b9b2a37f1abaed0f871ef20c831a1a16a12a5873a5530df1b0e2e4da200825f3",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 732,
+      "durationSeconds": 30.5,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v3-native/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "v4-native",
+      "path": "final/v4-native/film.mp4",
+      "sha256": "cdab87ba5218624f9e113834fb5970a165ae2d0d1f7feb8cc76aa1269d85763a",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 682,
+      "durationSeconds": 28.416666666666668,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v4-native/delivery.json"
+    },
+    {
+      "role": "native-review",
+      "version": "bread-01",
+      "path": "final/bread-01/film.mp4",
+      "sha256": "7189b1b007b6acf3b691bff748e658318f828e1cefb7a9c259d43c27e7e11064",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 150,
+      "durationSeconds": 6.25,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/bread-01/delivery.json"
+    },
+    {
+      "role": "finishing-master",
+      "version": "v4-4k",
+      "path": "final/v4-4k/film.mp4",
+      "sha256": "6353ec2ee5bbba4223ea62fe1ff11b896ae9900ff35885bb021421b0ba6f7479",
+      "width": 2160,
+      "height": 3840,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 682,
+      "durationSeconds": 28.416666666666668,
+      "publishedMaster": false,
+      "retention": "removed-intermediate",
+      "deliveryRecordPath": "final/v4-4k/delivery.json"
+    },
+    {
+      "role": "finishing-master",
+      "version": "v5-4k",
+      "path": "final/v5-4k/film.mp4",
+      "sha256": "91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+      "width": 2160,
+      "height": 3840,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 832,
+      "durationSeconds": 34.666666666666664,
+      "publishedMaster": true,
+      "retention": "retained",
+      "descriptionCopyPath": "final/v5-4k/description.txt",
+      "deliveryRecordPath": "final/v5-4k/delivery.json"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "images",
+        "provider": "Google",
+        "model": "gemini-3-pro-image"
+      },
+      {
+        "purpose": "qa",
+        "provider": "Anthropic",
+        "model": "Claude Sonnet 5.5"
+      },
+      {
+        "purpose": "motion",
+        "provider": "Google",
+        "model": "Veo 3.1"
+      },
+      {
+        "purpose": "sound",
+        "provider": "ElevenLabs",
+        "model": "Sound Effects v2"
+      }
+    ],
+    "credits": [
+      {
+        "role": "Production, sound design, editing and 4K finishing with the director’s revisions",
+        "model": "OpenAI GPT-6",
+        "harness": "Codex"
+      }
+    ]
+  },
+  "publication": {
+    "platform": "YouTube",
+    "url": "https://youtube.com/shorts/6JcrBnJeyO8",
+    "evidence": "public-page-verified",
+    "recordedDate": "2026-12-13",
+    "verifiedDate": "2026-12-13",
+    "platformPublicationDate": "2026-12-13",
+    "artifactVersion": "v5-4k"
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "v1-native",
+      "artifactSha256": "48c1bb5a7cb0b9d02494c7704cb1fb658d5e48292d006420c29084b5d4a7f937",
+      "recordedDate": "2026-12-13",
+      "evidence": "Full decode, exact 24 fps presentation times for 756 frames, stereo AAC, true peak, source hashes and explicit Rec.709 tags verified.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v1-native",
+      "artifactSha256": "48c1bb5a7cb0b9d02494c7704cb1fb658d5e48292d006420c29084b5d4a7f937",
+      "recordedDate": "2026-12-13",
+      "evidence": "Inspected the ten joins including the two halves of the offer, the two knot actions, the plinth alignment and the final eyeline in decoded frames.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v1-native",
+      "artifactSha256": "48c1bb5a7cb0b9d02494c7704cb1fb658d5e48292d006420c29084b5d4a7f937",
+      "recordedDate": "2026-12-13",
+      "evidence": "Levels, cue timing and a local speech screen are complete. Real-time listening on earbuds and a phone speaker remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v1-native",
+      "artifactSha256": "48c1bb5a7cb0b9d02494c7704cb1fb658d5e48292d006420c29084b5d4a7f937",
+      "recordedDate": "2026-12-13",
+      "evidence": "The director chose cast A. The first full edit awaits review.",
+      "outcome": "pending"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v2-native",
+      "artifactSha256": "7eaef92df07d26d2e4650188d79c0a83502be3bc08a11c108238e57a0e2257a8",
+      "recordedDate": "2026-12-13",
+      "evidence": "Strict decode, 756 presentation times, Rec.709, stereo AAC, source hashes and audio headroom verified. All 492 retained picture frames match the first edit.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v2-native",
+      "artifactSha256": "7eaef92df07d26d2e4650188d79c0a83502be3bc08a11c108238e57a0e2257a8",
+      "recordedDate": "2026-12-13",
+      "evidence": "Inspected both sides of nine cuts, the throw, the uninterrupted handoff, the shift of weight and the full direct gaze. Checked the last 84 frames against the selected comparison.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v2-native",
+      "artifactSha256": "7eaef92df07d26d2e4650188d79c0a83502be3bc08a11c108238e57a0e2257a8",
+      "recordedDate": "2026-12-13",
+      "evidence": "Levels, the two doorway excerpts and mono playback measurements checked. The speech screen was inconclusive on the full mix. No consistent words in the isolated street tests. Listening on a phone and earbuds remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v2-native",
+      "artifactSha256": "7eaef92df07d26d2e4650188d79c0a83502be3bc08a11c108238e57a0e2257a8",
+      "recordedDate": "2026-12-13",
+      "evidence": "The director chose A and the direct gaze. The revised edit awaits review.",
+      "outcome": "pending"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v3-native",
+      "artifactSha256": "b9b2a37f1abaed0f871ef20c831a1a16a12a5873a5530df1b0e2e4da200825f3",
+      "recordedDate": "2026-12-13",
+      "evidence": "Full decode, 732 presentation times, Rec.709, source ranges and stereo headroom verified. All 696 frames outside A2 match the second edit.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v3-native",
+      "artifactSha256": "b9b2a37f1abaed0f871ef20c831a1a16a12a5873a5530df1b0e2e4da200825f3",
+      "recordedDate": "2026-12-13",
+      "evidence": "Checked both sides of all nine cuts, the new doorway, the handoff and the direct gaze. A2 matches source frames 27 through 62 in sequence.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v3-native",
+      "artifactSha256": "b9b2a37f1abaed0f871ef20c831a1a16a12a5873a5530df1b0e2e4da200825f3",
+      "recordedDate": "2026-12-13",
+      "evidence": "The hall fades under the opening four frames of A2. Levels and timing verified. Real-time listening on a phone and earbuds remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v3-native",
+      "artifactSha256": "b9b2a37f1abaed0f871ef20c831a1a16a12a5873a5530df1b0e2e4da200825f3",
+      "recordedDate": "2026-12-13",
+      "evidence": "The director requested the shorter A2 and authorized a 4K finish. Final sign-off remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v4-native",
+      "artifactSha256": "cdab87ba5218624f9e113834fb5970a165ae2d0d1f7feb8cc76aa1269d85763a",
+      "recordedDate": "2026-12-13",
+      "evidence": "Full decode, 682 presentation times, Rec.709, source ranges and stereo headroom verified. All 588 frames from the doorway onward match the preceding native edit.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v4-native",
+      "artifactSha256": "cdab87ba5218624f9e113834fb5970a165ae2d0d1f7feb8cc76aa1269d85763a",
+      "recordedDate": "2026-12-13",
+      "evidence": "Checked the dated card and both sides of all nine cuts. A1 ends on source 57 and A2 begins on source 27. The gaze holds through the last 48 frames.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v4-native",
+      "artifactSha256": "cdab87ba5218624f9e113834fb5970a165ae2d0d1f7feb8cc76aa1269d85763a",
+      "recordedDate": "2026-12-13",
+      "evidence": "The wool sound eases over two frames. From A2 onward the uncompressed mix matches the previous cut. Levels and timing verified. Listening on a phone and earbuds remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v4-native",
+      "artifactSha256": "cdab87ba5218624f9e113834fb5970a165ae2d0d1f7feb8cc76aa1269d85763a",
+      "recordedDate": "2026-12-13",
+      "evidence": "The director liked the earlier 4K preview and requested a dated card and the shorter A1. Final sign-off on this revision remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "6353ec2ee5bbba4223ea62fe1ff11b896ae9900ff35885bb021421b0ba6f7479",
+      "recordedDate": "2026-12-13",
+      "evidence": "Full decode, 682 presentation times, Rec.709, source ranges and stereo headroom verified. The file matches the corrected 4K preview byte for byte. Audio packets and decoded samples match the revised native cut.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "6353ec2ee5bbba4223ea62fe1ff11b896ae9900ff35885bb021421b0ba6f7479",
+      "recordedDate": "2026-12-13",
+      "evidence": "Checked the dated card and both sides of all nine cuts. A1 ends on source 57 and A2 begins on source 27. The gaze holds through the last 48 frames.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "6353ec2ee5bbba4223ea62fe1ff11b896ae9900ff35885bb021421b0ba6f7479",
+      "recordedDate": "2026-12-13",
+      "evidence": "The wool sound eases over two frames. From A2 onward the uncompressed mix matches the previous cut. Levels and timing verified. Listening on a phone and earbuds remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "6353ec2ee5bbba4223ea62fe1ff11b896ae9900ff35885bb021421b0ba6f7479",
+      "recordedDate": "2026-12-13",
+      "evidence": "The director liked the earlier 4K preview and requested a dated card and the shorter A1. Final sign-off on this revision remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "bread-01",
+      "artifactSha256": "7189b1b007b6acf3b691bff748e658318f828e1cefb7a9c259d43c27e7e11064",
+      "recordedDate": "2026-12-13",
+      "evidence": "Separate clip only. All 150 frames correspond to the two chosen source ranges. Full decode, Rec.709 tags, 24 fps timing and the stereo mix checked.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "bread-01",
+      "artifactSha256": "7189b1b007b6acf3b691bff748e658318f828e1cefb7a9c259d43c27e7e11064",
+      "recordedDate": "2026-12-13",
+      "evidence": "The coin disappears into the crumb. The placing finger clears before the cut to four rolls and the empty court. The cut falls at 3.25 seconds.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "bread-01",
+      "artifactSha256": "7189b1b007b6acf3b691bff748e658318f828e1cefb7a9c259d43c27e7e11064",
+      "recordedDate": "2026-12-13",
+      "evidence": "The exported mix has six progressively quieter footsteps on the courtyard pan. Levels and spacing checked. Real-time listening remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "bread-01",
+      "artifactSha256": "7189b1b007b6acf3b691bff748e658318f828e1cefb7a9c259d43c27e7e11064",
+      "recordedDate": "2026-12-13",
+      "evidence": "The director requested this scene as a standalone clip for review. Its place in the film is undecided.",
+      "outcome": "pending"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v5-4k",
+      "artifactSha256": "91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+      "recordedDate": "2026-12-13",
+      "evidence": "Basic export check only at the director’s request. The new 4K film has 832 frames at 24 fps with a stereo soundtrack.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v5-4k",
+      "artifactSha256": "91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+      "recordedDate": "2026-12-13",
+      "evidence": "Inspected the changed cuts into the coin, courtyard and wet prints. The ten earlier shots use the previous 4K segments.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v5-4k",
+      "artifactSha256": "91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+      "recordedDate": "2026-12-13",
+      "evidence": "Removed the crunch and faded the ordinary footsteps under the night air. Real-time listening pending.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v5-4k",
+      "artifactSha256": "91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+      "recordedDate": "2026-12-13",
+      "evidence": "The new full edit is on the review page.",
+      "outcome": "pending"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v5-4k",
+      "artifactSha256": "91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+      "recordedDate": "2026-12-13",
+      "eventDate": "2026-12-13",
+      "evidence": "The local 4K master decoded through all 832 frames. The 48 kHz stereo soundtrack reconstructed from the retained stems and courtyard insert matches the original uncompressed mix sample for sample.",
+      "outcome": "passed"
+    },
+    {
+      "type": "publication",
+      "artifactVersion": "v5-4k",
+      "artifactSha256": "91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+      "recordedDate": "2026-12-13",
+      "eventDate": "2026-12-13",
+      "evidence": "The director supplied the Short URL. The public page shows December 2026, December 13, 2026, a rounded duration of 35 seconds and the exact quotation, attribution and technical credits. The local master hash identifies the upload source. No byte comparison with the platform transcode was made.",
+      "outcome": "public-page-verified"
+    }
+  ],
+  "archive": {
+    "manifestPath": "data/workspace-archive/december-v1/workspace-archive-manifest.json",
+    "inventorySha256": "62f1b0101c880ff39fdd32a927dcdb6dda7a7f8898f57ef291dc2b2d00e2485f",
+    "verifiedDate": "2026-12-13"
+  },
+  "legacyPaths": []
+}

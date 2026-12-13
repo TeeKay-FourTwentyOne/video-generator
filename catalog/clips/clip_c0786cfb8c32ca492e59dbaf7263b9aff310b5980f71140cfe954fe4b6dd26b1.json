@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_c0786cfb8c32ca492e59dbaf7263b9aff310b5980f71140cfe954fe4b6dd26b1",
+  "sha256": "c0786cfb8c32ca492e59dbaf7263b9aff310b5980f71140cfe954fe4b6dd26b1",
+  "bytes": 6675142,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nClose-up low in a dim stone hall by grey morning light. The bare feet of a statue carved from old yellowed ivory, life size, side by side, with fine brown age cracks and a dull polish stand on the low plinth of dark dusty stone, absolutely immobile. A thick soft cord of undyed off-white wool, about a finger thick. One bundle of three strands of wool goes around both shins like a single belt. Two lean hard-working hands with short nails and plain wool cuffs are already untying the knot at the FRONT. Both hands work closely together the whole time. As the knot comes undone, his right hand comes across in front of both ankles, fingers gathering the slack wool. His two hands are now together on the LEFT. He pulls the whole soft bundle of wool out from BEHIND the ankles. All that is left is a little loose coil of wool at the left of the left foot. Both hands leave the picture. The shins are now bare, exactly as before. Do this briskly in four seconds with absolute ease. Only the hands and their wool move. One continuous view in real time.\nAudio: a dry, soft slipping rustle of wool in human hands, wool brushing a stone slab, still air in a large empty stone room.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_b0c3813f2fcfab6eace715a3c4b40672e43bd2655bb60c487d2f3bca2816c0dc",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 2242756062,
+      "createdAt": "2026-12-13T17:43:36.430Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "fd7a360b3859a456164baa2502cc09131be66dac8f385946c7536609a8f5537d",
+          "bytes": 1456515,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "9dadb1c59680b0860d49ce65d5f14cf3898c78666e29d41e3dfc56c7e3126929",
+          "bytes": 1330121,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "3dd3be837270cafc448ea63155ed33b4433b48f139ed5896ae5bef73b60d4c05"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

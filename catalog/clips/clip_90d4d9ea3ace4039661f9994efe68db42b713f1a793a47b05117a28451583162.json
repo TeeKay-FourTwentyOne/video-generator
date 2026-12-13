@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_90d4d9ea3ace4039661f9994efe68db42b713f1a793a47b05117a28451583162",
+  "sha256": "90d4d9ea3ace4039661f9994efe68db42b713f1a793a47b05117a28451583162",
+  "bytes": 15005,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 1.5,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 36,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "DECEMBER 2026 opening card in Optima"
+  ],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

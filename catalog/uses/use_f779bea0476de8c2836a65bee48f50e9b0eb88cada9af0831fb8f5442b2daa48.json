@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_876651b6f1d0a959dadf15ed7e6116a2729574c53b1961135bcbffa41034d77c",
+  "projectId": "december",
+  "editVersion": "finish/v5-4k",
+  "segmentIndex": 3,
+  "shotId": "B1",
+  "status": "rendered",
+  "evidence": "saved-finishing-master",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 72,
+    "fps": 24
+  },
+  "timelineStartFrame": 130,
+  "outputSha256": "91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+  "schemaVersion": 1,
+  "id": "use_f779bea0476de8c2836a65bee48f50e9b0eb88cada9af0831fb8f5442b2daa48"
+}

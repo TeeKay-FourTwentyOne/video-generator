@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_815ff88a064304c0e35e26e18bade9309599e4d4f81069525ad2775cf3ac1e60",
+  "sha256": "815ff88a064304c0e35e26e18bade9309599e4d4f81069525ad2775cf3ac1e60",
+  "bytes": 3878417,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nA single white domestic goose HURRIES STRAIGHT THROUGH from LEFT to RIGHT in one quick crossing. Looking vertically down onto the pavement and the worn stone step. Three men hold absolutely STILL with heads down over a pair of small bone dice lying on the stone between them. Each wears a plain brimless dome-shaped cap of thick off-white wool felt, close-fitting, pulled down to just above the eyebrows. Viewed only from overhead. The sole movement is the bird.\nFrom outside the picture at LEFT the single big white goose suddenly walks briskly right between them across the two dice. Bright orange beak points to the RIGHT as it enters, long neck outstretched, white body, quick steps of orange webbed feet and then its short white tail disappears completely off the RIGHT edge. The whole crossing takes TWO SECONDS, in one straight line and without stopping. The two tiny dice stay on the pavement where they landed, EXACTLY as they were, visible again after the goose passes. Nobody throws anything or even moves their hands or raises their head. Only one goose. One ordinary continuous real time shot. No cuts.\nAudio: a pair of tiny hard rattles of bone on stone, bright wordless male laughter and quick slaps of webbed feet against stone. A distant crowd outside. The goose stays quiet. No talking.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_a476dd8834f1f7bc565dffdcc689f3a9f9ae78474cdbffe97e1bd439156c9909",
+      "provider": "veo",
+      "model": "veo-3.1-fast-generate-001",
+      "seed": 1148395740,
+      "createdAt": "2026-12-13T17:27:03.664Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-fast-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "20ae286e24a3ad739559fe6c552b70dfdbea163ab98998b0e643c4d5160a4d0f",
+          "bytes": 1235298,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "20ae286e24a3ad739559fe6c552b70dfdbea163ab98998b0e643c4d5160a4d0f",
+          "bytes": 1235298,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "e09b3cb597a934868e985ae9681f4520f5ea4df3035c51cf7383adbff91ba3c9"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

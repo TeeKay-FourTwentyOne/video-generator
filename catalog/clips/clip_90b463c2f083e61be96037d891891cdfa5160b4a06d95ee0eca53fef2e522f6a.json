@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_90b463c2f083e61be96037d891891cdfa5160b4a06d95ee0eca53fef2e522f6a",
+  "sha256": "90b463c2f083e61be96037d891891cdfa5160b4a06d95ee0eca53fef2e522f6a",
+  "bytes": 6431501,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nA quiet ordinary hand-to-hand exchange in a muddy winter vineyard at dusk. Low unmoving camera. The dark bare feet stay rooted with two iron ankle bands joined by this one short chain the entire time. Crop above the shins. TWO different adult-sized hands. Just ONE small upright clay cup. This is a transaction, not a pose.\nThe carved CREAM IVORY hand from screen RIGHT is gripping the foot of that cup, fingers curled tightly around the bottom. It actively EXTENDS the upright cup a short distance towards the LEFT and a little UP, offering it to the man. Simultaneously his real dirty brown hand from the TOP LEFT reaches down, fingers spread, and closes securely around the exposed upper half of the cup just below the rim. For one clear beat both hands visibly share the weight, one gripping the top and one the bottom. Then the CREAM thumb lifts off, the carved fingers UNCURL, the ivory hand RELEASES and slides back out through the RIGHT edge empty. The rough hand alone carries the same cup UP, upright and out through the TOP LEFT with the wine inside. A gentle, purposeful gesture completed in four seconds. Then just his planted bare feet in mud with the unbroken iron links between them. Cold air moving in the vines.\nMaintain the difference in materials: the articulated clean ivory hand has a smooth hard butter-coloured surface with fine dark brown age cracks all the way to the tips of the fingers. It remains ivory throughout the movement. The man's hand is dark weathered human skin throughout. Both stay the size shown. No approach towards lens. Gravity, contact and weight, normal speed, no hesitation. No spill, levitation, duplicate cup, extra hands, knees, faces or other figures. One unbroken shot, no cut. Audio: light winter wind, fingers sliding over clay, a tiny tick of solid ivory against pottery as the grip releases. No voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_4974d9c8c2b33d905cc067b073e254a9b94f96e34ab93818eebc8771b7546b39",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 1033461171,
+      "createdAt": "2026-12-13T18:51:46.986Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "347bd7f364c0c1128f85655d1b76853fde0f2021b0fca86b2d9b2d219d8579cf",
+          "bytes": 1692615,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "a31afd2a70c39f715ad27dd4b70c9ded48626c481970140a6c05a1a6874faacf"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "projectId": "december",
+  "clipId": "clip_3f60b90168eb420bc85771eedff8623195834d1a7aeb846a6e12cb4b7442a090",
+  "shotId": "G2",
+  "segmentIndex": 1,
+  "editVersion": "audio/bread-01",
+  "status": "rendered",
+  "evidence": "native-sound-from-saved-cue-sheet",
+  "range": {
+    "unit": "seconds",
+    "start": 0.12,
+    "length": 3.6666666666666665,
+    "fps": null
+  },
+  "timelineStartFrame": 62,
+  "outputSha256": "0672efe2675312ee099e34cfac8f78054b74c03a1ba32f7553423f77b7ec8267",
+  "schemaVersion": 1,
+  "id": "use_566e2ff30b196d09e683e476ee20c4844f4a0442fa8c0ce0ac483b31864b17b2"
+}

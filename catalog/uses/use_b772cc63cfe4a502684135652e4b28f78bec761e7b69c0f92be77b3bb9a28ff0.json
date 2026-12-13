@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_90b463c2f083e61be96037d891891cdfa5160b4a06d95ee0eca53fef2e522f6a",
+  "projectId": "december",
+  "editVersion": "edit/v3-native",
+  "segmentIndex": 6,
+  "shotId": "B4",
+  "status": "rendered",
+  "evidence": "saved-frame-edit",
+  "range": {
+    "unit": "frames",
+    "start": 7,
+    "length": 120,
+    "fps": 24
+  },
+  "timelineStartFrame": 360,
+  "outputSha256": "b9b2a37f1abaed0f871ef20c831a1a16a12a5873a5530df1b0e2e4da200825f3",
+  "schemaVersion": 1,
+  "id": "use_b772cc63cfe4a502684135652e4b28f78bec761e7b69c0f92be77b3bb9a28ff0"
+}

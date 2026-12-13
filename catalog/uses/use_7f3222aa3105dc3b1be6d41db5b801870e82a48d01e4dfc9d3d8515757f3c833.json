@@ -1,0 +1,19 @@
+{
+  "projectId": "december",
+  "clipId": "clip_2c3c8b4b115c94f00e58107a5ecf5791d7bbb83afc06b800a947d8f92f111436",
+  "editVersion": "edit/bread-01",
+  "segmentIndex": 0,
+  "shotId": "G1",
+  "status": "rendered",
+  "evidence": "saved-frame-edit",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 78,
+    "fps": 24
+  },
+  "timelineStartFrame": 0,
+  "outputSha256": "7189b1b007b6acf3b691bff748e658318f828e1cefb7a9c259d43c27e7e11064",
+  "schemaVersion": 1,
+  "id": "use_7f3222aa3105dc3b1be6d41db5b801870e82a48d01e4dfc9d3d8515757f3c833"
+}

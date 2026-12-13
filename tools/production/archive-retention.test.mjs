@@ -8,7 +8,7 @@ import { createHash } from 'node:crypto';
 import { archiveWorkspace, verifyArchive, MANIFEST } from './archive.mjs';
 import { planRetention, applyRetention, purgeRetention } from './archive-retention.mjs';
 
-async function fixture(t) {
+async function fixture(t, extraFiles = []) {
   const repo = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'film-retention-')));
   t.after(() => fs.rm(repo, { recursive: true, force: true }));
   const source = path.join(repo, 'data/workspace/example-v1');
@@ -24,7 +24,7 @@ async function fixture(t) {
   await fs.writeFile(path.join(source, 'edit/score.wav'), 'original music');
   await fs.writeFile(path.join(source, 'sources/take.mp4'), 'original take');
   await fs.writeFile(path.join(source, 'refs/portrait.png'), 'original reference');
-  for (const file of ['renders/cache/pass.mp4', 'qa/edge-test.mp4', 'audio/master.wav',
+  for (const file of [...extraFiles, 'renders/cache/pass.mp4', 'qa/edge-test.mp4', 'audio/master.wav',
     'audio/mix-master-v1.wav', 'audio/mix-master-v1.premaster.wav', 'audio/mix-stem.wav',
     'audio/V1-stem.wav', 'audio/mix-v1.wav', 'audio/mix-v2-fixed.wav', 'audio/mix-v1-stem.wav',
     'edit/mix-v1.wav', 'edit/mix-master-v2-fixed.wav', 'edit/mix-stem.wav',
@@ -142,6 +142,35 @@ test('nested complete mixes require exact review and leave adjacent stems intact
   assert.equal((await purgeRetention(repo, receipt)).removedFiles, 1);
   await assert.rejects(fs.stat(path.join(root, file)), { code: 'ENOENT' });
   for (const [stem, bytes] of before) assert.deepEqual(await fs.readFile(path.join(root, stem)), bytes);
+  assert.equal((await verifyArchive(repo, selection.slug)).verified, true);
+});
+
+test('versioned mixdowns require reviewed hashes and preserve neighboring stems and QA', async t => {
+  const mixes = ['audio/stems/v5-4k/complete-mix.wav', 'audio/stems/v4-native/complete-mix.wav',
+    'audio/stems/balance-r2-02/complete-mix.wav', 'audio/stems/court-01/complete-mix.wav',
+    'qa/court-01/mix-pass/complete-mix.wav', 'qa/court-01/timing-test/audio/stems/court-01/complete-mix.wav',
+    'audio/tests/nativer2-01.wav', 'audio/tests/native03.m4a', 'qa/revision-04/assets/mix.m4a',
+    'qa/revision-04/assets/mix-ms.m4a', 'qa/revision-04/assets/roundtrip.m4a'];
+  const keep = ['audio/stems/v5-4k/insert.wav', 'audio/stems/v5-4k/footsteps.wav',
+    'audio/stems/v4-native/hall.wav', 'audio/stems/court-01/complete-mix-stem.wav',
+    'audio/stems/original-01/complete-mix.wav', 'audio/stems/source-r2-01/complete-mix.wav',
+    'audio/stems/complete-mix.wav', 'audio/source/v4-native/complete-mix.wav',
+    'qa/court-01/mix-pass/air.wav', 'qa/court-01/timing-test/audio/stems/court-02/complete-mix.wav',
+    'qa/revision-04/assets/voice.m4a', 'audio/tests/native03-stem.wav', 'audio/tests/native03.json'];
+  const { repo, root, selection, receipt } = await fixture(t, [...mixes, ...keep]);
+  const reviewed = async file => ({ path: file, derivativeClass: 'complete-mix', reason: 'Verified full mixdown',
+    sha256: createHash('sha256').update(await fs.readFile(path.join(root, file))).digest('hex') });
+  const remove = await Promise.all(mixes.map(reviewed));
+  for (const bad of [{ ...remove[0], sha256: undefined }, { ...remove[0], sha256: '0'.repeat(64) },
+    { ...remove[0], derivativeClass: undefined }, { ...remove[0], derivativeClass: 'qa-render' }])
+    await assert.rejects(planRetention(repo, { ...selection, remove: [bad] }));
+  for (const file of keep)
+    await assert.rejects(planRetention(repo, { ...selection, remove: [await reviewed(file)] }), /protected removal path/);
+  const plan = await planRetention(repo, { ...selection, remove });
+  await applyRetention(repo, plan, receipt);
+  assert.equal((await purgeRetention(repo, receipt)).removedFiles, mixes.length);
+  for (const file of keep)
+    assert.equal(await fs.readFile(path.join(root, file), 'utf8'), 'fixture ' + file);
   assert.equal((await verifyArchive(repo, selection.slug)).verified, true);
 });
 

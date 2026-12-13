@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_39003aef2d9f458b1e2c4785c1b762c9489508643386b332a9500d45d33c8838",
+  "sha256": "39003aef2d9f458b1e2c4785c1b762c9489508643386b332a9500d45d33c8838",
+  "bytes": 16258009,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nSingle uninterrupted view from behind. In the shadow of a stone hall, a lean man in his early thirties with cropped dark hair, dark eyes, a clean-shaven face with hollow cheeks, and a plain undyed wool tunic, standing at the closed tall wooden door. He briskly tugs a plain brimless dome-shaped cap of thick off-white wool felt, close-fitting, pulled down to just above the eyebrows down snug on his head, drops his hands and IMMEDIATELY pushes the door open with one flat palm. The whole door swings OUT away from us on the hinges at screen right, letting in bright natural winter daylight from outside on the left. He walks straight ahead and goes out of sight through the door with the cap still on. All one ordinary quick movement. He is over the sill by three seconds and he never looks back. Door stays wide open. We see the empty threshold and a glimpse of an empty stone lane, pale plaster wall, diffuse white winter sky. He is completely gone. Nothing else enters the frame. No other people. No cuts. Real time.\nAudio: hush of stone room, faint wool, low creak of old wooden door, a sudden great roar of a distant outdoor crowd cheering and laughing without intelligible words the very instant he opens the door. A swelling rush of human voices outside, loud, busy, happy. No distinct individual voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_665048de5acc5c41d5523eea2f19a61703af527b72e7c9adb9874eec9ce51e04",
+      "provider": "veo",
+      "model": "veo-3.1-fast-generate-001",
+      "seed": 729142536,
+      "createdAt": "2026-12-13T17:22:11.269Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-fast-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "7632a251b5e0ac74124f49d7424716f2f4994c704aa1921c89898d835905f102",
+          "bytes": 1674867,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "48181b10399100e67d8b983accbd1cadee79bc664952572d704050e0721b5142"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

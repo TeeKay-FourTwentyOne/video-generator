@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_41460ecf430ad60088b641530e5ecc4f3c0df879e4a7436872b905eaeb6aabe8",
+  "sha256": "41460ecf430ad60088b641530e5ecc4f3c0df879e4a7436872b905eaeb6aabe8",
+  "bytes": 9096046,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 5,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 120,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "December the worker takes the wine and leaves the dry ivory hand empty"
+  ],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

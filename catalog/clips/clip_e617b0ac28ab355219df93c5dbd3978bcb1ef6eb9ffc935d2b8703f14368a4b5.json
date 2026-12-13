@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_e617b0ac28ab355219df93c5dbd3978bcb1ef6eb9ffc935d2b8703f14368a4b5",
+  "sha256": "e617b0ac28ab355219df93c5dbd3978bcb1ef6eb9ffc935d2b8703f14368a4b5",
+  "bytes": 7466083,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nClose and low at grey dawn. The bare feet of a statue carved from old yellowed ivory, life size, side by side, with fine brown age cracks and a dull polish planted firmly on a dusty charcoal plinth. They never move a millimetre. The only thing that moves is a pair of real hands untying one soft white cord. A thick soft cord of undyed off-white wool, about a finger thick. Three parallel strands of wool lie together as one band around both ankles. He already holds the little knot in both hands. The fingers pull one loose end back through the knot, part the ends, and peel the whole soft bundle AWAY FROM THE SHINS, opening out to either side. The free end slips BEHIND BOTH LEGS and his left hand slowly draws the cord around to the left, trailing out from BEHIND THE LEFT HEEL onto the stone. He leaves the cord in a loose heap at the left. His two hands withdraw to the sides leaving both ankles free and completely visible. Absolutely solid ivory throughout. Clear view of the hard unmoving carved feet and the flexible wool in front. No other hands, no other objects. Natural dexterous work at normal speed. No cut.\nAudio: quiet, close rustling soft spun wool tightening then loosening, a finger brushing a hard surface, room tone of an empty stone hall, no voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_9ef202b6f3d3f712af169a2eb3d6bcdbc6ed3be9bade83cf2781c493a9aac5ee",
+      "provider": "veo",
+      "model": "veo-3.1-fast-generate-001",
+      "seed": 3071811201,
+      "createdAt": "2026-12-13T17:33:32.822Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-fast-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "fd7a360b3859a456164baa2502cc09131be66dac8f385946c7536609a8f5537d",
+          "bytes": 1456515,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "9dadb1c59680b0860d49ce65d5f14cf3898c78666e29d41e3dfc56c7e3126929",
+          "bytes": 1330121,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "49b0ccf3a758dc935b39b8a8f858f4c5f2185072e20f1c4f65d75e2cb19536be"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

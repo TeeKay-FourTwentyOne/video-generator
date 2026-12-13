@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_66ce5c8dac24a3d245052da60da10b9e0fa6b6dc25438e5af32665c2c7236e2a",
+  "sha256": "66ce5c8dac24a3d245052da60da10b9e0fa6b6dc25438e5af32665c2c7236e2a",
+  "bytes": 11332,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 1.5,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 36,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [
+    "December opening card in Optima"
+  ],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

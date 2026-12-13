@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_f6d78895d0ce178552941b3d6823884061a6224abefe11ef415833ec9cf843c1",
+  "sha256": "f6d78895d0ce178552941b3d6823884061a6224abefe11ef415833ec9cf843c1",
+  "bytes": 8618983,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nA single continuous close low view in a quiet stone hall in cool grey dawn light. The bare feet of a statue carved from old yellowed ivory, life size, side by side, with fine brown age cracks and a dull polish on a dusty block of charcoal stone. Both feet are completely immobile from the tips of the toes to the carved hem. A thick soft cord of undyed off-white wool, about a finger thick. The cord is wound three times around both ankles together in a single bundle with a simple knot in front. Already gripping the hanging ends, a man's two lean, weathered hands with short nails in plain undyed wool cuffs undo the little knot. He slips one end free, THEN unwinds the three turns of soft wool cord completely with quick practiced hands. He draws the whole cord to the LEFT, out from BEHIND both ankles. He places the slack cord in one loose coil at the left edge of the plinth beside the left heel and takes both hands away. By the sixth second both ankles are entirely free of wool, hands out of sight. Entire length of wool taken off by his fingers. Only the two hands and their cord move. The feet remain absolutely unchanged. No cut, no new objects, normal pace.\nAudio: one soft dry tug of yarn, the whisper of spun wool slipping loose, a knuckle lightly brushing stone in the quiet of a large empty room. No voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_eaf6c2693489474738ca2c4cabf291245dfb0843082c8b0c8aebaeeba4b8c3ca",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 2784454405,
+      "createdAt": "2026-12-13T17:29:50.933Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "fd7a360b3859a456164baa2502cc09131be66dac8f385946c7536609a8f5537d",
+          "bytes": 1456515,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "9dadb1c59680b0860d49ce65d5f14cf3898c78666e29d41e3dfc56c7e3126929",
+          "bytes": 1330121,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "3e751a65e0b189103f72491957fd4cfc6ee5d3979ad92621f2bb06c89d4d4d60"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

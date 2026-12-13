@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_088656c4cd84dd796e6c1c0e7481ba97708b0fdd91b70ec9dcbde9306754a0ec",
+  "sha256": "088656c4cd84dd796e6c1c0e7481ba97708b0fdd91b70ec9dcbde9306754a0ec",
+  "bytes": 3991219,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nExtreme close single view of the face of a lean man in his early thirties with cropped dark hair, dark eyes, a clean-shaven face with hollow cheeks, and a plain undyed wool tunic, bareheaded. Bare brow to lower lip. Low light from a small oil lamp out of view. His head remains perfectly still, slightly inclined toward his work. At first he looks down at his hands. After a moment, his eyes alone rise once and settle directly INTO THE CAMERA LENS. A quiet steady look straight into our eyes. He holds this silent eye contact absolutely still for four seconds. Natural, unreadable, tired. Do not raise the chin or eyebrows. Lips rest gently closed. No smile, tears, frown or speech. No head movement. No changes of framing. No blinks once his eyes rise. Audio: a small lamp flame, one quiet nasal breath, silence.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_9e3c4566a66e286a3f7b48584de60eaad87f182c9c47e74a72712ce7915ed4ba",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 778007609,
+      "createdAt": "2026-12-13T17:40:06.090Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "c0ad98ee085b6a5f610bf22d13b8de4bf3c78a64badb4cd3d52d0c04ed352f31",
+          "bytes": 1313412,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "fe07bce9a1f3fc56af1c2650d5d326a9386fa5485a4feb9dfde9f780f41da9a4"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

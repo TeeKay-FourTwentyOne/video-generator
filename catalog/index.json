@@ -1616,6 +1616,23 @@
       }
     },
     {
+      "id": "clip_070b87eab84f44d0e5a0eb2e0d78119b0f97be21fdc9a72e7917170000f90f16",
+      "metadata": "clips/clip_070b87eab84f44d0e5a0eb2e0d78119b0f97be21fdc9a72e7917170000f90f16.json",
+      "labels": [],
+      "kind": "delivery",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 30.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_072aa1fa7ea195dda35ad71b9877381d43eb539a28e3942d7470dbdaf683ab21",
       "metadata": "clips/clip_072aa1fa7ea195dda35ad71b9877381d43eb539a28e3942d7470dbdaf683ab21.json",
       "labels": [
@@ -1973,6 +1990,23 @@
       }
     },
     {
+      "id": "clip_088656c4cd84dd796e6c1c0e7481ba97708b0fdd91b70ec9dcbde9306754a0ec",
+      "metadata": "clips/clip_088656c4cd84dd796e6c1c0e7481ba97708b0fdd91b70ec9dcbde9306754a0ec.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 12
+      }
+    },
+    {
       "id": "clip_08abc86554fca6f095369b61256b5f8e53d7dfcdce071a73eb13ebfac9c926fb",
       "metadata": "clips/clip_08abc86554fca6f095369b61256b5f8e53d7dfcdce071a73eb13ebfac9c926fb.json",
       "labels": [],
@@ -2153,6 +2187,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_09a264ebb7d00f9ce5a9d01f1cb9116ee09933a7f062c0fa62f72d9c47fb7598",
+      "metadata": "clips/clip_09a264ebb7d00f9ce5a9d01f1cb9116ee09933a7f062c0fa62f72d9c47fb7598.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -2352,6 +2403,23 @@
       "uses": {
         "planned": 0,
         "rendered": 1
+      }
+    },
+    {
+      "id": "clip_0ac9b4091e2c26ca5040c04834dec8375f8046ac09a49164dfa42a80898dd1ba",
+      "metadata": "clips/clip_0ac9b4091e2c26ca5040c04834dec8375f8046ac09a49164dfa42a80898dd1ba.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 6
       }
     },
     {
@@ -6153,6 +6221,23 @@
       }
     },
     {
+      "id": "clip_1ed640013208d34092ac907652386fd33a92ab44119629aca13e685121c11cc7",
+      "metadata": "clips/clip_1ed640013208d34092ac907652386fd33a92ab44119629aca13e685121c11cc7.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 10
+      }
+    },
+    {
       "id": "clip_1ee44b666d6f5b8152c9a57230cc2620ae6e4265387496180ec1d8772296ac4e",
       "metadata": "clips/clip_1ee44b666d6f5b8152c9a57230cc2620ae6e4265387496180ec1d8772296ac4e.json",
       "labels": [
@@ -8240,6 +8325,23 @@
       }
     },
     {
+      "id": "clip_289d647d7de6ea6821ce383a1a500df6a888b7959e958a251ece6fb107b312a2",
+      "metadata": "clips/clip_289d647d7de6ea6821ce383a1a500df6a888b7959e958a251ece6fb107b312a2.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 8,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_289db020f9fba45385243bbbbf64f37fa3c5eccd0d27726daddec3b5ce0022ff",
       "metadata": "clips/clip_289db020f9fba45385243bbbbf64f37fa3c5eccd0d27726daddec3b5ce0022ff.json",
       "labels": [
@@ -9069,6 +9171,23 @@
       }
     },
     {
+      "id": "clip_2c3c8b4b115c94f00e58107a5ecf5791d7bbb83afc06b800a947d8f92f111436",
+      "metadata": "clips/clip_2c3c8b4b115c94f00e58107a5ecf5791d7bbb83afc06b800a947d8f92f111436.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_2c57a7ab111a719058b03722d7f1d19411f582b76153b7cf4180fa5386ba95c4",
       "metadata": "clips/clip_2c57a7ab111a719058b03722d7f1d19411f582b76153b7cf4180fa5386ba95c4.json",
       "labels": [
@@ -9447,6 +9566,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_2ec0b51b7c6bdf101a7663ea1c7486c63714b43443989b69986be72b84fc1759",
+      "metadata": "clips/clip_2ec0b51b7c6bdf101a7663ea1c7486c63714b43443989b69986be72b84fc1759.json",
+      "labels": [
+        "December a ringed hand pours and the man in a felt cap drinks"
+      ],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 3,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
       }
     },
     {
@@ -10460,6 +10598,23 @@
       }
     },
     {
+      "id": "clip_33a2250c018f522b7fb836fd5dbaa4a5a29fa1196433f17dfa99d43d605f5cf2",
+      "metadata": "clips/clip_33a2250c018f522b7fb836fd5dbaa4a5a29fa1196433f17dfa99d43d605f5cf2.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_33ca4fd272751cadd4314f4f4d21b710172ae11b5d539c7cb7772d60f07f38a6",
       "metadata": "clips/clip_33ca4fd272751cadd4314f4f4d21b710172ae11b5d539c7cb7772d60f07f38a6.json",
       "labels": [
@@ -10946,6 +11101,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_35f912baf18cddf16cbc31064771039994f573f8b53c1c3a3214b239c9d82cfc",
+      "metadata": "clips/clip_35f912baf18cddf16cbc31064771039994f573f8b53c1c3a3214b239c9d82cfc.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -11765,6 +11937,23 @@
       "width": 1280,
       "height": 720,
       "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_39003aef2d9f458b1e2c4785c1b762c9489508643386b332a9500d45d33c8838",
+      "metadata": "clips/clip_39003aef2d9f458b1e2c4785c1b762c9489508643386b332a9500d45d33c8838.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
       "uses": {
         "planned": 0,
         "rendered": 0
@@ -13019,6 +13208,23 @@
       }
     },
     {
+      "id": "clip_3f60b90168eb420bc85771eedff8623195834d1a7aeb846a6e12cb4b7442a090",
+      "metadata": "clips/clip_3f60b90168eb420bc85771eedff8623195834d1a7aeb846a6e12cb4b7442a090.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_3f92551443854844c7b28804da0a00512071fc0ed8133d158b6b43114cea9e22",
       "metadata": "clips/clip_3f92551443854844c7b28804da0a00512071fc0ed8133d158b6b43114cea9e22.json",
       "labels": [
@@ -13413,6 +13619,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_41460ecf430ad60088b641530e5ecc4f3c0df879e4a7436872b905eaeb6aabe8",
+      "metadata": "clips/clip_41460ecf430ad60088b641530e5ecc4f3c0df879e4a7436872b905eaeb6aabe8.json",
+      "labels": [
+        "December the worker takes the wine and leaves the dry ivory hand empty"
+      ],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -17015,6 +17240,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_510aae9c721381621e4c8bdfe1b1172c5b527ca1896de61e983ef87a93c22db9",
+      "metadata": "clips/clip_510aae9c721381621e4c8bdfe1b1172c5b527ca1896de61e983ef87a93c22db9.json",
+      "labels": [
+        "December untying the single front knot at first light"
+      ],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4.5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
       }
     },
     {
@@ -21400,6 +21644,23 @@
       }
     },
     {
+      "id": "clip_6353ec2ee5bbba4223ea62fe1ff11b896ae9900ff35885bb021421b0ba6f7479",
+      "metadata": "clips/clip_6353ec2ee5bbba4223ea62fe1ff11b896ae9900ff35885bb021421b0ba6f7479.json",
+      "labels": [],
+      "kind": "delivery",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 28.416667,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_635936d3e4239c54c3350acea240e17f3578447e32b9e62bb5f15f852b8887a9",
       "metadata": "clips/clip_635936d3e4239c54c3350acea240e17f3578447e32b9e62bb5f15f852b8887a9.json",
       "labels": [
@@ -21756,6 +22017,25 @@
       "durationSeconds": 5.0625,
       "width": 1024,
       "height": 576,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_64e2dda92d40b4e242a5df71e9c229e3a3886d33ecc8f3419c9372d3749c581d",
+      "metadata": "clips/clip_64e2dda92d40b4e242a5df71e9c229e3a3886d33ecc8f3419c9372d3749c581d.json",
+      "labels": [
+        "December vineyard with the offering at rest before the lift"
+      ],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 5,
+      "width": 1080,
+      "height": 1920,
       "hasPrompt": false,
       "uses": {
         "planned": 0,
@@ -22149,6 +22429,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_66ce5c8dac24a3d245052da60da10b9e0fa6b6dc25438e5af32665c2c7236e2a",
+      "metadata": "clips/clip_66ce5c8dac24a3d245052da60da10b9e0fa6b6dc25438e5af32665c2c7236e2a.json",
+      "labels": [
+        "December opening card in Optima"
+      ],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 1.5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
       }
     },
     {
@@ -23667,6 +23966,23 @@
       }
     },
     {
+      "id": "clip_6d5f934b989e6557409f0b5ac8f6044146cf174aa7422b3cbfef0313e8a44b39",
+      "metadata": "clips/clip_6d5f934b989e6557409f0b5ac8f6044146cf174aa7422b3cbfef0313e8a44b39.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_6d613dee5f8e243c41f52d2f36c84f0b763457e57f3d5967ccb6c986fb0fea87",
       "metadata": "clips/clip_6d613dee5f8e243c41f52d2f36c84f0b763457e57f3d5967ccb6c986fb0fea87.json",
       "labels": [],
@@ -24447,6 +24763,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_707d58f410e72930a786797a112387f36654278c4db13eec8717c89ca89053b4",
+      "metadata": "clips/clip_707d58f410e72930a786797a112387f36654278c4db13eec8717c89ca89053b4.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -25879,6 +26212,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_760f6cb01f525efc0acae79c6960b85433f7344f3a2a4762a75915998c60d419",
+      "metadata": "clips/clip_760f6cb01f525efc0acae79c6960b85433f7344f3a2a4762a75915998c60d419.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 1.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -28244,6 +28594,23 @@
       }
     },
     {
+      "id": "clip_815ff88a064304c0e35e26e18bade9309599e4d4f81069525ad2775cf3ac1e60",
+      "metadata": "clips/clip_815ff88a064304c0e35e26e18bade9309599e4d4f81069525ad2775cf3ac1e60.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_81a79ef6a48c6471b65c032f345d6a1e17a5e0f0ee86e94034dc1f1715d87ded",
       "metadata": "clips/clip_81a79ef6a48c6471b65c032f345d6a1e17a5e0f0ee86e94034dc1f1715d87ded.json",
       "labels": [
@@ -29491,6 +29858,23 @@
       }
     },
     {
+      "id": "clip_868276d4bffc3bde77cd6bdc147affb968580ef6e9d691e6f6fe13b7002e0a30",
+      "metadata": "clips/clip_868276d4bffc3bde77cd6bdc147affb968580ef6e9d691e6f6fe13b7002e0a30.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_870470b87182f45cb8b5f04a2fbdec715ad6b698e7176e2dde396be6afa18238",
       "metadata": "clips/clip_870470b87182f45cb8b5f04a2fbdec715ad6b698e7176e2dde396be6afa18238.json",
       "labels": [
@@ -29526,6 +29910,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_876651b6f1d0a959dadf15ed7e6116a2729574c53b1961135bcbffa41034d77c",
+      "metadata": "clips/clip_876651b6f1d0a959dadf15ed7e6116a2729574c53b1961135bcbffa41034d77c.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 3,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -29617,6 +30018,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_87fbf7dedcb810ca1203e0925fd9d98224eb1e8c62b44aec5be7d20c2ee1a61b",
+      "metadata": "clips/clip_87fbf7dedcb810ca1203e0925fd9d98224eb1e8c62b44aec5be7d20c2ee1a61b.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -31469,6 +31887,23 @@
       }
     },
     {
+      "id": "clip_90b463c2f083e61be96037d891891cdfa5160b4a06d95ee0eca53fef2e522f6a",
+      "metadata": "clips/clip_90b463c2f083e61be96037d891891cdfa5160b4a06d95ee0eca53fef2e522f6a.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
+      }
+    },
+    {
       "id": "clip_90badbf803c9eeccbe7f0afa3009c9850aed9dfa4b3b8b38edbca27799b3c313",
       "metadata": "clips/clip_90badbf803c9eeccbe7f0afa3009c9850aed9dfa4b3b8b38edbca27799b3c313.json",
       "labels": [
@@ -31485,6 +31920,25 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_90d4d9ea3ace4039661f9994efe68db42b713f1a793a47b05117a28451583162",
+      "metadata": "clips/clip_90d4d9ea3ace4039661f9994efe68db42b713f1a793a47b05117a28451583162.json",
+      "labels": [
+        "DECEMBER 2026 opening card in Optima"
+      ],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 1.5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -31671,6 +32125,23 @@
       "uses": {
         "planned": 24,
         "rendered": 2
+      }
+    },
+    {
+      "id": "clip_91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1",
+      "metadata": "clips/clip_91ab4f0b35e9106662cfeb0ee372cc7d61113cbfd31871c9019e5f63029059d1.json",
+      "labels": [],
+      "kind": "delivery",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 34.666667,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
       }
     },
     {
@@ -36003,6 +36474,25 @@
       }
     },
     {
+      "id": "clip_a6ac83ffb2ffb1ad1eedae81d4bcf2202caefd13003d211d01caeb9ba7a9200c",
+      "metadata": "clips/clip_a6ac83ffb2ffb1ad1eedae81d4bcf2202caefd13003d211d01caeb9ba7a9200c.json",
+      "labels": [
+        "December muddy prints in lamplight"
+      ],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 2.5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
+      }
+    },
+    {
       "id": "clip_a6ad9b6c1c2a8217ae69096bcc8da94ff2070f88bd3d76bb808a6d70b2ebd7cc",
       "metadata": "clips/clip_a6ad9b6c1c2a8217ae69096bcc8da94ff2070f88bd3d76bb808a6d70b2ebd7cc.json",
       "labels": [
@@ -37631,6 +38121,23 @@
       }
     },
     {
+      "id": "clip_ae6e0fca6447d5a22c1cdf80545f5fb9c21370f9b212360e7d8dceb748e4ef40",
+      "metadata": "clips/clip_ae6e0fca6447d5a22c1cdf80545f5fb9c21370f9b212360e7d8dceb748e4ef40.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 3.25,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_aeb0fe2af32a18ffdc716c650478f9d2124f8411321d9cec9bd07cab7b0c8815",
       "metadata": "clips/clip_aeb0fe2af32a18ffdc716c650478f9d2124f8411321d9cec9bd07cab7b0c8815.json",
       "labels": [
@@ -38863,6 +39370,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_b6a9ed8899a73fbd590487c1acb272d0ee5bd9f3ac1e8466a44822ed045dd6ac",
+      "metadata": "clips/clip_b6a9ed8899a73fbd590487c1acb272d0ee5bd9f3ac1e8466a44822ed045dd6ac.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 3,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -41255,6 +41779,23 @@
       }
     },
     {
+      "id": "clip_c02a784a0c1c0f3058a8a824cd5acb8d55893f7967872bb8ef0e86e11d9e07da",
+      "metadata": "clips/clip_c02a784a0c1c0f3058a8a824cd5acb8d55893f7967872bb8ef0e86e11d9e07da.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 2.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
+      }
+    },
+    {
       "id": "clip_c038740b92c414cb227abbe35132ce21ad08c5327bae412d7fa80a2ce6714150",
       "metadata": "clips/clip_c038740b92c414cb227abbe35132ce21ad08c5327bae412d7fa80a2ce6714150.json",
       "labels": [
@@ -41271,6 +41812,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_c0786cfb8c32ca492e59dbaf7263b9aff310b5980f71140cfe954fe4b6dd26b1",
+      "metadata": "clips/clip_c0786cfb8c32ca492e59dbaf7263b9aff310b5980f71140cfe954fe4b6dd26b1.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -42009,6 +42567,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_c32cefd65d8f3586345d59ab933787f4a80a7712eef58432949080916d1ada26",
+      "metadata": "clips/clip_c32cefd65d8f3586345d59ab933787f4a80a7712eef58432949080916d1ada26.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 8,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -43110,6 +43685,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_c7a38770baaf6036ddcf7990bf6e5f9e706491b8f8066a1e03558a2e38d9d265",
+      "metadata": "clips/clip_c7a38770baaf6036ddcf7990bf6e5f9e706491b8f8066a1e03558a2e38d9d265.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 2,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -45175,6 +45767,23 @@
       }
     },
     {
+      "id": "clip_d2e4cf2bbe27be77755c0a6d9ea116ccd2c3b607ac000fab3172721ce03d0103",
+      "metadata": "clips/clip_d2e4cf2bbe27be77755c0a6d9ea116ccd2c3b607ac000fab3172721ce03d0103.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 6
+      }
+    },
+    {
       "id": "clip_d2ec36cd091099ecd550a6e8497ce36699c33d799116ec477c53180b20460535",
       "metadata": "clips/clip_d2ec36cd091099ecd550a6e8497ce36699c33d799116ec477c53180b20460535.json",
       "labels": [
@@ -46435,6 +47044,23 @@
       }
     },
     {
+      "id": "clip_d826e65b0f50b1b87e61db713018ac8e53b88d49add9af8ff4ced8c13404f68e",
+      "metadata": "clips/clip_d826e65b0f50b1b87e61db713018ac8e53b88d49add9af8ff4ced8c13404f68e.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 6
+      }
+    },
+    {
       "id": "clip_d852089d6cc85c21e41be6741b9787edbd838f4f632ae891c3fbddeee1d5cab7",
       "metadata": "clips/clip_d852089d6cc85c21e41be6741b9787edbd838f4f632ae891c3fbddeee1d5cab7.json",
       "labels": [],
@@ -46993,6 +47619,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_da5cea07a03455ac4212b8c6cf40cd3f334b23629deb416555222beaff97713d",
+      "metadata": "clips/clip_da5cea07a03455ac4212b8c6cf40cd3f334b23629deb416555222beaff97713d.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 10
       }
     },
     {
@@ -48726,6 +49369,25 @@
       }
     },
     {
+      "id": "clip_e38b0de17e5fa70f454efe8c3882e1bf043885878055791371329044c6b125a8",
+      "metadata": "clips/clip_e38b0de17e5fa70f454efe8c3882e1bf043885878055791371329044c6b125a8.json",
+      "labels": [
+        "December empty block with two clear shapes in dust"
+      ],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 2,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
+      }
+    },
+    {
       "id": "clip_e398f1d1e1048ad64e8cc6e7a85e607c4a280ed81f97ff2f0c82ef944242d772",
       "metadata": "clips/clip_e398f1d1e1048ad64e8cc6e7a85e607c4a280ed81f97ff2f0c82ef944242d772.json",
       "labels": [
@@ -48863,6 +49525,23 @@
         "as-is"
       ],
       "durationSeconds": 5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
+      "id": "clip_e43e5ea856f3b0e832486fa11e708cca2ae019d61cb8acf573e657085745264a",
+      "metadata": "clips/clip_e43e5ea856f3b0e832486fa11e708cca2ae019d61cb8acf573e657085745264a.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
       "width": 2160,
       "height": 3840,
       "hasPrompt": false,
@@ -49127,6 +49806,23 @@
       "uses": {
         "planned": 3,
         "rendered": 3
+      }
+    },
+    {
+      "id": "clip_e617b0ac28ab355219df93c5dbd3978bcb1ef6eb9ffc935d2b8703f14368a4b5",
+      "metadata": "clips/clip_e617b0ac28ab355219df93c5dbd3978bcb1ef6eb9ffc935d2b8703f14368a4b5.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
       }
     },
     {
@@ -49678,6 +50374,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_e860e3532a0a219e1b57962c5e5d6870d25bd78276f6793d08e4b0db2b14b3ce",
+      "metadata": "clips/clip_e860e3532a0a219e1b57962c5e5d6870d25bd78276f6793d08e4b0db2b14b3ce.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 20
       }
     },
     {
@@ -52740,6 +53453,23 @@
       }
     },
     {
+      "id": "clip_f67a9bfcaa0ca3bc42971af738e1a97454c21a8f9c1880cc5801464a82aeea45",
+      "metadata": "clips/clip_f67a9bfcaa0ca3bc42971af738e1a97454c21a8f9c1880cc5801464a82aeea45.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_f691eb99065496127fee4b9b8a6cc232ff8cce75053431b22014a71e20e42034",
       "metadata": "clips/clip_f691eb99065496127fee4b9b8a6cc232ff8cce75053431b22014a71e20e42034.json",
       "labels": [
@@ -52830,6 +53560,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_f6d78895d0ce178552941b3d6823884061a6224abefe11ef415833ec9cf843c1",
+      "metadata": "clips/clip_f6d78895d0ce178552941b3d6823884061a6224abefe11ef415833ec9cf843c1.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 9
       }
     },
     {
@@ -53117,6 +53864,23 @@
       }
     },
     {
+      "id": "clip_f8aad53796fbc5fdc5192ea62acac25e77b4d6b8016f7657c87f695de9a934a9",
+      "metadata": "clips/clip_f8aad53796fbc5fdc5192ea62acac25e77b4d6b8016f7657c87f695de9a934a9.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 6
+      }
+    },
+    {
       "id": "clip_f8f01c25f87bab8e66ad2590685355685c74d14087d3a94abbecc2e9211c66eb",
       "metadata": "clips/clip_f8f01c25f87bab8e66ad2590685355685c74d14087d3a94abbecc2e9211c66eb.json",
       "labels": [
@@ -53206,6 +53970,23 @@
       }
     },
     {
+      "id": "clip_f933810e0bb0c9cea973f8d185661e95261b0ab7ebbeb595258dca16dea1d189",
+      "metadata": "clips/clip_f933810e0bb0c9cea973f8d185661e95261b0ab7ebbeb595258dca16dea1d189.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_f94066c22db9d35fa2a9059e5427129c78ddf0b60d970b0c45c3be9573cc4cea",
       "metadata": "clips/clip_f94066c22db9d35fa2a9059e5427129c78ddf0b60d970b0c45c3be9573cc4cea.json",
       "labels": [
@@ -53222,6 +54003,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_f97ffeb6494e209d51f678e74e74750c31a8bef51fb22c9c412565d954419a23",
+      "metadata": "clips/clip_f97ffeb6494e209d51f678e74e74750c31a8bef51fb22c9c412565d954419a23.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
       }
     },
     {
@@ -54079,6 +54877,23 @@
       }
     },
     {
+      "id": "clip_fd1cc8b027a760d6b49e98c5d5fb63694a14d2b6c66eb18bc2039b77da607257",
+      "metadata": "clips/clip_fd1cc8b027a760d6b49e98c5d5fb63694a14d2b6c66eb18bc2039b77da607257.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 6,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_fd211ab057f628fc7f573247f714ebd8873fa0a4b822710bb2a4c7d945aab103",
       "metadata": "clips/clip_fd211ab057f628fc7f573247f714ebd8873fa0a4b822710bb2a4c7d945aab103.json",
       "labels": [],
@@ -54468,6 +55283,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_fe3fe203c8435c1c733ef3fad722232605f917f440c06d88e65532b1cf04ddc4",
+      "metadata": "clips/clip_fe3fe203c8435c1c733ef3fad722232605f917f440c06d88e65532b1cf04ddc4.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "december"
+      ],
+      "durationSeconds": 1.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {

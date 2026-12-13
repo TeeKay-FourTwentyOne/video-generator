@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_d2e4cf2bbe27be77755c0a6d9ea116ccd2c3b607ac000fab3172721ce03d0103",
+  "sha256": "d2e4cf2bbe27be77755c0a6d9ea116ccd2c3b607ac000fab3172721ce03d0103",
+  "bytes": 7521421,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nLooking straight DOWN over an animated game of chance on a cold doorstep. Only the three adult men in plain wool tunics, each in a plain brimless dome-shaped cap of thick off-white wool felt, close-fitting, pulled down to just above the eyebrows. They all keep their heads DOWN the whole time, viewed entirely from the top. NO FACES. Start the roll immediately. In one natural quick flick the man in GREY at the top casts BOTH little white bone dice out of his open palm onto the centre of the DARK STONE below. The dice tumble, bounce and come to rest visibly on the stone. The empty throwing hand pulls back. Exactly TWO little dice with black pips now remain on the pavement for the rest of the shot.\nAt once the man in RED at lower left opens the fingers of the hand already touching the nuts and sweeps the small handful of brown walnuts towards himself down the pale stone step with a single eager scoop. He has won. A playful bob of the other men's shoulders. The roll and the sweep happen in the FIRST TWO AND A HALF SECONDS. Then all three remain still bent over the dice as before. Real time, spontaneous, quiet human motion. No camera movement, no cuts. No animals, no birds, no new people, no extra limbs, no other objects, no money, nothing walks or passes through the shot. No one looks up.\nAudio: Two little bone dice clatter on stone then the small dry shells rattle softly as he gathers them. A man breaks into an amused wordless chuckle. A few other people laughing off in a lane. No spoken words or cheers.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_1d5bcf1bb991456f1d7f74ae6c5884d0a911412edeb6601ffa9a754c7a1f9f06",
+      "provider": "veo",
+      "model": "veo-3.1-fast-generate-001",
+      "seed": 943911752,
+      "createdAt": "2026-12-13T18:53:29.141Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-fast-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "5668f437be06b52ae05c2d224564966b601955d1a9c29431db84c31764a2f327",
+          "bytes": 1907028,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "07923e60054d2172dc986b32fd1a07f323c9bb66244340345aa9662c0b063359"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

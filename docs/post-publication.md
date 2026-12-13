@@ -219,6 +219,18 @@ protected. It also accepts the exact `audio/mix-vN/complete` filename with those
 audio extensions, an explicit `complete-mix` class and a reviewed hash; neighboring
 voice, music, effects and ambience files remain protected. Inspect the mixer
 recipe before classifying a file as a complete mix.
+
+A mixer can also write `complete-mix.wav` beside its stems under
+`audio/stems/<version>/` (for example `v5-4k`, `v4-native` or `balance-r2-02`).
+Only that exact filename qualifies in those directories. The same rule covers
+`qa/<scene>-NN/mix-pass/` and a timing test with the same scene and version in
+`qa/<scene>-NN/timing-test/audio/stems/<scene>-NN/`. Keep every individual stem
+and the edited insert. For full-length test exports, verify the encoding recipe
+or compare audio packet hashes before selecting `audio/tests/nativeNN` or
+`nativerN-NN` (WAV or M4A), or `mix.m4a`, `mix-ms.m4a` and `roundtrip.m4a`
+in `qa/revision-NN/assets/`. Each needs its own reviewed SHA-256 and explicit
+`complete-mix` class. Retain the test results and diagnostic excerpts.
+
 Custom editor caches also accept exact hash-reviewed `edit/vN/NN-Sxx.mp4` or `NN-Txx.mp4`, `picture.mp4`, and `edit/vN-4k/counterpart.mp4` with `render-cache`. Reusable `title.mp4` and source files stay protected. `edit/vN/complete.wav` (or the same supported audio extensions) accepts `complete-mix`; adjacent score and stem files stay protected.
 
 Original/source paths, per-shot stems, metadata and other locations remain

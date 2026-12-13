@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_da5cea07a03455ac4212b8c6cf40cd3f334b23629deb416555222beaff97713d",
+  "sha256": "da5cea07a03455ac4212b8c6cf40cd3f334b23629deb416555222beaff97713d",
+  "bytes": 9368097,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nTight and low inside the stone hall by night, a single small oil lamp flickering very gently off screen. The bare feet of a statue carved from old yellowed ivory, life size, side by side, with fine brown age cracks and a dull polish on a dusty dark plinth. Both feet are coated with thick wet dark brown mud up to the ankles. The mud stays exactly where it is. The figure is completely immobile. No movement of either foot or toes at any point.\nA thick soft cord of undyed off-white wool, about a finger thick. Starting already in the grip of the two hands, the single soft cord is wound swiftly and deftly around BOTH muddy ankles TOGETHER as a pair by the man's two working hands in plain undyed wool cuffs. He passes the bundle BEHIND the shins and brings the cord forward around them again in quick practiced turns. His fingers meet in front, crossing the loose ends, threading one end under the other and pulling both ends apart to cinch one firm knot, three turns of wool around both ankles. The two hands release the knot, draw back to either side and leave the picture by the sixth second. A little wet mud catches in the ends of the wool. Hold on the finished knot. The hands do all the work. Nothing wipes the feet. One uninterrupted locked view, only the hands and the length of wool move. Normal tempo.\nAudio: near silence, muted brush of wool on wet clay, friction tightening fibres, faint little wick flame in a large stone room. No voices.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_d1746ca9acda177098afafb2468aeb9700dc5d771a9ca3aa1c4d8145fa7b6053",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34316506,
+      "createdAt": "2026-12-13T17:27:50.105Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "6235487623a29bb02f0118ac70f490ac4988bc260b5f46536abaeae17b7f5d6d",
+          "bytes": 1471850,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "d9398736b61d03624faee65425d71e788dc8ba52099a1dacab35dd877859869b",
+          "bytes": 1383152,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "7b230ad46bc517c387ed54c8499c258ed2765573aa0dae01051ed099e1af0c33"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

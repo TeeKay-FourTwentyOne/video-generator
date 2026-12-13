@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_d826e65b0f50b1b87e61db713018ac8e53b88d49add9af8ff4ced8c13404f68e",
+  "sha256": "d826e65b0f50b1b87e61db713018ac8e53b88d49add9af8ff4ced8c13404f68e",
+  "bytes": 10423030,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "december"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Naturalistic footage, ancient Mediterranean, winter. Soft natural light, muted colors, real textures, nothing staged.\nAn intimate uninterrupted side view in a plain plastered room in afternoon light, on a dining couch, a lean man in his early thirties with cropped dark hair, dark eyes, a clean-shaven face with hollow cheeks, and a plain undyed wool tunic, wearing a plain brimless dome-shaped cap of thick off-white wool felt, close-fitting, pulled down to just above the eyebrows. Resting on his left elbow, he holds out a plain clay cup, unglazed, no handles in his right hand, and watches the rim. In the upper right, a SECOND man's soft clean hand with a heavy gold ring on the fourth finger and the cuff of a fine white wool sleeve tips a small clay jug and IMMEDIATELY pours a single short, clear stream of dark red wine into the cup. The cup is steady. The wine ends, the jug withdraws upwards to the right, and at once the man on the left lifts his filled cup and takes one small sip with lips closed against the rim. A brief, ordinary, flowing movement all in three seconds. His eyes stay on the wine the whole time. He does not look up. No lips moving in speech. No more of him is revealed. Nobody else visible. The man with the gold ring pours, the man in the cap drinks. The background stays still. No cut or slow motion.\nAudio: close sound of red wine pouring into fired clay and stopping. Subdued distant rumble of wordless outdoor cheering and laughter. No voices in the room. No talking.\nCamera is fixed, no camera movement. No music, no speech. No on-screen text, no captions, no watermark.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_c62463b6303de830e4c18d47a9b784c795b8f306d5f3f8e4e5afa62b028833a9",
+      "provider": "veo",
+      "model": "veo-3.1-fast-generate-001",
+      "seed": 1448630530,
+      "createdAt": "2026-12-13T17:23:35.432Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-fast-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "cd7fe19da23a85bce867ac1d54ac85bf8ef7fedf5dae92764956661503cf3dd6",
+          "bytes": 1487441,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "60a31a6fb7b594e0306cbac6f075b67f81c5c02a27d323bdf8fcc3a66c65b2af"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

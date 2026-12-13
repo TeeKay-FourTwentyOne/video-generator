@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_c0786cfb8c32ca492e59dbaf7263b9aff310b5980f71140cfe954fe4b6dd26b1",
+  "shotId": "A1",
+  "editVersion": "source/A1-v1",
+  "range": {
+    "unit": "frames",
+    "start": 6,
+    "length": 108,
+    "fps": 24
+  },
+  "outputSha256": "510aae9c721381621e4c8bdfe1b1172c5b527ca1896de61e983ef87a93c22db9",
+  "segmentIndex": 0,
+  "timelineStartFrame": 0,
+  "projectId": "december",
+  "status": "rendered",
+  "evidence": "source-span-for-timed-composite",
+  "schemaVersion": 1,
+  "id": "use_2e3382ef80291a50a979b2aaf89270b98dfa41a2ccbd3e8299ce2b8a7db9af5f"
+}
