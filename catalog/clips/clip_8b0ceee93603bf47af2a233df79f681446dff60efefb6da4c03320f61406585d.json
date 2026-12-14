@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_8b0ceee93603bf47af2a233df79f681446dff60efefb6da4c03320f61406585d",
+  "sha256": "8b0ceee93603bf47af2a233df79f681446dff60efefb6da4c03320f61406585d",
+  "bytes": 10847645,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Single continuous live action shot, fixed camera, natural real time movement, dry physical comedy. Keep exact likenesses, costumes, hand-painted makeup and lighting from the reference. No cuts, zoom, transitions, speech, words, subtitles or music. The exact two elegantly dressed adults at one table just saw the gag offscreen. They erupt together into contagious real belly laughter. The woman grabs his sleeve as she doubles over laughing. The man throws his head back, shoulders shaking with laughter, STILL holding that one forkful of spaghetti suspended midair. The pasta jiggles as he laughs. Only these two people and one table. A huge natural spontaneous burst of real overlapping adult audience laughter from the rest of the room, loud resonant male guffaws and a woman in delighted stitches closest to camera. Sustained, joyful and loud through the entire shot. No clapping.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_36a87b8d4e1fdb558f2f192a62ce6d3322178766fc2e1256a5702dee3113ccdf",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125145,
+      "createdAt": "2026-12-14T17:48:33.294Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "2df128a3ee3bc1e4de5f1da42724f7b49c2c834c3f9379482f3fe31959ad7fa4",
+          "bytes": 2174475,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "7f26e99fd28850da95c6b1cbeab47c76396a8afb7e469585be5cbf85804d7278"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

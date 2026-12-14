@@ -29,6 +29,7 @@ function removable(file, derivativeClass) {
     if (derivativeClass === 'frame-cache') return /^renders?\/[^/]+\/frames\/[^/]+\.png$/.test(file);
     if (derivativeClass === 'qa-render') return /^qa\/.+/.test(file) && video.test(file);
     if (derivativeClass === 'complete-mix') {
+      if (file === 'qa/temp-library-mix.wav') return true;
       if (/(?:^|[-_.])stems?(?:[-_.]|$)/.test(path.posix.basename(file))) return false;
       if (/(?:^|\/)(?:sources?|originals?|stems?)-(?:r[1-9]\d*-)?\d{2}\//.test(file)) return false;
       return /^audio\/(?:(?:mix-)?master(?:-[^/]+)?|soundtrack(?:-[^/]+)?|mono-test-[^/]+)\.(wav|flac|mp3|m4a)$/.test(file) ||

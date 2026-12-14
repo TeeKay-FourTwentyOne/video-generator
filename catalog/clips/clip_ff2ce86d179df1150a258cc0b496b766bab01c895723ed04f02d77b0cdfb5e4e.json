@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_ff2ce86d179df1150a258cc0b496b766bab01c895723ed04f02d77b0cdfb5e4e",
+  "sha256": "ff2ce86d179df1150a258cc0b496b766bab01c895723ed04f02d77b0cdfb5e4e",
+  "bytes": 7383284,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "One continuous locked camera shot of a practical pie-in-the-face comedy routine. The waiter on the right holds this upright cream pie perfectly still for one beat. Then with his one gloved palm flat against the tin he swiftly moves the pie straight horizontally LEFT into the FRONT of the seated clown's face, squashing it squarely against his nose and cheeks. His red nose vanishes into soft whipped cream as he closes his eyes. Hold the vertical metal pie tin flat against his face for a full beat. Then gently peel the tin straight back to the RIGHT, leaving a great thick mess of white whipped cream on the clown's face. The tin stays UPRIGHT throughout. The waiter does this with quiet dignity, completely straight-faced. Two calm adult performers, one real pie. Natural real-time movement and soft splat only on contact. Fixed faces and costumes, camera absolutely stationary. No speech or music. A little foil crinkle, a single soft wet splat on contact and a roomful of other diners suddenly erupting in uproarious laughter.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_6de31c9a5ee0e9001e138974efbe74630b17e67366afe6e864671096d7e4768e",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125305,
+      "createdAt": "2026-12-14T17:57:23.567Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "755bf2446d438d7a8bc07ca26aa11ab59131059adca5e873f26a5350a99cba41",
+          "bytes": 2306600,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "2a0b6382cbaf7351c67f8f5d0df7261fda0df139a61ea2aaeaff57d56c506036"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

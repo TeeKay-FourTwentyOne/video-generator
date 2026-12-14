@@ -22,6 +22,8 @@ async function fixture(t, extraFiles = []) {
   await fs.writeFile(path.join(source, 'final/v1/delivery.json'), '{"historical":true}');
   await fs.writeFile(path.join(source, 'edit/soundtrack-v1.wav'), 'derived mix');
   await fs.writeFile(path.join(source, 'edit/score.wav'), 'original music');
+  await fs.writeFile(path.join(source, 'qa/temp-library-mix.wav'), 'temporary complete mix');
+  await fs.writeFile(path.join(source, 'qa/temp-library-stem.wav'), 'protected stem');
   await fs.writeFile(path.join(source, 'sources/take.mp4'), 'original take');
   await fs.writeFile(path.join(source, 'refs/portrait.png'), 'original reference');
   for (const file of [...extraFiles, 'renders/cache/pass.mp4', 'qa/edge-test.mp4', 'audio/master.wav',
@@ -265,4 +267,19 @@ test('versioned edit caches require hashes and preserve reusable titles and stem
   assert.equal((await purgeRetention(repo, receipt)).removedFiles, paths.length);
   for (const file of protectedPaths) assert.ok((await fs.stat(path.join(root, file))).isFile());
   assert.equal((await verifyArchive(repo, selection.slug)).verified, true);
+});
+
+test('temporary QA mix requires its exact name, review class and matching hash', async t => {
+  const { repo, root, selection, receipt } = await fixture(t);
+  const file = 'qa/temp-library-mix.wav', stem = 'qa/temp-library-stem.wav';
+  const digest = async name => createHash('sha256').update(await fs.readFile(path.join(root, name))).digest('hex');
+  const item = { path: file, sha256: await digest(file), derivativeClass: 'complete-mix', reason: 'Reviewed temporary full mix' };
+  for (const bad of [{ ...item, sha256: undefined }, { ...item, sha256: 'a'.repeat(64) },
+    { ...item, derivativeClass: undefined }, { ...item, path: stem, sha256: await digest(stem) }])
+    await assert.rejects(planRetention(repo, { ...selection, remove: [bad] }));
+  const plan = await planRetention(repo, { ...selection, remove: [item] });
+  await applyRetention(repo, plan, receipt);
+  assert.equal((await purgeRetention(repo, receipt)).removedFiles, 1);
+  await assert.rejects(fs.stat(path.join(root, file)), { code: 'ENOENT' });
+  assert.equal(await fs.readFile(path.join(root, stem), 'utf8'), 'protected stem');
 });

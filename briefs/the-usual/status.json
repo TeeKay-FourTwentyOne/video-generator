@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "projectId": "the-usual",
+  "title": "The Usual",
+  "updated": "2026-12-14",
+  "format": "Dom the Clown   /   Part 2 of 3   ·   9:16   ·   4K   ·   27 seconds   ·   24 fps",
+  "phase": "published",
+  "logline": "Dom takes a table at the finest restaurant in Vegas. The waiter knows exactly how he likes his pie.",
+  "overall": "The Usual is on YouTube. The director approved the 27-second cut and published the portrait 4K master.",
+  "next": "Watch the published Short on YouTube. The next installment remains in development.",
+  "statuses": {
+    "planned": {
+      "label": "Planned",
+      "tone": "muted",
+      "description": "Written for the next pass."
+    },
+    "anchored": {
+      "label": "Original frame",
+      "description": "Small archived preview of the last picture before the title of House Special.",
+      "tone": "active"
+    },
+    "generating": {
+      "label": "Generating",
+      "tone": "active",
+      "description": "A provider request is in flight or being polled."
+    },
+    "review": {
+      "label": "Needs review",
+      "tone": "attention",
+      "description": "Material exists and waits for a creative decision."
+    },
+    "revision": {
+      "label": "Revision needed",
+      "tone": "bad",
+      "description": "A specific change was asked for and is not made yet."
+    },
+    "accepted": {
+      "label": "In the cut",
+      "tone": "good",
+      "description": "Accepted by the agent and placed in the edit; not yet approved by the director."
+    },
+    "hold": {
+      "label": "On hold",
+      "tone": "bad",
+      "description": "A decision or authorization blocks the next step."
+    },
+    "dropped": {
+      "label": "Dropped",
+      "tone": "muted",
+      "description": "Cut from the film by decision."
+    },
+    "approved": {
+      "label": "Approved",
+      "tone": "good",
+      "description": "Explicitly approved by the director."
+    }
+  },
+  "scenes": [
+    {
+      "id": "curtain",
+      "number": "01",
+      "title": "A table for one",
+      "status": "approved",
+      "summary": "From the loudest room in Vegas to the quietest.",
+      "segments": [
+        {
+          "id": "s01",
+          "title": "S01  The last smile",
+          "status": "approved",
+          "detail": "0–2.792 s · Dom takes in the applause. The first frame is the last picture before the title of House Special.",
+          "image": "refs/canon/S01-f569.png"
+        },
+        {
+          "id": "r02",
+          "title": "R02  The regular",
+          "status": "approved",
+          "detail": "2.792–7.083 s · Later that evening, a clean-faced Dom studies the leather menu in a red booth. He lowers it and looks up.",
+          "image": "refs/the-usual/R02.png"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "number": "02",
+      "title": "A good vintage",
+      "status": "approved",
+      "summary": "The waiter presents the house specialty with the gravity of a fine wine.",
+      "segments": [
+        {
+          "id": "r03",
+          "title": "R03  Presentation",
+          "status": "approved",
+          "detail": "7.083–12.292 s · The waiter presents the pie at eye level. Dom studies it and dips a finger into the cream.",
+          "image": "refs/the-usual/R03.png"
+        },
+        {
+          "id": "r04",
+          "title": "R04  The tasting",
+          "status": "approved",
+          "detail": "12.292–17.875 s · Dom tastes the cream. He takes his time, gives a little hum and nods.",
+          "image": "refs/the-usual/R04.png"
+        }
+      ]
+    },
+    {
+      "id": "encore",
+      "number": "03",
+      "title": "Compliments of the house",
+      "status": "approved",
+      "summary": "The nod is the cue. The whole dining room gets the joke at once.",
+      "segments": [
+        {
+          "id": "r05",
+          "title": "R05  Service",
+          "status": "approved",
+          "detail": "17.875–19.917 s · The waiter brings the upright pie straight to Dom’s face. The room bursts out laughing at contact.",
+          "image": "refs/the-usual/R05-upright.png"
+        },
+        {
+          "id": "r06",
+          "title": "R06  The next booth",
+          "status": "approved",
+          "detail": "19.917–24 s · Across the aisle, a woman doubles over laughing. Her companion still has a forkful of spaghetti in the air.",
+          "image": "refs/the-usual/R06-v2.png"
+        },
+        {
+          "id": "r07",
+          "title": "R07  The bow in close-up",
+          "status": "approved",
+          "detail": "24–27 s · In close-up, Dom dips his head and turns his palm up under his bow tie. He lifts his eyes to the camera.",
+          "image": "refs/the-usual/R07-v2.png"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "restaurant",
+      "title": "The Usual",
+      "status": "decided",
+      "detail": "“Let’s go with 1. Except the other diners erupt in laughter when the waiter pies Dom. He gives a small bow with a hand flourish.”"
+    },
+    {
+      "id": "restaurant-review",
+      "title": "Reference review",
+      "status": "decided",
+      "detail": "“Proceed with creating the full first draft.” Use the revised neighboring booth and Dom’s close-up."
+    },
+    {
+      "id": "r06-space",
+      "title": "Space around the diners",
+      "status": "decided",
+      "detail": "“R06 makes the restaurant's geometry look strange. It's too full of tables.” Frame the nearest couple at one booth across the aisle."
+    },
+    {
+      "id": "r07-closeup",
+      "title": "Dom in close-up",
+      "status": "decided",
+      "detail": "“R07 makes Dom look a little different than normal. Make it a close-up on Dom and make sure his proportions and face remain consistent.”"
+    },
+    {
+      "id": "first-cut",
+      "title": "First draft",
+      "status": "decided",
+      "detail": "“Perfect. 4k upscale please.” The director approved the first draft and requested a 4K master."
+    },
+    {
+      "id": "release",
+      "title": "Publication",
+      "status": "decided",
+      "detail": "“Made some small changes to description and published” · https://youtube.com/shorts/aw0zmXrzGvc"
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-14",
+      "text": "The director chose The Usual for Part 2. The previous treatment and its audition are preserved separately."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Set the booth, waiter and pie with the presentation portrait."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Six restaurant stills ready for review. The diners start laughing on contact, before we cut to them."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "R06 reopened for the restaurant layout. Keep the other shots and the timing of the laugh."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "R06, second pass. One couple at a single table with an open passage behind them. The original reaction shot is saved separately."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Reopened R07 for a closer portrait of Dom, keeping the seated bow and hand flourish."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "R07, second pass. Matched the close-up to the original portrait and the menu shot, with frame 400 of House Special as the reference for the cream. The still shows Dom lifting his eyes at the end of the bow."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "The director requested the full first draft. Restored frame 569 of House Special and prepared seven performances."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Seven motion takes submitted for the first draft, including the revised booth and the close-up."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "The first menu stayed open and the first close-up gave two bows. Requested one more performance of each. The opening now starts with the actual frame from House Special."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Kept the second menu performance. The first tin showed cream on both sides as it turned. The second bow had speech-like lip movement. Two further takes address these details."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Chose the upright pie, the single booth and one small bow. Cut to the diners before the tin comes away, then back to Dom for the reveal."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "The director approved the cut and requested a 4K upscale. The story for Part 3 is on file."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Delivered the portrait 4K master. Verified all 648 frames and copied the soundtrack without re-encoding."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Published The Usual on YouTube. Verified the edited description and saved it with the master."
+    }
+  ],
+  "drafts": [
+    {
+      "version": "v1",
+      "date": "2026-12-14",
+      "title": "First draft",
+      "film": "final/v1/film.mp4",
+      "fps": 24,
+      "width": 1080,
+      "height": 1920,
+      "frames": 648,
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 67,
+          "sourceFrame": 0,
+          "source": "Opening composite"
+        },
+        {
+          "label": "R02",
+          "shot": "R02",
+          "frame": 67,
+          "frames": 103,
+          "sourceFrame": 0,
+          "source": "Menu B"
+        },
+        {
+          "label": "R03",
+          "shot": "R03",
+          "frame": 170,
+          "frames": 125,
+          "sourceFrame": 4,
+          "source": "Presentation"
+        },
+        {
+          "label": "R04",
+          "shot": "R04",
+          "frame": 295,
+          "frames": 134,
+          "sourceFrame": 0,
+          "source": "Tasting"
+        },
+        {
+          "label": "R05",
+          "shot": "R05",
+          "frame": 429,
+          "frames": 49,
+          "sourceFrame": 0,
+          "source": "Service B"
+        },
+        {
+          "label": "R06",
+          "shot": "R06",
+          "frame": 478,
+          "frames": 98,
+          "sourceFrame": 0,
+          "source": "Next booth"
+        },
+        {
+          "label": "R07",
+          "shot": "R07",
+          "frame": 576,
+          "frames": 72,
+          "sourceFrame": 0,
+          "source": "Bow C"
+        }
+      ],
+      "posterFrame": 194,
+      "note": "The music borrows three notes from the music box in House Special. Listen for their return under Dom’s hand flourish."
+    },
+    {
+      "version": "v1-4k",
+      "date": "2026-12-14",
+      "title": "4K master",
+      "film": "final/v1-4k/film.mp4",
+      "fps": 24,
+      "width": 2160,
+      "height": 3840,
+      "frames": 648,
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 67,
+          "sourceFrame": 0,
+          "source": "Opening composite"
+        },
+        {
+          "label": "R02",
+          "shot": "R02",
+          "frame": 67,
+          "frames": 103,
+          "sourceFrame": 0,
+          "source": "Menu B"
+        },
+        {
+          "label": "R03",
+          "shot": "R03",
+          "frame": 170,
+          "frames": 125,
+          "sourceFrame": 4,
+          "source": "Presentation"
+        },
+        {
+          "label": "R04",
+          "shot": "R04",
+          "frame": 295,
+          "frames": 134,
+          "sourceFrame": 0,
+          "source": "Tasting"
+        },
+        {
+          "label": "R05",
+          "shot": "R05",
+          "frame": 429,
+          "frames": 49,
+          "sourceFrame": 0,
+          "source": "Service B"
+        },
+        {
+          "label": "R06",
+          "shot": "R06",
+          "frame": 478,
+          "frames": 98,
+          "sourceFrame": 0,
+          "source": "Next booth"
+        },
+        {
+          "label": "R07",
+          "shot": "R07",
+          "frame": 576,
+          "frames": 72,
+          "sourceFrame": 0,
+          "source": "Bow C"
+        }
+      ],
+      "posterFrame": 194,
+      "note": "The approved cut in 4K, with the original soundtrack. The waiter serves the pie at 18.458 seconds. Dom takes his bow at 24 seconds."
+    }
+  ]
+}

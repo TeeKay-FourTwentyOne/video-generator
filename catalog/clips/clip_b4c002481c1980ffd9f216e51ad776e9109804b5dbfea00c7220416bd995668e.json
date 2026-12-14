@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_b4c002481c1980ffd9f216e51ad776e9109804b5dbfea00c7220416bd995668e",
+  "sha256": "b4c002481c1980ffd9f216e51ad776e9109804b5dbfea00c7220416bd995668e",
+  "bytes": 15424917,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "A stationary tripod camera. Hold the straight-on symmetry of this silent live action comedy. His lips stay pressed together from start to finish. The quiet gentleman in clown makeup is concentrating intensely, reading the inside of this open leather menu for two seconds. Then he brings both covers firmly together with a decisive clap, lowers the CLOSED menu straight down into his lap behind the table out of view and looks up slightly to screen right to meet his waiter’s eye. Both hands stay in lap. One elegant unhurried movement, utterly straight-faced. The tabletop stays clean, no new objects. Only one man seated at this booth. Background people quietly continue their dinner. Keep his eyes, facial structure, short neck, colorful makeup and suit exactly as shown. Continuous real-time shot, no cuts, no movement of camera. Audio: subdued restaurant room tone, crisp pages rustling and a soft thump of leather covers meeting, no other sound from this silent man. No words, vocalizations or score.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_281405091db167cc818623ae72263175e176c772e40178c9ed26a0d9a33bda56",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125202,
+      "createdAt": "2026-12-14T17:52:55.955Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "547f6e4a426f671eb1b8ed6c4f225725b3d487ab8682daba5790fde181b43903",
+          "bytes": 2431687,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "1d615692edc1ff76b2da0214818a1d97dc2e8f632ea48d880b49e834a95dd9aa"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

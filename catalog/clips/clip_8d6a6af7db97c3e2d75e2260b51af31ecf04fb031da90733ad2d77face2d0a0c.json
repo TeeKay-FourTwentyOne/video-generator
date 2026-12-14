@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_8d6a6af7db97c3e2d75e2260b51af31ecf04fb031da90733ad2d77face2d0a0c",
+  "sha256": "8d6a6af7db97c3e2d75e2260b51af31ecf04fb031da90733ad2d77face2d0a0c",
+  "bytes": 12734122,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Single continuous live action shot, fixed camera, natural real time movement, dry physical comedy. Keep exact likenesses, costumes, hand-painted makeup and lighting from the reference. No cuts, zoom, transitions, speech, words, subtitles or music. The man on the right is a very formal silver-haired waiter. He leans down and presents the one cream pie a few inches closer like a fine wine, keeping the silver tin perfectly horizontal and still in his white gloves. The compact clown seated on the left looks the waiter in the eye, looks down at dessert, studies it very seriously, then raises his bare right hand and dips just the tip of his index finger once into the cream to taste it. Keep the pie still at chest height throughout this shot. Their faces remain grave, their lips closed. Muted clink of crystal and quiet dining-room ambience.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_2b3d0e29ba57e2fbb656922868aef6d7c2f2a2ec168b08505f0def8e45c75183",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125142,
+      "createdAt": "2026-12-14T17:48:43.991Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "69612330d5c0981851664dcf5bf4f004342158d3be75db4da254bfc8449e09d5",
+          "bytes": 2489825,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "0e68fa807134acaa4f5ac0bda881fea7c2cdb8191afdadc277e9eb1cfe710f08"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

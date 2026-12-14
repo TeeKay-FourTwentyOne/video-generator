@@ -219,6 +219,9 @@ protected. It also accepts the exact `audio/mix-vN/complete` filename with those
 audio extensions, an explicit `complete-mix` class and a reviewed hash; neighboring
 voice, music, effects and ambience files remain protected. Inspect the mixer
 recipe before classifying a file as a complete mix.
+A temporary full mix saved as `qa/temp-library-mix.wav` also requires the
+`complete-mix` class and its reviewed SHA-256. Compare the hash with the
+original mix receipt. This path rule excludes neighboring QA audio and stems.
 
 A mixer can also write `complete-mix.wav` beside its stems under
 `audio/stems/<version>/` (for example `v5-4k`, `v4-native` or `balance-r2-02`).

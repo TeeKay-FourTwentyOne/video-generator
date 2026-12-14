@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "projectId": "the-usual",
+  "title": "The Usual",
+  "kind": "film",
+  "status": "published",
+  "statusNote": "Published on YouTube. The 27-second 4K master preserves the approved cut and soundtrack. The published description includes the director’s edits.",
+  "briefPath": "briefs/the-usual/brief.md",
+  "descriptionPath": "briefs/the-usual/description.md",
+  "descriptionSha256": "9215d557fd741bb7f4a7b075603aae0a454cecae069b1234bccc2526d6920d8b",
+  "supportingDocuments": [
+    {
+      "label": "Production status",
+      "path": "briefs/the-usual/status.json"
+    },
+    {
+      "label": "Edit and restoration notes",
+      "path": "briefs/the-usual/handoff.md"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace-archive/the-usual-v1",
+    "state": "archived-verified"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "v1",
+      "path": "final/v1/film.mp4",
+      "sha256": "068a8d6f3209bc7f65966dd0428832984ad3131bbcc367cd74e60b67dee4ced5",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 648,
+      "durationSeconds": 27,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v1/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "finishing-master",
+      "version": "v1-4k",
+      "path": "final/v1-4k/film.mp4",
+      "sha256": "187a6098be0dc9c8ee1906419b434a9fc36293cabe2520375aa11d86a8241266",
+      "width": 2160,
+      "height": 3840,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 648,
+      "durationSeconds": 27,
+      "publishedMaster": true,
+      "descriptionCopyPath": "final/v1-4k/description.txt",
+      "deliveryRecordPath": "final/v1-4k/delivery.json"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "images",
+        "provider": "Codex built-in image generation"
+      },
+      {
+        "purpose": "motion",
+        "provider": "Google",
+        "model": "Veo 3.1"
+      },
+      {
+        "purpose": "qa",
+        "provider": "Anthropic",
+        "model": "Claude Sonnet 5.5"
+      },
+      {
+        "purpose": "music",
+        "provider": "Local Python synthesis"
+      },
+      {
+        "purpose": "sound",
+        "provider": "Veo source audio and local FFmpeg mix"
+      }
+    ],
+    "credits": []
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "v1",
+      "artifactSha256": "068a8d6f3209bc7f65966dd0428832984ad3131bbcc367cd74e60b67dee4ced5",
+      "recordedDate": "2026-12-14",
+      "evidence": "Verified the source hashes, full decode, 648 frame timestamps, portrait dimensions and encoded audio levels.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v1",
+      "artifactSha256": "068a8d6f3209bc7f65966dd0428832984ad3131bbcc367cd74e60b67dee4ced5",
+      "recordedDate": "2026-12-14",
+      "evidence": "Inspected the stage continuation, the six cuts, the pie contact and the final gesture in decoded frames.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v1",
+      "artifactSha256": "068a8d6f3209bc7f65966dd0428832984ad3131bbcc367cd74e60b67dee4ced5",
+      "recordedDate": "2026-12-14",
+      "evidence": "Reviewed decoded audio and checked for speech candidates. Full listening by the director remains open.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v1",
+      "artifactSha256": "068a8d6f3209bc7f65966dd0428832984ad3131bbcc367cd74e60b67dee4ced5",
+      "recordedDate": "2026-12-14",
+      "evidence": "The director has yet to review the first draft.",
+      "outcome": "pending"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v1",
+      "artifactSha256": "068a8d6f3209bc7f65966dd0428832984ad3131bbcc367cd74e60b67dee4ced5",
+      "recordedDate": "2026-12-14",
+      "evidence": "The director replied “Perfect. 4k upscale please.” on the first draft.",
+      "outcome": "approved"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v1-4k",
+      "artifactSha256": "187a6098be0dc9c8ee1906419b434a9fc36293cabe2520375aa11d86a8241266",
+      "recordedDate": "2026-12-14",
+      "evidence": "Verified the full 2160 × 3840 decode, BT.709 tags, 648 frame timestamps, all shot ranges, audio packet timing and content, and decoded PCM against the approved edit.",
+      "outcome": "passed"
+    },
+    {
+      "type": "visual-review",
+      "artifactVersion": "v1-4k",
+      "artifactSha256": "187a6098be0dc9c8ee1906419b434a9fc36293cabe2520375aa11d86a8241266",
+      "recordedDate": "2026-12-14",
+      "evidence": "Inspected all seven upscaled sources, the first frame from House Special, all six cuts, the impact and the last close-up. The original tasting cut is preserved.",
+      "outcome": "inspected"
+    },
+    {
+      "type": "audio-listening",
+      "artifactVersion": "v1-4k",
+      "artifactSha256": "187a6098be0dc9c8ee1906419b434a9fc36293cabe2520375aa11d86a8241266",
+      "recordedDate": "2026-12-14",
+      "evidence": "The approved stereo soundtrack was copied intact. The 4K comparison verified packet and sample identity. No separate listening pass is claimed.",
+      "outcome": "not-claimed"
+    },
+    {
+      "type": "artistic-approval",
+      "artifactVersion": "v1-4k",
+      "artifactSha256": "187a6098be0dc9c8ee1906419b434a9fc36293cabe2520375aa11d86a8241266",
+      "recordedDate": "2026-12-14",
+      "evidence": "The director approved the native cut and requested the upscale. The 4K master has no separate approval.",
+      "outcome": "not-claimed"
+    },
+    {
+      "type": "publication",
+      "artifactVersion": "v1-4k",
+      "artifactSha256": "187a6098be0dc9c8ee1906419b434a9fc36293cabe2520375aa11d86a8241266",
+      "recordedDate": "2026-12-14",
+      "eventDate": "2026-12-14",
+      "evidence": "The director confirmed publication. The YouTube page matches the title, duration and edited description, with the title in its own field. The checksum identifies the local upload master. YouTube transcodes the film.",
+      "outcome": "public-page-verified"
+    }
+  ],
+  "relatedProjectIds": [
+    "house-special"
+  ],
+  "legacyPaths": [],
+  "publication": {
+    "platform": "YouTube",
+    "url": "https://youtube.com/shorts/aw0zmXrzGvc",
+    "evidence": "public-page-verified",
+    "recordedDate": "2026-12-14",
+    "verifiedDate": "2026-12-14",
+    "platformPublicationDate": "2026-12-14",
+    "artifactVersion": "v1-4k"
+  },
+  "archive": {
+    "manifestPath": "data/workspace-archive/the-usual-v1/workspace-archive-manifest.json",
+    "inventorySha256": "a3e5e399474c46da3ca1ff8465b9fd3202ca81432a959368461cef50f1a9d0e6",
+    "verifiedDate": "2026-12-14"
+  }
+}

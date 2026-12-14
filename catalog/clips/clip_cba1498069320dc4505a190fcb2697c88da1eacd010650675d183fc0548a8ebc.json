@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_cba1498069320dc4505a190fcb2697c88da1eacd010650675d183fc0548a8ebc",
+  "sha256": "cba1498069320dc4505a190fcb2697c88da1eacd010650675d183fc0548a8ebc",
+  "bytes": 17997651,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Single continuous live action shot, fixed camera, natural real time movement, dry physical comedy. Keep exact likenesses, costumes, hand-painted makeup and lighting from the reference. No cuts, zoom, transitions, speech, words, subtitles or music. This adult man on a connoisseur’s tasting panel has one dab of whipped cream on his fingertip. In the first second he brings that one finger to his lips once, tastes the dab and lowers the finger entirely out of view. He thoughtfully savors it for two seconds with his mouth closed, glances up to the waiter off screen right, then gives ONE small decisive nod of approval at four seconds. Deadpan. No other gesture or hand enters. The pie stays level at the bottom edge. A soft lip smack, breath through his nose and the faintest distant glass clink in a hushed restaurant.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_925708d0112ede1a2bec144173f8fd1ad0e313b14db0714fb56383a7dc66370f",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125143,
+      "createdAt": "2026-12-14T17:47:50.174Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "0f79466c3cbb786b82b018e3da5e6456b1054d78b11937cd181a58519b412199",
+          "bytes": 2576106,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "e4fd647e955e4418ec7f8ad6dff43824e1ea864f60c073e3d01ac87408ec01f6"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

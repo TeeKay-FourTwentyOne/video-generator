@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_9f1bc8c747ab1e6660c6d24cd549da246bbbf9529f5c02bc61d988843dae0688",
+  "sha256": "9f1bc8c747ab1e6660c6d24cd549da246bbbf9529f5c02bc61d988843dae0688",
+  "bytes": 18397444,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Single continuous live action shot, fixed camera, natural real time movement, dry physical comedy. Keep exact likenesses, costumes, hand-painted makeup and lighting from the reference. No cuts, zoom, transitions, speech, words, subtitles or music. A discerning regular in a red leather booth. Eyes flick across the open burgundy menu, his painted brow tightens in concentration. After two seconds he closes the menu neatly with both hands and lowers it straight down out of frame onto his lap. He looks up toward an unseen waiter just above screen right. He knows his order. Only the seated man at this table. Menu has no markings. Quiet restaurant room tone, crisp rustle of stiff paper, soft leather slap, muted distant clink of china.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_45a3ac0134f1f0f2dd0ca3dde42f71c73c06eb410f35a4c0db499f9aebf41d0a",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125141,
+      "createdAt": "2026-12-14T17:48:49.854Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "547f6e4a426f671eb1b8ed6c4f225725b3d487ab8682daba5790fde181b43903",
+          "bytes": 2431687,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "d9ac482620245d6ecb6648608b409e68acde44662923ae88df46656a3fe3af55"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

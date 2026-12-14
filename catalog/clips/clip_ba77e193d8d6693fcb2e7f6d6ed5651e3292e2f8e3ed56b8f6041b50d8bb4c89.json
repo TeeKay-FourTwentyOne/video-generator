@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_ba77e193d8d6693fcb2e7f6d6ed5651e3292e2f8e3ed56b8f6041b50d8bb4c89",
+  "sha256": "ba77e193d8d6693fcb2e7f6d6ed5651e3292e2f8e3ed56b8f6041b50d8bb4c89",
+  "bytes": 18716110,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "A single humble, courtly bow of acknowledgement to a delighted audience. Fixed eye-level portrait in real time. Keep this exact heavyset adult man with his round face, double chin, wiry red hair, cream on his cheeks, red nose and paint spattered bowtie. At first he holds our gaze with lips firmly sealed, his hand settles below the frame. Then ONCE, very graciously, he lowers his head with eyes lowered in one gentle bow. At the same time he sweeps his open palm outwards in a compact elegant flourish under his bow tie. He lifts his head to look directly at us again, still and quietly pleased for the last two seconds, one corner of his lips curling up. End there. He is completely silent. His mouth stays CLOSED the entire time. Preserve the whipped cream on his face and do not touch it. No second gesture. Absolutely steady camera, same framing, no transition. A restrained live action comic performance.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_cb69fb5ccee8c8aa8d69bf29fb9ec78f78d9ad73a2c2b093f8ea5faba31cec6a",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125207,
+      "createdAt": "2026-12-14T17:53:17.439Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": false,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "7f13e55a2747c5c034cd45b85a44e34310f089ada95ec4c5248d730c02017936",
+          "bytes": 2754498,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "871348830938aa6341ca005427595068af9c7d427e3ee00ab0aac69b3af72c22"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

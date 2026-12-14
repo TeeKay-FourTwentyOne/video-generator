@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_8b0ceee93603bf47af2a233df79f681446dff60efefb6da4c03320f61406585d",
+  "projectId": "the-usual",
+  "editVersion": "edit/v1",
+  "segmentIndex": 5,
+  "shotId": "R06",
+  "status": "rendered",
+  "evidence": "saved-frame-edit",
+  "range": {
+    "unit": "frames",
+    "start": 0,
+    "length": 98,
+    "fps": 24
+  },
+  "timelineStartFrame": 478,
+  "outputSha256": "068a8d6f3209bc7f65966dd0428832984ad3131bbcc367cd74e60b67dee4ced5",
+  "schemaVersion": 1,
+  "id": "use_e7242b5c8d2dccaf1b63c4e86a24c64068a94f0c405918870e1c681b492e57d9"
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_53e70b7c5ab7a91d1ff8bdb4df61dbfca44dde63a0a8b9370b6846b1f194e758",
+  "sha256": "53e70b7c5ab7a91d1ff8bdb4df61dbfca44dde63a0a8b9370b6846b1f194e758",
+  "bytes": 11147061,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Silent portrait, immobile tripod. A small seated bow. His lips stay pressed firmly together from start to finish like a mime holding an expression. He slowly dips his head as a humble bow, eyelids lower. His visible open hand circles gracefully once low under his bow tie and opens out palm up in a small wrist flourish as his head rises back up to the starting pose. One smooth bow. He keeps that very same tight-lipped knowing smile and the same round face the whole time. Absolutely motionless lips. Preserve the whipped cream, nose, bald cap, hair, stout full cheeks and compact build. Locked close-up, one continuous natural movement in real time, no other action or text.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_41642ff48b16d1e832e17c83ef476f28f76b057550c6a9bb9971c87f6d738705",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125307,
+      "createdAt": "2026-12-14T17:57:30.338Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": false,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "7f13e55a2747c5c034cd45b85a44e34310f089ada95ec4c5248d730c02017936",
+          "bytes": 2754498,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "7f13e55a2747c5c034cd45b85a44e34310f089ada95ec4c5248d730c02017936",
+          "bytes": 2754498,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "5f100460d6bd6859ca645f78a48af5dd4840d99da63d2edfe3dcda00f1991708"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

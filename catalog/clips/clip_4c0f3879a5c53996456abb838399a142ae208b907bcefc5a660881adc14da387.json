@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_4c0f3879a5c53996456abb838399a142ae208b907bcefc5a660881adc14da387",
+  "sha256": "4c0f3879a5c53996456abb838399a142ae208b907bcefc5a660881adc14da387",
+  "bytes": 21652170,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "the-usual"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Single continuous live action shot, fixed camera, natural real time movement, dry physical comedy. Keep exact likenesses, costumes, hand-painted makeup and lighting from the reference. No cuts, zoom, transitions, speech, words, subtitles or music. A close portrait. The clown in this red restaurant booth takes a tiny, gracious seated bow to the other diners. He meets their gaze. His hand lowers briefly. Then he dips his chin and head forward, lowers his eyelids in a little deliberate bow and smoothly rolls his left wrist out in a single small elegant palm-up flourish just below his bow tie on screen right, then lifts his head and eyes to us again with a knowing trace of a closed-mouth smile. Complete this by second five. Keep the cream, his broad jaw, short thick neck and bow tie in shot, hand low and never over the face. Maintain the same expression and makeup. A roomful of other diners laughing out loud offscreen. He remains quite silent.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_f0da52e1e36ba70456a2d0b0152eda9c2a8287a85c1b0591e23279cdf7aefb37",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 125146,
+      "createdAt": "2026-12-14T17:47:56.567Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "7f13e55a2747c5c034cd45b85a44e34310f089ada95ec4c5248d730c02017936",
+          "bytes": 2754498,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "6d601c906fa24512bad7089712d151186671e635dcb651b4d53b587425aed03f"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}
