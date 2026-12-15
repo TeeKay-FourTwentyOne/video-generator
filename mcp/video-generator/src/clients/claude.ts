@@ -91,14 +91,20 @@ export interface ClaudeResponse {
   usage: { input_tokens: number; output_tokens: number };
 }
 
-/** Current text default is configurable; never pin new work to retired Opus 4. */
+/** Legacy operations only. Production QA is handled in the active session. */
+export function requireClaudeModel(model: unknown): string {
+  if (typeof model !== "string" || /sonnet/i.test(model) || !/^claude-(opus|haiku)-[a-z0-9-]+$/.test(model)) {
+    throw new Error("Sonnet and implicit Claude models are disabled. Perform production review in-session.");
+  }
+  return model;
+}
+
 export function claudeRequestBody(options: {
   model: string; maxTokens: number; system: string; messages: ClaudeMultimodalMessage[]; temperature?: number;
 }): Record<string, unknown> {
-  const body: Record<string, unknown> = { model: options.model, max_tokens: options.maxTokens,
+  const body: Record<string, unknown> = { model: requireClaudeModel(options.model), max_tokens: options.maxTokens,
     system: options.system, messages: options.messages };
-  // Sonnet 5.5 rejects non-default sampling parameters. Use its native adaptive behavior.
-  if (options.temperature !== undefined && options.model !== "claude-sonnet-5-5") body.temperature = options.temperature;
+  if (options.temperature !== undefined) body.temperature = options.temperature;
   return body;
 }
 
@@ -122,7 +128,7 @@ export async function callClaude(options: {
   const {
     system,
     messages,
-    model = process.env.VIDEO_CLAUDE_MODEL || (config.claudeModel as string) || "claude-sonnet-5-5",
+    model = process.env.VIDEO_CLAUDE_MODEL || (config.claudeModel as string),
     maxTokens = 2048,
     temperature = 0.7,
   } = options;
@@ -216,7 +222,7 @@ export async function callClaudeVision(options: {
   const {
     system,
     messages,
-    model = process.env.VIDEO_CLAUDE_MODEL || (config.claudeModel as string) || "claude-sonnet-5-5",
+    model = process.env.VIDEO_CLAUDE_MODEL || (config.claudeModel as string),
     maxTokens = 4096,
     temperature = 0.5,
     rateLimitConfig = {},

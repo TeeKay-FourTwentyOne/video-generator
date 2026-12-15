@@ -175,5 +175,4 @@ Hard cap **$10.00 for the life of the project**, enforced by
 `tools/veo-budget.py` (append-before-submit; ledger `data/veo-budget.tsv`;
 `status` subcommand). Final ledger 2026-08-17: **$2.64 committed** ($1.52 if
 the two RAI-blocked arms reconcile as unbilled — deferred, export lag).
-Anthropic-billed QA (clip-qa/frame-qa) is a separate ledger. Reconcile at
-project end with `tools/gcp/bq.cjs` (~5h+ lag).
+Historical QA charges remain in their original ledger. Current visual review runs in-session without a provider call.

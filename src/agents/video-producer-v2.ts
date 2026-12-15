@@ -9,6 +9,7 @@
  *   npx tsx video-producer-v2.ts idea.txt        # Process specific file
  *   npx tsx video-producer-v2.ts --instructions "Be experimental"
  */
+import { legacyClaudeModel } from "./lib/claude-model.js";
 import { query } from "@anthropic-ai/claude-agent-sdk";
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, renameSync, unlinkSync, existsSync } from "fs";
 import { dirname, resolve, join } from "path";
@@ -95,6 +96,7 @@ Respond with ONLY a JSON object:
   "reasoning": "<1-2 sentences>"
 }`,
     options: {
+      model: legacyClaudeModel(),
       settingSources: ["project"],
       cwd: PROJECT_ROOT,
     }
@@ -179,6 +181,7 @@ AVAILABLE VOICES:
 ${voiceList}
 Respond with ONLY the voice_id (nothing else).`,
     options: {
+      model: legacyClaudeModel(),
       settingSources: ["project"],
       cwd: PROJECT_ROOT,
     }

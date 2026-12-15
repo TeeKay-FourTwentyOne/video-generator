@@ -46,11 +46,13 @@ Veo drafts and even Quality renders sometimes contain object-materialization gli
 # Use the generation prompt as context to reduce false positives
 python3 tools/clip-qa.py data/workspace/shot5_norm.mp4 --context-file=/tmp/shot5_prompt.txt
 
-# Or fail loudly if anything high-severity is present (for automation)
+# Or set the threshold for recording findings
 python3 tools/clip-qa.py data/workspace/shot5_norm.mp4 --context-file=/tmp/shot5_prompt.txt --fail-on=high
 ```
 
-If `clip-qa` flags a prefix or suffix, use ffmpeg to trim to the reported `clean_ranges` before feeding the clip into splice. The splice tool's `--cut-b` parameter can also skip a dirty prefix on B: `splice render A.mp4 B.mp4 out.mp4 --cut-b=2.75`.
+Preparation exits 4 with a pending packet. Inspect every listed image in this session and record findings with `tools/session_qa.py` per `docs/craft/clip-acceptance-gate.md`. Use `--qa-dir` for private workspace evidence. No review API or automatic acceptance.
+
+If your review flags a prefix or suffix, use ffmpeg to trim to the reported `clean_ranges` before feeding the clip into splice. The splice tool's `--cut-b` parameter can also skip a dirty prefix on B: `splice render A.mp4 B.mp4 out.mp4 --cut-b=2.75`.
 
 After both checks, alignment detection is meaningful and the splice is clean.
 

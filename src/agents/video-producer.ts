@@ -11,6 +11,7 @@
  *   npx tsx video-producer.ts --instructions "Be experimental and take creative risks"
  */
 
+import { legacyClaudeModel } from "./lib/claude-model.js";
 import Anthropic from "@anthropic-ai/sdk";
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, renameSync, unlinkSync, existsSync } from "fs";
 import { dirname, resolve, basename, join } from "path";
@@ -200,7 +201,7 @@ async function interpretIdea(ideaText: string, instructions?: string): Promise<I
     : "";
 
   const response = await claude.messages.create({
-    model: "claude-sonnet-4-20250514",
+    model: legacyClaudeModel(),
     max_tokens: 1024,
     messages: [{
       role: "user",
@@ -325,7 +326,7 @@ async function selectVoice(
     .join(" | ");
 
   const response = await claude.messages.create({
-    model: "claude-sonnet-4-20250514",
+    model: legacyClaudeModel(),
     max_tokens: 512,
     messages: [{
       role: "user",

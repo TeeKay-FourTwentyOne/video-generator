@@ -14,7 +14,7 @@ It is also one of the easiest to **miss in QA**, because it is *transient* (≈0
 - **ffmpeg can't see it.** No scene-cut, no freeze, no black frame — the motion is continuous.
 - **A motion-strip eyeballed at sparse cadence misses it.** The double falls between your thumbnails, or shows in one frame that reads as motion blur.
 
-This skill is the dedicated catcher. It (1) builds a **motion-energy curve** for the clip, (2) finds the **high-motion window(s)** where clones happen, (3) **densely re-samples** them (~0.12s) so a transient double lands in several consecutive frames, and (4) runs a **duplication-specific, high-recall** vision pass that *counts the subject per frame* and rules out blur/reflection/shadow.
+This skill is the dedicated catcher. It (1) builds a **motion-energy curve** for the clip, (2) finds the **high-motion window(s)** where clones happen, (3) **densely re-samples** them (~0.12s) so a transient double lands in several consecutive frames, and (4) requires an in-session vision pass that *counts the subject per frame* and rules out blur/reflection/shadow.
 
 ## When to use
 
@@ -29,7 +29,7 @@ This skill is the dedicated catcher. It (1) builds a **motion-energy curve** for
 python3 tools/clone-check.py data/workspace/<proj>/clips/shotN.mp4 \
   --context="A man stands and crosses to the window. Exactly ONE man the whole time. No mirror." \
   --fail-on=medium
-# exit 3 → duplication at/above medium → decide treatment (trim or reroll); exit 0 → clean, accept
+# Exit 4 means review is pending.
 
 # Two intended characters? Tell it, so a real second person isn't flagged.
 python3 tools/clone-check.py clip.mp4 --expected=2 --context="Two dancers, a man and a woman."
@@ -45,10 +45,11 @@ python3 tools/clone-check.py clip.mp4 --whole --step=0.1
 | motion profile | extracts coarse frames (`--coarse-step`, 0.30s), computes mean abs pixel-diff vs the previous frame → an energy curve. Free, local. |
 | windowing | thresholds the curve at `median + K*MAD` (`--motion-k`, default 1.0). Contiguous hot samples merge into windows, padded by `--window-margin` (0.4s). |
 | dense sampling | re-samples inside the windows at `--step` (0.12s) with **accurate** timestamps, capped at `--max-frames` (48), prioritizing frames nearest the motion peak. |
-| vision | tiles dense frames into labeled grids (≤15 each) and asks Claude to **count distinct instances of the subject per frame** and flag count > expected, ruling out blur/reflection/shadow. |
+| vision | tiles dense frames into labeled grids (≤15 each) for you to **count distinct instances of the subject per frame** and flag count > expected, ruling out blur/reflection/shadow. |
 
 - **Catching more (high recall):** lower `--motion-k` (e.g. 0.5) to open more windows, or `--whole` to sample the entire clip. Lower `--step` (0.10) for sub-0.4s artifacts.
-- **Cost / speed:** the motion pass is free; the vision pass is Opus-billed (~$0.05–0.12/clip, 1–3 grids). `--model=sonnet` is cheaper but, as with clip-qa, treat a *clean* Sonnet result as advisory.
+
+Preparation exits 4 with a pending packet. Inspect every listed image in this session and record findings with `tools/session_qa.py` per `docs/craft/clip-acceptance-gate.md`. Use `--qa-dir` for private workspace evidence. No review API or automatic acceptance.
 
 ## Flags
 
@@ -62,14 +63,10 @@ python3 tools/clone-check.py clip.mp4 --whole --step=0.1
 | `--whole` | off | Ignore gating; densely sample the whole clip. |
 | `--max-frames=N` | 48 | Cap on dense frames (chunked into grids of 15). |
 | `--context[-file]` | — | Intent context: expected count + any intended 2nd character + presence/absence of a mirror. |
-| `--model / --model-id` | opus | Vision model. |
-| `--save-strip / --no-save-strip` | adjacent `<name>.clone-strip[-N].png` | Save the dense composite(s) — **look at these when a flag is ambiguous.** |
-| `--json` | off | JSON only. |
-| `--fail-on=LEVEL` | — | Exit 3 at/above `high\|medium\|any`. |
+| `--save-strip` | packet directory | Optional new PNG location. |
+| `--fail-on=LEVEL` | medium | Threshold for recording findings. |
 
-Exit codes match clip-qa: `0` clean · `1` API/internal · `2` usage · `3` doubling at/above `--fail-on`.
-
-## Output
+## Example in-session findings
 
 ```json
 {
@@ -97,7 +94,7 @@ Exit codes match clip-qa: `0` clean · `1` API/internal · `2` usage · `3` doub
 
 ## Disambiguation & known limits
 
-- **Motion blur is the main false-positive risk.** The prompt rules it out (a real clone has its *own* head and separately-posed limbs in a *different* position; blur is one head with a directional smear), and dense sampling helps — but when a flag is borderline, **open the saved `.clone-strip` and confirm two distinct bodies** before spending a reroll. (See the `clipqa-motionblur-falsepos` lesson.)
+- **Motion blur is the main false-positive risk.** The prompt rules it out (a real clone has its *own* head and separately-posed limbs in a *different* position; blur is one head with a directional smear), and dense sampling helps — but when a flag is borderline, **open the saved motion grids and confirm two distinct bodies** before spending a reroll. (See the `clipqa-motionblur-falsepos` lesson.)
 - **Reflections:** if the shot has a mirror / window-as-mirror / water, **say so in `--context`** so a legitimate reflection isn't read as a twin.
 - **Motion gating can miss a clone in a low-motion frame** (rare — clones ride motion). If a clip feels wrong but comes back clean, re-run with `--whole --step=0.1`.
 - **Single-clip only**, like clip-qa. Cross-shot continuity is `anchor-drift`/`splice`.

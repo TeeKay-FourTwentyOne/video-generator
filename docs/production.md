@@ -96,7 +96,6 @@ and no prices appear on it.
 ## Spend and recovery
 
 ```sh
-npm run film -- reserve data/workspace/my-film-v1 qa-budget "$QA_ALLOWANCE_USD" qa "Bounded QA allowance"
 npm run film -- submit data/workspace/my-film-v1 S01
 npm run film -- poll data/workspace/my-film-v1 S01 --wait   # keeps polling the same operation, never submits
 npm run film -- status data/workspace/my-film-v1
@@ -189,12 +188,14 @@ dated in the file); `reconcile-image WORKSPACE IMAGE_ID` does the same later for
 request. A rejected request with no usage record is reconciled by hand with the
 response as evidence.
 
-Reserve allowances **before** invoking legacy paid QA/audio/image helpers. Those
-scripts do not yet enforce this ledger themselves. Reconcile only from saved
+For authorized legacy audio or image helpers without ledger support, reserve
+the allowance before the request. Reconcile only from saved
 usage or billing evidence, and distinguish a token-price estimate from an invoice:
 
 ```sh
-npm run film -- reconcile data/workspace/my-film-v1 qa-budget "$EVIDENCED_SPEND_USD" "Saved usage totals and dated provider rates"
+npm run film -- reserve data/workspace/my-film-v1 audio-budget "$AUDIO_ALLOWANCE_USD" audio "Authorized external audio"
+# After the authorized request, with saved billing evidence
+npm run film -- reconcile data/workspace/my-film-v1 audio-budget "$EVIDENCED_SPEND_USD" "Saved usage totals and dated provider rates"
 ```
 
 `tools/veo-budget.py` and its historical pots remain intact for older productions;
@@ -253,13 +254,13 @@ same pose. The elapsed action must be explicit; unexplained changes still count
 as violations. Keep `across-cut` for adjacent frames and `within-clip` for anchors
 that the generator must interpolate. Neither adjacent mode accepts that allowance.
 
-Review source clips with intent context (including what must remain absent).
-Use the [clip acceptance guide](craft/clip-acceptance-gate.md), inspect flagged
-frames yourself, and preserve decisions under `qa/`. Run the Python QA scripts
-from the repository root (their default config path is relative); they log token
-usage to `data/cost-ledger.jsonl`, which is the evidence for reconciling a QA
-allowance. Their model replies are parsed leniently (`tools/qa_json.py`) so a
-stray quote in a note no longer discards a paid call. A decision has:
+Use the [clip acceptance guide](craft/clip-acceptance-gate.md) for in-session
+visual review. Do not use Sonnet, another external reviewer or an automatic
+fallback. The four Python helpers prepare private evidence offline. They need
+no review allowance, credentials or usage reconciliation. Exit 4 leaves
+review pending. Inspect every image, including dense motion windows, and
+record findings with `tools/session_qa.py`. Keep the separate editorial
+decision in `qa/` with its source hash and exact frame range.
 
 ```json
 {
@@ -441,8 +442,9 @@ a new one. The existing creative primitives remain available there. Their schema
 are not a promise that every historical production route is currently qualified.
 See [architecture.md](architecture.md) and [repository-review-2026-10.md](repository-review-2026-10.md).
 
-The shared Claude client defaults to `claude-sonnet-5-5`; override using
-`VIDEO_CLAUDE_MODEL`, local `claudeModel` configuration, or an explicit call model.
-It omits unsupported sampling parameters for Sonnet 5.5. The Python vision helpers
-default to their Sonnet 5.5 shortcut and retain `--model-id` overrides. Qualify a
-replacement on a saved, representative film defect before changing the default.
+The legacy Claude client rejects Sonnet and has no default. Legacy operations
+require separate authorization and a specific Opus or Haiku model ID supplied
+by the caller, `VIDEO_CLAUDE_MODEL` or local `claudeModel` configuration. This
+client is outside the in-session review workflow. For direction checks, run
+`tools/motion-direction.py` locally without `--vlm` and interpret the optical flow
+and annotated image in the active session.

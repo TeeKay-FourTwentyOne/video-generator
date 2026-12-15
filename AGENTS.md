@@ -81,6 +81,11 @@ ledger, not a clerk with a camera.
   reason to generate again: recover the existing operation first.
 - Prefer local work for exact timing, sound mixing, typography and compositing.
   Model choice serves the shot; do not impose a paid draft pass or a global style.
+- Do not use Sonnet in this repository. Perform visual QA in the active session
+  without a separate provider call or paid fallback. Follow
+  `docs/craft/clip-acceptance-gate.md` for reference, continuity, anomaly and
+  motion checks. The four helpers prepare evidence only. Exit 4 means pending.
+  Inspect the actual images and record findings before deciding acceptance.
 - Review the assembled joins in every film before native delivery with the shared
   `review-video-joins` skill. Inspect exact frames and motion context, preserve
   intentional cuts, and recheck affected joins after revisions and finishing.

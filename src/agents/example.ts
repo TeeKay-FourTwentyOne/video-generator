@@ -8,6 +8,7 @@
  *   - npm install in this directory
  */
 
+import { legacyClaudeModel } from "./lib/claude-model.js";
 import Anthropic from "@anthropic-ai/sdk";
 
 async function main() {
@@ -17,7 +18,7 @@ async function main() {
   console.log("Querying agent...\n");
 
   const response = await client.messages.create({
-    model: "claude-sonnet-4-20250514",
+    model: legacyClaudeModel(),
     max_tokens: 4096,
     messages: [
       {

@@ -22,7 +22,7 @@ change legible. Choose shot scale, duration and local/generated technique for th
 beat. A generated clip is raw material; the edit is the film.
 
 Use the user's active authorization for scope, aspect, duration, budget and
-providers. Initialize one all-in budget per authorization. Include images, QA,
+providers. Initialize one all-in budget per authorization. Include images,
 audio and storage in that pot. Never reinterpret leftover money from another film
 as permission. An existing authorization is not a reason to ask again.
 
@@ -63,8 +63,12 @@ human acceptance, silence or artistic approval.
 For acceptance, use `docs/craft/clip-acceptance-gate.md`: technical decode,
 contextual visual review, dense inspection of motion/transfer windows, then a
 keep/edit-around/reject decision tied to the source hash and clean frame range.
-Existing paid QA scripts need a prior allowance and usage reconciliation. Tool
-confidence cannot replace inspecting its flagged frames.
+Do not use Sonnet. Review visuals yourself in this session without any paid
+review API. Run frame-qa and anchor-drift before motion, clip-qa for general
+anomalies and clone-check on every shot with subject motion. These local tools
+return exit 4 with a pending packet. Open every image, inspect suspect frames
+at full resolution and record findings with `tools/session_qa.py` as described
+in the gate. Leave missing or uninspected evidence pending. No automatic rerolls.
 
 Build an integer-frame edit with explicit source/audio hashes into a new version.
 Before every film's first native delivery, apply the shared

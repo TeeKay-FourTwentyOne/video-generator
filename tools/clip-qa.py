@@ -1,62 +1,19 @@
 #!/usr/bin/env python3
+"""Sample a clip at regular intervals for visual anomaly review.
+
+Prepare evidence offline. Exit 4 means in-session inspection is still required.
+See docs/craft/clip-acceptance-gate.md for review and recording instructions.
 """
-clip-qa.py — scan a video clip for visual anomalies via Claude vision.
-
-Use after any Veo generation (or before splicing) to catch object-continuity
-glitches, physics violations, morphing, flicker — the kind of failures that
-don't show up in ffmpeg's scene/freeze/black-frame detectors.
-
-Strategy: extract N frames evenly spaced across the clip, composite them into
-a labeled grid image, send to Claude with a vision prompt asking for anomaly
-identification + clean-range recommendations. Returns structured JSON.
-
-Usage
-  python3 tools/clip-qa.py <video> [flags]
-
-Flags
-  --frames=N           Number of frames to extract (default: dur/0.3, 8–24).
-  --model=opus|sonnet  Shortcut for Claude model (default: sonnet).
-  --model-id=NAME      Full Claude model ID (overrides --model).
-  --save-strip=PATH    Save the frame composite (default: adjacent to video as <name>.qa-strip.png).
-  --no-save-strip      Don't save the composite at all.
-  --json               Emit JSON to stdout; suppress human summary.
-  --config=PATH        data/config.json override (for claudeKey).
-  --context=TEXT       Intent context (usually the generation prompt).
-  --context-file=PATH  Read intent context from a file.
-  --fail-on=LEVEL      Exit non-zero if any anomaly at or above severity LEVEL (high | medium | any).
-  --retries=N          API retries on transient errors (default: 3).
-
-Exit codes
-  0 — no anomalies at or above --fail-on
-  1 — internal/API failure
-  2 — usage error
-  3 — anomalies detected meeting --fail-on threshold (only if --fail-on used)
-"""
-
 import argparse
-import base64
-import json
+import math
 import os
 import subprocess
 import sys
 import tempfile
-import time
-import urllib.error
-import urllib.request
 
-try:
-    from PIL import Image, ImageDraw, ImageFont
-except ImportError:
-    print(json.dumps({"error": "Missing Pillow: pip install Pillow"}))
-    sys.exit(1)
+from PIL import Image, ImageDraw, ImageFont
 
-
-# Claude model shortcuts — update as newer versions ship.
-MODEL_SHORTCUTS = {
-    "opus": "claude-opus-4-5-20251101",
-    "sonnet": "claude-sonnet-5-5",
-    "haiku": "claude-haiku-4-5-20251001",
-}
+import session_qa
 
 
 CONTEXT_PREFIX = """INTENT CONTEXT — what this clip is supposed to show:
@@ -173,135 +130,20 @@ def make_strip(frames, out_path: str, cols: int = 4):
         y = r * (thumb_h + label_h)
         canvas.paste(img.resize((thumb_w, thumb_h), Image.LANCZOS), (x, y))
         draw.text((x + 4, y + thumb_h + 3), f"t={f['t']}s", fill=(255, 255, 255), font=font)
-    canvas.save(out_path)
+    with out_path.open("xb") as stream:
+        canvas.save(stream, format="PNG")
     return canvas.size
 
-
-# ---------- config / auth ----------
-
-def load_api_key(config_path: str):
-    if not os.path.exists(config_path):
-        raise SystemExit(f"config not found: {config_path}")
-    with open(config_path) as f:
-        cfg = json.load(f)
-    key = cfg.get("claudeKey") or cfg.get("anthropicKey")
-    if not key:
-        raise SystemExit("claudeKey / anthropicKey not set in config")
-    return key
-
-
-# ---------- Claude API with retries ----------
-
-RETRYABLE_STATUS = {408, 429, 500, 502, 503, 504, 529}
-
-
-def call_claude(strip_path: str, api_key: str, model: str, interval: float,
-                context: str | None, retries: int = 3) -> str:
-    with open(strip_path, "rb") as f:
-        b64 = base64.b64encode(f.read()).decode()
-    context_block = CONTEXT_PREFIX.format(context=context.strip()) if context else ""
-    prompt = ANOMALY_PROMPT_TEMPLATE.format(interval=interval, context_block=context_block)
-    payload = {
-        "model": model,
-        "max_tokens": 2000,
-        "messages": [{
-            "role": "user",
-            "content": [
-                {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
-                {"type": "text", "text": prompt},
-            ],
-        }],
-    }
-    body = json.dumps(payload).encode()
-
-    for attempt in range(retries + 1):
-        req = urllib.request.Request(
-            "https://api.anthropic.com/v1/messages",
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "x-api-key": api_key,
-                "anthropic-version": "2023-06-01",
-            },
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=180) as resp:
-                data = json.load(resp)
-            break
-        except urllib.error.HTTPError as e:
-            if e.code in RETRYABLE_STATUS and attempt < retries:
-                delay = min(30, 2 ** attempt)
-                err = e.read().decode()[:200]
-                sys.stderr.write(f"[clip-qa] HTTP {e.code} (attempt {attempt+1}/{retries+1}); retrying in {delay}s: {err}\n")
-                time.sleep(delay)
-                continue
-            raise SystemExit(f"Claude API error {e.code}: {e.read().decode()}")
-        except urllib.error.URLError as e:
-            if attempt < retries:
-                delay = min(30, 2 ** attempt)
-                sys.stderr.write(f"[clip-qa] network error (attempt {attempt+1}/{retries+1}); retrying in {delay}s: {e}\n")
-                time.sleep(delay)
-                continue
-            raise SystemExit(f"Network error contacting Claude: {e}")
-
-    try:
-        import costlog
-        costlog.log_call("clip-qa", data, strip_path)
-    except Exception:
-        pass
-
-    parts = data.get("content", [])
-    text = next((p.get("text") for p in parts if p.get("type") == "text"), None)
-    if not text:
-        raise SystemExit(f"No text in Claude response: {json.dumps(data)[:500]}")
-    return text
-
-
-def extract_json(text: str) -> dict:
-    """Shared lenient parser (tools/qa_json.py): strict first, then conservative repair."""
-    import os, sys
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from qa_json import lenient_loads
-    try:
-        return lenient_loads(text)
-    except ValueError as e:
-        raise SystemExit(str(e))
-
-
-# ---------- exit-code logic ----------
-
-SEVERITY_ORDER = {"low": 1, "medium": 2, "high": 3}
-
-
-def meets_fail_threshold(anomalies, level: str) -> bool:
-    if level == "any":
-        return bool(anomalies)
-    threshold = SEVERITY_ORDER.get(level)
-    if threshold is None:
-        return False
-    return any(SEVERITY_ORDER.get(a.get("severity", "low"), 1) >= threshold for a in anomalies)
-
-
-# ---------- main ----------
 
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("video")
     p.add_argument("--frames", type=int, default=None)
-    p.add_argument("--model", default="sonnet", choices=list(MODEL_SHORTCUTS.keys()))
-    p.add_argument("--model-id", default=None, help="Override with a full Claude model ID.")
-    p.add_argument("--save-strip", default=None)
-    p.add_argument("--no-save-strip", action="store_true")
-    p.add_argument("--json", action="store_true")
-    p.add_argument("--config", default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "config.json"))
     p.add_argument("--context", default=None,
                    help="Intent context (often the generation prompt). Helps distinguish deliberate state changes from glitches.")
     p.add_argument("--context-file", default=None,
                    help="Read intent context from a file (useful for long prompts).")
-    p.add_argument("--fail-on", default=None, choices=["high", "medium", "any"],
-                   help="Exit with code 3 if any anomaly meets this severity threshold.")
-    p.add_argument("--retries", type=int, default=3)
+    session_qa.add_options(p, video=True)
     args = p.parse_args()
 
     context = args.context
@@ -312,66 +154,24 @@ def main():
     if not os.path.exists(args.video):
         raise SystemExit(f"video not found: {args.video}")
 
-    api_key = load_api_key(args.config)
+    source = session_qa.file_info(args.video, "video")
     dur = probe_duration(args.video)
+    if not math.isfinite(dur) or dur <= 0:
+        p.error("expected a positive duration")
+    context_block = CONTEXT_PREFIX.format(context=context.strip()) if context else ""
+    if args.frames is not None and args.frames < 1:
+        p.error("--frames must be positive")
     count = args.frames or max(8, min(24, int(round(dur / 0.3))))
     interval = dur / count
-    model = args.model_id or MODEL_SHORTCUTS[args.model]
-
-    # Default strip path: adjacent to video unless --no-save-strip
-    if args.no_save_strip:
-        strip_path_pref = None
-    elif args.save_strip:
-        strip_path_pref = args.save_strip
-    else:
-        base = os.path.splitext(args.video)[0]
-        strip_path_pref = f"{base}.qa-strip.png"
-
-    sys.stderr.write(f"[clip-qa] {args.video} ({dur:.2f}s): {count} frames every {interval:.2f}s, model={model}\n")
-
+    directory = session_qa.review_dir(args, "clip-qa", args.video)
+    strip = args.save_strip or directory / "overview.png"
     with tempfile.TemporaryDirectory() as tmp:
         frames, _ = extract_frames(args.video, count, tmp)
-        strip_path = strip_path_pref or os.path.join(tmp, "strip.png")
-        w, h = make_strip(frames, strip_path)
-        sys.stderr.write(f"[clip-qa] strip {w}x{h} → {strip_path}\n")
-        response = call_claude(strip_path, api_key, model, interval, context, retries=args.retries)
-
-    parsed = extract_json(response)
-    parsed["_meta"] = {
-        "video": args.video,
-        "duration": round(dur, 2),
-        "frames_analyzed": count,
-        "interval_seconds": round(interval, 3),
-        "model": model,
-        "strip": strip_path_pref,
-        "context_provided": bool(context),
-    }
-
-    anomalies = parsed.get("anomalies") or []
-
-    if args.json:
-        print(json.dumps(parsed, indent=2))
-    else:
-        # Human-readable: summary first, then JSON, so eyeballs get the headline.
-        print(json.dumps(parsed, indent=2))
-        print()
-        if anomalies:
-            by_sev = {"high": 0, "medium": 0, "low": 0}
-            for a in anomalies:
-                by_sev[a.get("severity", "low")] = by_sev.get(a.get("severity", "low"), 0) + 1
-            sev_summary = ", ".join(f"{k}={v}" for k, v in by_sev.items() if v)
-            print(f"⚠ {len(anomalies)} anomaly(s) detected — {sev_summary}")
-        else:
-            print("✓ No anomalies detected")
-        if parsed.get("clean_ranges"):
-            ranges = ", ".join(f"[{r['start']:.2f}, {r['end']:.2f}]" for r in parsed["clean_ranges"])
-            print(f"  clean: {ranges}")
-        print(f"  recommendation: {parsed.get('recommendation', '?')}")
-        if strip_path_pref:
-            print(f"  strip: {strip_path_pref}")
-
-    if args.fail_on and meets_fail_threshold(anomalies, args.fail_on):
-        sys.exit(3)
+        make_strip(frames, strip)
+    prompt = ANOMALY_PROMPT_TEMPLATE.format(interval=interval, context_block=context_block)
+    session_qa.prepare(directory, "clip-qa", args, [(strip, "overview")], prompt,
+                       source=source, duration=dur, interval=interval,
+                       timestamps=[f["t"] for f in frames])
 
 
 if __name__ == "__main__":

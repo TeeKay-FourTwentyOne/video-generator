@@ -21,12 +21,13 @@ def main():
     for name,extra in [('clip-qa',[]),('clone-check',['--expected',str(shot['expected'])])]:
         out=q/f'{id}-{name}.json'
         if out.exists() and out.stat().st_size:continue
-        command=[sys.executable,str(ROOT/f'tools/{name}.py'),str(clip),f'--context-file={RUN}/prompts/{id}.txt','--json','--fail-on=medium','--retries=0',*extra]
+        command=[sys.executable,str(ROOT/f'tools/{name}.py'),str(clip),f'--context-file={RUN}/prompts/{id}.txt','--json','--fail-on=medium','--qa-dir',str(q),*extra]
         with out.open('w') as output:
             result=subprocess.run(command,stdout=output,stderr=subprocess.PIPE,text=True,cwd=ROOT)
         results[name]=result.returncode
-        if result.returncode not in (0,3):
+        if result.returncode != 4:
             (q/f'{id}-{name}-error.txt').write_text(result.stderr)
-    print(json.dumps({'shot':id,'checks':results,'verdict':'Inspect saved reports and frames; no auto acceptance or reroll'}))
+    print(json.dumps({'shot':id,'checks':results,'verdict':'Inspect saved reports and frames before accepting'}))
+    raise SystemExit(1 if any(code != 4 for code in results.values()) else 4)
 
 if __name__=='__main__':main()

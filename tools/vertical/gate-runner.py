@@ -8,9 +8,8 @@ Per generated clip (status "generated"), in order:
   4. clone-check       tools/clone-check.py (only shots with motion:true) --expected=N
   5. dialogue          marked "pending-mcp" — transcribe via MCP at build (no local whisper)
 
-Writes verdicts into the manifest and emits <ws>/gate-report.md: per clip, the
-flags + strips + a recommended treatment on the keep / edit-around / reroll
-ladder. THE GATE NEVER REROLLS — recommendations only (no-auto-reroll doctrine).
+Writes pending packet paths into the manifest and gate-report.md.
+Inspect every image and record the review in-session before accepting the clip.
 
 Flags: --shot ID (one clip) · --no-api (skip 3+4: plumbing test) · --fail-on=LEVEL
 """
@@ -77,22 +76,24 @@ def gate_shot(s, ws, args, report):
         report.append("- clip-qa / clone-check: SKIPPED (--no-api)")
         return
 
-    # 3. clip-qa
-    ctx = s.get("qa_context", "")
-    q = sh(["python3", "tools/clip-qa.py", os.path.join(ws, s["clip"]),
-            f"--context={ctx}", f"--fail-on={args.fail_on}", "--json"])
-    v["clip_qa"] = {"exit": q.returncode, "out": q.stdout[-2000:]}
-    report.append(f"- clip-qa: exit {q.returncode}"
-                  + (" (FLAGGED — see strip)" if q.returncode == 3 else ""))
-
-    # 4. clone-check on motion shots
+    # 3–4. Extraction only. Never infer acceptance from an exit code.
+    checks = [("clip-qa", [])]
     if s.get("motion"):
-        c = sh(["python3", "tools/clone-check.py", os.path.join(ws, s["clip"]),
-                f"--expected={s.get('expected_subjects', 1)}",
-                f"--context={ctx}", f"--fail-on={args.fail_on}", "--json"])
-        v["clone_check"] = {"exit": c.returncode, "out": c.stdout[-2000:]}
-        report.append(f"- clone-check: exit {c.returncode}"
-                      + (" (FLAGGED — full-res frames are the arbiter)" if c.returncode == 3 else ""))
+        checks.append(("clone-check", [f"--expected={s.get('expected_subjects', 1)}"]))
+    s["status"] = "needs-review"
+    for tool, extra in checks:
+        result = sh([sys.executable, f"tools/{tool}.py", os.path.join(ws, s["clip"]),
+                     f"--context={s.get('qa_context', '')}", f"--fail-on={args.fail_on}",
+                     "--qa-dir", os.path.join(ws, "qa"), *extra])
+        record = {"exit": result.returncode}
+        if result.returncode == 4:
+            record["packet"] = json.loads(result.stdout)["packet"]
+            report.append(f"- {tool} needs review in `{record['packet']}`")
+        else:
+            s["status"] = "qa-error"
+            record["error"] = result.stderr[-2000:]
+            report.append(f"- {tool} failed (exit {result.returncode})")
+        v[tool.replace("-", "_")] = record
 
     # 5. dialogue
     if s.get("dialogue"):
@@ -101,8 +102,6 @@ def gate_shot(s, ws, args, report):
         dtext = dlg["text"] if isinstance(dlg, dict) else dlg
         report.append(f"- dialogue: transcribe via MCP against: \"{dtext}\"")
 
-    flagged = v["clip_qa"]["exit"] == 3 or v.get("clone_check", {}).get("exit") == 3
-    s["status"] = "flagged" if flagged else "gated-pass"
     report.append(f"- **status: {s['status']}**")
 
 
@@ -137,9 +136,14 @@ def main():
 
     report = [f"# Gate report — {manifest['slug']}", QA_LADDER]
     todo = [s for s in manifest["shots"]
-            if s.get("clip") and s.get("status") in ("generated", "flagged", "gated-noapi")
+            if s.get("clip") and s.get("status") in ("generated", "flagged", "gated-noapi", "qa-error")
             and (not args.shot or s["id"] == args.shot)]
     if not todo:
+        remaining = [s for s in manifest["shots"] if s.get("status") == "needs-review"
+                     and (not args.shot or s["id"] == args.shot)]
+        if remaining:
+            print("Pending in-session review:", ", ".join(s["id"] for s in remaining))
+            return 4
         print("no generated clips to gate")
         return
     for s in todo:
@@ -152,6 +156,10 @@ def main():
     with open(rp, "w") as f:
         f.write("\n".join(report) + "\n")
     print(f"wrote {rp}")
+    if any(s["status"] == "qa-error" for s in todo):
+        return 1
+    if any(s["status"] == "needs-review" for s in todo):
+        return 4
 
 
 if __name__ == "__main__":

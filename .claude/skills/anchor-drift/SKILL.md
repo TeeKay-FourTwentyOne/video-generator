@@ -33,7 +33,7 @@ Skip it when nothing in the shot is meant to be static (a fully organic, freely-
 
 ## The tool
 
-`tools/anchor-drift.py` sends the frame pair to Claude vision with a **static spec** (what must not change) and a **motivated spec** (what's allowed to move, and its mover). It returns, per differing object: the change type, predicted artifact, severity, and the concrete frame fix. Differences caused by a listed mover (e.g. a gripper carrying an object) are deliberately NOT flagged.
+Compare the listed frame pair against the static and motivated specifications. For each unexplained difference record the predicted artifact, severity and concrete fix. Use return-shot mode only with explicit elapsed action.
 
 ```bash
 # within a clip — the placed copies must hold; only a gripper-carried copy may move
@@ -48,7 +48,7 @@ python3 tools/anchor-drift.py SHOTN_LAST.png SHOTN1_FIRST.png --mode=across-cut 
   --motivated="the gripper arm" --fail-on=medium
 ```
 
-Exit codes: `0` pass · `3` violation at/above `--fail-on` · `1` API error · `2` usage error. Use `--json` for machine output. Default model is opus (most reliable for visual diffs); Claude-billed, ~$0.02–0.05/call.
+Preparation exits 4 with a pending packet. Inspect every listed image in this session and record findings with `tools/session_qa.py` per `docs/craft/clip-acceptance-gate.md`. Use `--qa-dir` for private workspace evidence. No review API or automatic acceptance.
 
 **Write good specs.** The `--static` list is what makes it work — name the inert objects and that their *count and positions* must hold. The `--motivated` list prevents false positives — name every legitimate mover and what it carries, so the tool doesn't flag the gripper (or a walking character, a falling object, etc.). With no specs it still runs but flags any unexplained motion, which over-reports.
 

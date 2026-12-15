@@ -9,6 +9,7 @@
  *   npx tsx project-reviewer.ts <project_id or path>
  */
 
+import { legacyClaudeModel } from "./lib/claude-model.js";
 import { query } from "@anthropic-ai/claude-agent-sdk";
 import { readFileSync, readdirSync } from "fs";
 import { dirname, resolve, join } from "path";
@@ -60,6 +61,7 @@ Provide:
 
 Be concise. Focus on actionable observations.`,
     options: {
+      model: legacyClaudeModel(),
       settingSources: ["project"],
       cwd: PROJECT_ROOT
     }

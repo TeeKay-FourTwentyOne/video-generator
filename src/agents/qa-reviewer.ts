@@ -12,6 +12,7 @@
  *   npx tsx qa-reviewer.ts --project-id <id>            # Review by ID
  */
 
+import { legacyClaudeModel } from "./lib/claude-model.js";
 import { query } from "@anthropic-ai/claude-agent-sdk";
 import { readFileSync, readdirSync, existsSync } from "fs";
 import { dirname, resolve, join } from "path";
@@ -102,6 +103,7 @@ Respond with ONLY a JSON object:
   "suggestions": ["<actionable improvement 1>", "<improvement 2>"]
 }`,
     options: {
+      model: legacyClaudeModel(),
       settingSources: ["project"],
       cwd: PROJECT_ROOT
     }
@@ -190,6 +192,7 @@ Respond with ONLY a JSON object:
   "suggestions": ["<actionable improvement 1>", "<improvement 2>"]
 }`,
     options: {
+      model: legacyClaudeModel(),
       settingSources: ["project"],
       cwd: PROJECT_ROOT
     }

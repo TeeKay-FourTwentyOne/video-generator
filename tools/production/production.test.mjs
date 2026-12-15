@@ -95,11 +95,15 @@ test('concurrent processes cannot over-reserve the same allocation', async t => 
   assert.equal(results.filter(r => r.status === 'fulfilled').length, 1);
   assert.equal(budgetSummary(readLedger(p)).committedUsd, 1.6);
 });
-test('current Claude request omits unsupported sampling and keeps vision content', () => {
+test('Claude requests reject missing models, aliases and Sonnet before transport', () => {
   const messages = [{ role: 'user', content: [{ type: 'text', text: 'Describe only visible facts.' }] }];
-  const body = claudeRequestBody({ model: 'claude-sonnet-5-5', maxTokens: 2000, system: 'Review', messages, temperature: .2 });
-  assert.ok(!Object.hasOwn(body, 'temperature')); assert.deepEqual(body.messages, messages);
-  assert.equal(claudeRequestBody({ model: 'legacy-model', maxTokens: 100, system: 'Review', messages, temperature: .2 }).temperature, .2);
+  const request = model => claudeRequestBody({ model, maxTokens: 2000, system: 'Review', messages, temperature: .2 });
+  for (const model of [undefined, '', 'default', 'sonnet', 'Claude-Sonnet-5-5', 'claude-3-5-sonnet-latest', 'claude-sonnet-4-6']) {
+    assert.throws(() => request(model), /disabled/);
+  }
+  const body = request('claude-opus-4-7');
+  assert.deepEqual(body.messages, messages);
+  assert.equal(body.temperature, .2);
 });
 test('image usage reconciles to a dated list-price estimate and refuses records without counts', () => {
   const usage = { promptTokenCount: 257, candidatesTokenCount: 1120, thoughtsTokenCount: 418,

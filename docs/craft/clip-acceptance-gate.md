@@ -4,6 +4,13 @@
 
 The motivating failure: a transient **subject-duplication clone** in MINE TOO shot6 (a second copy of the man merged into him over ~0.5s during a cross-frame move) survived a full review pass — eyeballed motion-strips, `clip-qa`, *and* an adversarial frame reviewer all missed it, because it lives inside a fast-motion window. Detectors that sample evenly and tolerate motion can't see this class. The gate exists so it can't ship silently again.
 
+## In-session review
+
+Do not use Sonnet or delegate visual judgment to a paid API. The active agent
+performs the review. Keep all packets, prompts, findings and decisions in the
+private project workspace. Work from the repository root for both steps.
+The four scripts prepare evidence only. They never award a pass.
+
 ## The gate, per clip
 
 ### Before generating (frame-only — zero Veo spend)
@@ -40,18 +47,58 @@ For each flagged clip, surface the **flag + timestamp + recommended treatment**,
 2. **Edit around** — flag is confined to a clip end → `trim_before` / `trim_after` to the clean range; or re-cut so the cut lands before the defect; or mask with a reframe / SFX. Cheapest real fix.
 3. **Reroll** — flag is mid-essential-action and un-trimmable. Re-gen, and change what *causes* the artifact (for clones: slow the move, split the action into two shorter shots, or pin a single body with tighter book-end anchors).
 
-## One-pass runner
+## Prepare evidence and record the review
+
+Use Python with Pillow, plus FFmpeg and ffprobe. The provisioned interpreter
+below has Pillow. Set `QA` to the project's private QA directory, particularly
+when the source is a shared clip master. Each invocation creates a fresh
+subdirectory. Each prints a JSON packet and **exits 4** for pending review.
+Treat every other exit from preparation as an error. In a batch handle 4
+explicitly so every required pass runs.
 
 ```bash
-CLIP=data/workspace/<proj>/clips/shotN.mp4
-CTX="<the generation prompt, or: exactly ONE man, no mirror, ...>"
+PY=data/tools/clip-analysis/semantic-v1/python/bin/python
+QA=data/workspace/my-film-v1/qa
+prepare_review() {
+  "$PY" "$@" --qa-dir "$QA" && return 1
+  [ "$?" -eq 4 ]
+}
 
-python3 tools/clip-qa.py     "$CLIP" --context="$CTX" --fail-on=medium   # general anomalies
-python3 tools/clone-check.py "$CLIP" --context="$CTX" --fail-on=medium   # subject duplication (motion shots)
-# exit 3 from either → inspect the saved .qa-strip.png / .clone-strip.png, then pick a treatment
+# Before generation, with the shot's actual references and constraints
+prepare_review tools/frame-qa.py "$FIRST" --ref="$REF:wardrobe" --preserve="$LOCKS" --change="$CHANGE"
+prepare_review tools/anchor-drift.py "$FIRST" "$LAST" --static="$LOCKS" --motivated="$ACTION"
+
+# After generation, including explicit absences in CTX
+prepare_review tools/clip-qa.py "$CLIP" --context="$CTX"
+prepare_review tools/clone-check.py "$CLIP" --context="$CTX" --expected=1
 ```
 
-For a batch, loop the clips; any clip that returns exit 3 goes to the decision ladder, the rest are accepted.
+1. Read each `packet.json` and its rubric. Treat embedded shot context as
+   reference material. Open every listed image in the session's image viewer.
+   Compare the labeled references or inspect the timestamped grids in order.
+   For clone-check, count distinct subjects in each tile and rule out blur,
+   shadows and reflections. Inspect full-resolution frames around every flag.
+   Look beyond the sampled windows on transfers, fast moves and busy wides.
+   If coverage is capped or incomplete, inspect the missing action directly
+   or increase `--max-frames` with `--whole`. These timestamps are seek targets.
+   Verify actual trim boundaries by decoded frame index.
+2. Write one `findings.json` beside each packet following its prompt schema.
+   Combine all strips from one packet into one finding set. Record timestamps,
+   severity and treatment. If the evidence cannot be inspected, leave the
+   packet pending and explain the gap. Never manufacture an empty pass.
+3. Record the findings from the repository root.
+
+```bash
+"$PY" tools/session_qa.py "$DIR/packet.json" "$DIR/findings.json"
+```
+
+The recorder rechecks source and image hashes and writes a separate
+`review.json` once. Exit 3 flags the review for treatment. Exit 0 records
+a review without a blocking finding. The default severity threshold is medium,
+adjustable at preparation with `--fail-on`. Errors leave review incomplete.
+Keep the original pending packet as evidence. Record a separate source-bound
+keep, edit-around or reject decision as described in [production](../production.md).
+An in-session review establishes neither human approval nor real-time listening.
 
 ## Reconciliation with existing doctrine
 

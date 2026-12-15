@@ -90,7 +90,7 @@ python3 tools/frame-qa.py <generated_frame.png> \
   --fail-on=high
 ```
 
-If frame-qa returns `verdict: reroll`, regenerate the frame with a prompt adjusted to address the specific issues.
+Preparation exits 4 with a pending packet. Inspect every listed image in this session and record findings with `tools/session_qa.py` per `docs/craft/clip-acceptance-gate.md`. Use `--qa-dir` for private workspace evidence. No review API or automatic acceptance.
 
 ### 3. Generate the last frame
 
@@ -168,6 +168,6 @@ Per shot, book-ending adds:
 - ~2 nano-banana calls (Pro at ~$0.13/image @ 1–2K) = ~$0.26 in frame gen
 - 1 Veo call (Fast 4s 720p = $0.60; Quality 8s 1080p = $3.20)
 
-Frame-qa calls are Claude API, cheap (~$0.02 per call with Opus + 2 refs).
+Frame review runs in-session without a separate provider charge.
 
 A 3-shot gag (2 frames × 3 shots + 3 Veos) at Fast = ~$2.60.  At Quality = ~$11. Frame re-rolls are the cheap lever; avoid Veo re-rolls.

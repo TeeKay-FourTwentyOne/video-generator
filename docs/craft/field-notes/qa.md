@@ -3,8 +3,15 @@
 Gate: `../clip-acceptance-gate.md`. Tools: `tools/frame-qa.py`, `tools/anchor-drift.py`,
 `tools/clip-qa.py`, `tools/clone-check.py`, `tools/seam-check.py`.
 
-### The scripts bill the Anthropic API and log it
-Each call logs token usage to `data/cost-ledger.jsonl` through `tools/costlog.py`;
+### In-session review of the saved MINE TOO defect
+The dense strips for the original shot 6 expose a second head and independent
+arms at 1.85–2.33 seconds. A full-resolution crop confirmed the overlap. The
+replacement take showed one man in its sampled motion window. This is a single
+regression case. Keep checking full-resolution frames and playback.
+Source: Codex · 2026-12-15
+
+### Historical billing before in-session review
+Each legacy call logged token usage to `data/cost-ledger.jsonl` through `tools/costlog.py`;
 that file is the evidence for reconciling a QA allowance in the production ledger.
 At Sonnet 5.5 prices a clip scan costs about one to two cents, a three-image
 frame-qa about four. They resolve `data/config.json` relative to the repository

@@ -7,6 +7,7 @@ Supports configurable coherence levels from pure dream logic to strict narrative
 
 import json
 import os
+import re
 from dataclasses import dataclass, field
 from typing import Optional
 from datetime import datetime
@@ -68,8 +69,11 @@ class NarrativeState:
 class Selector:
     """LLM-based clip selector."""
     
-    def __init__(self, manifest: ManifestLoader, model: str = "claude-sonnet-4-20250514"):
+    def __init__(self, manifest: ManifestLoader, model: Optional[str] = None):
         self.manifest = manifest
+        model = model if model is not None else os.environ.get("VIDEO_CLAUDE_MODEL", "")
+        if "sonnet" in model.lower() or not re.fullmatch(r"claude-(opus|haiku)-[a-z0-9-]+", model):
+            raise ValueError("Sonnet and implicit Claude models are disabled.")
         self.model = model
         self.client = anthropic.Anthropic()  # Uses ANTHROPIC_API_KEY env var
         self.state = NarrativeState()

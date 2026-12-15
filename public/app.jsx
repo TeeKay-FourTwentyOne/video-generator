@@ -1,5 +1,14 @@
 const { useState, useEffect } = React;
 
+// Legacy browser workflow. Never fall back to a paid model.
+function legacyClaudeModel() {
+  const model = window.VIDEO_CLAUDE_MODEL;
+  if (typeof model !== 'string' || /sonnet/i.test(model) || !/^claude-(opus|haiku)-[a-z0-9-]+$/.test(model)) {
+    throw new Error('Sonnet and implicit Claude models are disabled. Perform production review in-session.');
+  }
+  return model;
+}
+
 const HOLD_MUSIC_PROJECT = {
   project_id: "hold_music_v1",
   title: "HOLD MUSIC",
@@ -373,7 +382,7 @@ function VideoPipelineControl() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
+          model: legacyClaudeModel(),
           max_tokens: 1500,
           messages: [{
             role: 'user',
@@ -557,7 +566,7 @@ Respond with ONLY valid JSON, no markdown, no explanation:
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
+          model: legacyClaudeModel(),
           max_tokens: 4000,
           messages: [{
             role: 'user',
@@ -1231,7 +1240,7 @@ If the available option(s) don't work well, set retry to true and provide retry_
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          model: 'claude-sonnet-4-20250514',
+          model: legacyClaudeModel(),
           max_tokens: 1000,
           messages: [{
             role: 'user',

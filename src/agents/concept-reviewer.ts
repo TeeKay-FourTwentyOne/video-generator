@@ -10,6 +10,7 @@
  *   npx tsx concept-reviewer.ts "A robot walks through a neon-lit city at night"
  */
 
+import { legacyClaudeModel } from "./lib/claude-model.js";
 import Anthropic from "@anthropic-ai/sdk";
 import { readFileSync } from "fs";
 import { dirname, resolve } from "path";
@@ -61,7 +62,7 @@ async function reviewConcept(concept: string): Promise<void> {
   console.log("---\n");
 
   const response = await client.messages.create({
-    model: "claude-sonnet-4-20250514",
+    model: legacyClaudeModel(),
     max_tokens: 2048,
     system: SYSTEM_PROMPT,
     messages: [

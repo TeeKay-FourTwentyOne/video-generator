@@ -3,6 +3,7 @@
  * Verifies SDK setup and tool access
  */
 
+import { legacyClaudeModel } from "./lib/claude-model.js";
 import { query } from "@anthropic-ai/claude-agent-sdk";
 
 async function main() {
@@ -11,6 +12,7 @@ async function main() {
   for await (const message of query({
     prompt: "Read the CLAUDE.md file and tell me what video generation system this project uses.",
     options: {
+      model: legacyClaudeModel(),
       allowedTools: ["Read", "Glob"],
       settingSources: ["project"],
       cwd: "C:\\Projects\\video-generator",

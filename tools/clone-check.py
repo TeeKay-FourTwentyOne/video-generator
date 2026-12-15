@@ -1,76 +1,20 @@
 #!/usr/bin/env python3
+"""Inspect densely sampled motion windows for transient subject duplication.
+
+Prepare evidence offline. Exit 4 means in-session inspection is still required.
+See docs/craft/clip-acceptance-gate.md for review and recording instructions.
 """
-clone-check.py — detect SUBJECT DUPLICATION (clone / ghost-twin / merge / extra-limb)
-in a generated video clip, using motion-gated dense sampling + Claude vision.
-
-This is the artifact clip-qa misses: during fast subject motion (standing, crossing
-frame, turning) Veo-style generators briefly render a SECOND COPY of the same subject
-that splits off and merges back — visible for ~0.3-0.6s, inside a motion window. Even
-sampling at clip-qa's ~0.3s cadence + its motion-tolerant prompt reads it as "a person
-walking" and lets it through.
-
-Strategy that catches it:
-  1. Coarse pass: one cheap ffmpeg extraction → a per-frame MOTION-ENERGY curve.
-  2. Locate the high-motion window(s) — where clones actually happen.
-  3. DENSE pass: re-sample those windows every ~0.12s (accurate timestamps) so a
-     transient double lands in 2-3 consecutive frames, not between samples.
-  4. Vision pass: a duplication-SPECIFIC, HIGH-RECALL prompt that counts the subject
-     per frame and flags count>expected, with explicit reflection/blur/shadow rule-outs.
-
-Complements clip-qa (general, high-precision) — run BOTH on every generation.
-
-Usage
-  python3 tools/clone-check.py <video> [flags]
-
-Flags
-  --expected=N         Expected count of the primary subject in frame (default: 1).
-  --step=S             Dense sample interval, seconds (default: 0.12).
-  --coarse-step=S      Coarse/motion-profile interval, seconds (default: 0.30).
-  --motion-k=K         Sensitivity: window = energy above median + K*MAD (default: 1.0; lower = more windows).
-  --window-margin=S    Seconds of padding added around each motion window (default: 0.4).
-  --whole              Ignore motion gating; densely sample the ENTIRE clip.
-  --max-frames=N       Cap on dense frames sent to vision per clip (default: 48; chunked into grids of 15).
-  --context=TEXT       Intent context (e.g. the generation prompt). Reduces false positives.
-  --context-file=PATH  Read intent context from a file.
-  --model=opus|sonnet|haiku   Claude model shortcut (default: sonnet).
-  --model-id=NAME      Full Claude model ID (overrides --model).
-  --save-strip=PATH    Save the dense composite(s); default adjacent as <name>.clone-strip[-N].png.
-  --no-save-strip      Don't save composites.
-  --json               Emit JSON only.
-  --fail-on=LEVEL      Exit 3 if any doubling at/above severity LEVEL (high | medium | any).
-  --config=PATH        data/config.json override (for claudeKey).
-  --retries=N          API retries on transient errors (default: 3).
-
-Exit codes
-  0 — no doublings at or above --fail-on
-  1 — internal/API failure
-  2 — usage error
-  3 — doublings detected meeting --fail-on threshold (only if --fail-on used)
-"""
-
 import argparse
-import base64
-import json
+import math
 import os
 import subprocess
 import sys
 import tempfile
-import time
-import urllib.error
-import urllib.request
 
-try:
-    from PIL import Image, ImageDraw, ImageFont, ImageChops, ImageStat
-except ImportError:
-    print(json.dumps({"error": "Missing Pillow: pip install Pillow"}))
-    sys.exit(1)
+from PIL import Image, ImageDraw, ImageFont, ImageChops, ImageStat
 
+import session_qa
 
-MODEL_SHORTCUTS = {
-    "opus": "claude-opus-4-5-20251101",
-    "sonnet": "claude-sonnet-5-5",
-    "haiku": "claude-haiku-4-5-20251001",
-}
 
 CONTEXT_PREFIX = """INTENT CONTEXT — what this clip is supposed to show:
 {context}
@@ -237,116 +181,9 @@ def make_strip(frames, out_path: str, cols: int = 5):
         x, y = c * tw, r * (th + lh)
         canvas.paste(img.resize((tw, th), Image.LANCZOS), (x, y))
         draw.text((x + 4, y + th + 3), f"t={f['t']}s", fill=(255, 255, 255), font=font)
-    canvas.save(out_path)
+    with out_path.open("xb") as stream:
+        canvas.save(stream, format="PNG")
     return canvas.size
-
-
-# ---------- config / auth ----------
-
-def load_api_key(config_path: str):
-    if not os.path.exists(config_path):
-        raise SystemExit(f"config not found: {config_path}")
-    with open(config_path) as f:
-        cfg = json.load(f)
-    key = cfg.get("claudeKey") or cfg.get("anthropicKey")
-    if not key:
-        raise SystemExit("claudeKey / anthropicKey not set in config")
-    return key
-
-
-RETRYABLE = {408, 429, 500, 502, 503, 504, 529}
-
-
-def call_claude(strip_path, api_key, model, step, expected, context, retries=3):
-    with open(strip_path, "rb") as f:
-        b64 = base64.b64encode(f.read()).decode()
-    ctx_block = CONTEXT_PREFIX.format(context=context.strip()) if context else ""
-    prompt = DUP_PROMPT.format(context_block=ctx_block, step=step, expected=expected)
-    payload = {
-        "model": model,
-        "max_tokens": 2000,
-        "messages": [{
-            "role": "user",
-            "content": [
-                {"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": b64}},
-                {"type": "text", "text": prompt},
-            ],
-        }],
-    }
-    body = json.dumps(payload).encode()
-    data = None
-    for attempt in range(retries + 1):
-        req = urllib.request.Request(
-            "https://api.anthropic.com/v1/messages", data=body,
-            headers={"Content-Type": "application/json", "x-api-key": api_key,
-                     "anthropic-version": "2023-06-01"}, method="POST")
-        try:
-            with urllib.request.urlopen(req, timeout=180) as resp:
-                data = json.load(resp)
-            break
-        except urllib.error.HTTPError as e:
-            if e.code in RETRYABLE and attempt < retries:
-                delay = min(30, 2 ** attempt)
-                sys.stderr.write(f"[clone-check] HTTP {e.code} (try {attempt+1}); retry {delay}s\n")
-                time.sleep(delay); continue
-            raise SystemExit(f"Claude API error {e.code}: {e.read().decode()[:300]}")
-        except urllib.error.URLError as e:
-            if attempt < retries:
-                delay = min(30, 2 ** attempt)
-                sys.stderr.write(f"[clone-check] net error (try {attempt+1}); retry {delay}s\n")
-                time.sleep(delay); continue
-            raise SystemExit(f"Network error: {e}")
-    try:
-        import costlog
-        costlog.log_call("clone-check", data, strip_path)
-    except Exception:
-        pass
-    parts = data.get("content", [])
-    text = next((p.get("text") for p in parts if p.get("type") == "text"), None)
-    if not text:
-        raise SystemExit(f"No text in Claude response: {json.dumps(data)[:400]}")
-    return text
-
-
-def extract_json(text: str) -> dict:
-    """Shared lenient parser (tools/qa_json.py): strict first, then conservative repair."""
-    import os, sys
-    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from qa_json import lenient_loads
-    try:
-        return lenient_loads(text)
-    except ValueError as e:
-        raise SystemExit(str(e))
-
-
-SEV = {"low": 1, "medium": 2, "high": 3}
-
-
-def meets(doublings, level):
-    if level == "any":
-        return bool(doublings)
-    thr = SEV.get(level)
-    return thr is not None and any(SEV.get(d.get("severity", "low"), 1) >= thr for d in doublings)
-
-
-def merge_results(results):
-    """Merge per-grid vision results into one report."""
-    out = {"subject": "", "expected_count": None, "max_count_observed": 0,
-           "doublings": [], "clean_ranges": [], "recommendation": "use_as_is"}
-    recs = []
-    for r in results:
-        out["subject"] = out["subject"] or r.get("subject", "")
-        out["expected_count"] = r.get("expected_count", out["expected_count"])
-        out["max_count_observed"] = max(out["max_count_observed"], int(r.get("max_count_observed", 0) or 0))
-        out["doublings"].extend(r.get("doublings", []) or [])
-        out["clean_ranges"].extend(r.get("clean_ranges", []) or [])
-        recs.append(r.get("recommendation", "use_as_is"))
-    # strongest recommendation wins
-    if any(x == "regenerate" for x in recs):
-        out["recommendation"] = "regenerate"
-    elif any(str(x).startswith("trim_") for x in recs):
-        out["recommendation"] = next(x for x in recs if str(x).startswith("trim_"))
-    return out
 
 
 def main():
@@ -361,14 +198,7 @@ def main():
     p.add_argument("--max-frames", type=int, default=48)
     p.add_argument("--context", default=None)
     p.add_argument("--context-file", default=None)
-    p.add_argument("--model", default="sonnet", choices=list(MODEL_SHORTCUTS.keys()))
-    p.add_argument("--model-id", default=None)
-    p.add_argument("--save-strip", default=None)
-    p.add_argument("--no-save-strip", action="store_true")
-    p.add_argument("--json", action="store_true")
-    p.add_argument("--fail-on", default=None, choices=["high", "medium", "any"])
-    p.add_argument("--config", default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "config.json"))
-    p.add_argument("--retries", type=int, default=3)
+    session_qa.add_options(p, video=True)
     args = p.parse_args()
 
     if not os.path.exists(args.video):
@@ -378,10 +208,16 @@ def main():
         with open(args.context_file) as f:
             context = f.read()
 
-    api_key = load_api_key(args.config)
+    source = session_qa.file_info(args.video, "video")
     dur = probe_duration(args.video)
-    model = args.model_id or MODEL_SHORTCUTS[args.model]
-
+    if not math.isfinite(dur) or dur <= 0:
+        p.error("expected a positive duration")
+    context_block = CONTEXT_PREFIX.format(context=context.strip()) if context else ""
+    if not all(math.isfinite(t) and t > 0 for t in (args.step, args.coarse_step)) or args.max_frames < 1:
+        p.error("steps and frame limit must be positive")
+    if args.window_margin < 0 or args.expected < 0:
+        p.error("window margin and expected count must be non-negative")
+    directory = session_qa.review_dir(args, "clone-check", args.video)
     with tempfile.TemporaryDirectory() as tmp:
         # 1) motion profile + windows
         curve = motion_curve(args.video, dur, args.coarse_step, tmp)
@@ -393,71 +229,36 @@ def main():
 
         # 2) dense timestamps (cap)
         ts = dense_timestamps(windows, args.step, dur, args.whole)
-        if len(ts) > args.max_frames:
+        available = len(ts)
+        if available > args.max_frames:
             # keep densest coverage of the hottest window: prioritize frames nearest the peak
             ts = sorted(sorted(ts, key=lambda t: abs(t - peak[0]))[:args.max_frames])
-        sys.stderr.write(f"[clone-check] dense frames: {len(ts)} @ step {args.step}s, model={model}\n")
+        sys.stderr.write(f"[clone-check] dense frames: {len(ts)} @ step {args.step}s\n")
 
         # 3) extract dense frames
         frames = []
         for i, t in enumerate(ts):
             fp = os.path.join(tmp, f"d_{i:03d}.png")
-            try:
-                extract_at(args.video, t, fp, 360)
-            except subprocess.CalledProcessError:
-                pass
+            extract_at(args.video, t, fp, 360)
             if os.path.exists(fp):  # ffmpeg can exit 0 near EOF yet write nothing
                 frames.append({"t": t, "path": fp})
         if not frames:
             raise SystemExit("no frames could be extracted from the dense window")
 
-        # 4) chunk into grids of <=15, run vision on each
-        base = os.path.splitext(args.video)[0]
-        chunks = [frames[i:i + 15] for i in range(0, len(frames), 15)]
-        results, strip_paths = [], []
-        for ci, chunk in enumerate(chunks):
-            if args.no_save_strip:
-                sp = os.path.join(tmp, f"strip_{ci}.png")
-            elif args.save_strip:
-                sp = args.save_strip if len(chunks) == 1 else f"{os.path.splitext(args.save_strip)[0]}-{ci}.png"
-            else:
-                sp = f"{base}.clone-strip.png" if len(chunks) == 1 else f"{base}.clone-strip-{ci}.png"
-            w, h = make_strip(chunk, sp)
-            if not args.no_save_strip:
-                strip_paths.append(sp)
-            sys.stderr.write(f"[clone-check] grid {ci+1}/{len(chunks)} {w}x{h} ({len(chunk)} frames) → {sp}\n")
-            resp = call_claude(sp, api_key, model, args.step, args.expected, context, retries=args.retries)
-            results.append(extract_json(resp))
+        images = []
+        strip = args.save_strip or directory / "motion.png"
+        for i in range(0, len(frames), 15):
+            index = i // 15
+            path = strip if len(frames) <= 15 else strip.with_name(f"{strip.stem}-{index}.png")
+            make_strip(frames[i:i+15], path)
+            images.append((path, f"motion-{index}"))
 
-    parsed = merge_results(results)
-    parsed["_meta"] = {
-        "video": args.video, "duration": round(dur, 2),
-        "motion_peak_t": peak[0], "windows": [[round(a, 2), round(b, 2)] for a, b in windows] or "whole",
-        "dense_frames": len(ts), "step": args.step, "model": model,
-        "strips": strip_paths, "context_provided": bool(context),
-    }
-    doublings = parsed.get("doublings") or []
-
-    print(json.dumps(parsed, indent=2))
-    if not args.json:
-        print()
-        if doublings:
-            by = {}
-            for d in doublings:
-                by[d.get("severity", "low")] = by.get(d.get("severity", "low"), 0) + 1
-            print(f"⚠ {len(doublings)} doubling(s) — " + ", ".join(f"{k}={v}" for k, v in by.items()))
-            for d in doublings:
-                tr = d.get("timestamp_range", [0, 0])
-                print(f"   [{tr[0]}–{tr[1]}s] {d.get('severity','?')} {d.get('kind','?')} "
-                      f"(peak {d.get('peak_count','?')}, conf {d.get('confidence','?')}): {d.get('description','')[:90]}")
-        else:
-            print(f"✓ No duplication detected (max bodies seen: {parsed.get('max_count_observed','?')}, expected {args.expected})")
-        print(f"  recommendation: {parsed.get('recommendation','?')}")
-        for sp in strip_paths:
-            print(f"  strip: {sp}")
-
-    if args.fail_on and meets(doublings, args.fail_on):
-        sys.exit(3)
+    prompt = DUP_PROMPT.format(context_block=context_block, step=args.step, expected=args.expected)
+    session_qa.prepare(directory, "clone-check", args, images, prompt,
+                       source=source, duration=dur, expected=args.expected, step=args.step,
+                       windows=windows or "whole", motionPeak=peak[0], capped=available > len(ts),
+                       timestamps=[f["t"] for f in frames],
+                       missingTimestamps=sorted(set(ts) - {f["t"] for f in frames}))
 
 
 if __name__ == "__main__":

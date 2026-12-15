@@ -11,6 +11,7 @@
  *   npx tsx system-refiner.ts --dry-run           # Show what it would test
  */
 
+import { legacyClaudeModel } from "./lib/claude-model.js";
 import Anthropic from "@anthropic-ai/sdk";
 import { readFileSync, writeFileSync, readdirSync, existsSync, mkdirSync } from "fs";
 import { dirname, resolve, join } from "path";
@@ -109,7 +110,7 @@ async function interpretWithPrompt(idea: string, prompt: string): Promise<object
   const filledPrompt = prompt.replace('{idea}', idea);
 
   const response = await claude.messages.create({
-    model: "claude-sonnet-4-20250514",
+    model: legacyClaudeModel(),
     max_tokens: 1024,
     messages: [{ role: "user", content: filledPrompt }]
   });
@@ -120,7 +121,7 @@ async function interpretWithPrompt(idea: string, prompt: string): Promise<object
 
 async function evaluateInterpretation(idea: string, interpretation: object): Promise<TestResult['evaluation'] & { issues: string[] }> {
   const response = await claude.messages.create({
-    model: "claude-sonnet-4-20250514",
+    model: legacyClaudeModel(),
     max_tokens: 1024,
     messages: [{
       role: "user",
@@ -165,7 +166,7 @@ async function proposeChange(state: RefinerState, testResults: TestResult[], hin
   const recentHistory = state.history.slice(-5);
 
   const response = await claude.messages.create({
-    model: "claude-sonnet-4-20250514",
+    model: legacyClaudeModel(),
     max_tokens: 2048,
     messages: [{
       role: "user",

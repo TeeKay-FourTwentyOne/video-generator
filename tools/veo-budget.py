@@ -19,8 +19,8 @@ ONE POT PER AUTHORIZATION, selected with --project (default seamless-joins):
         2026-09-13 for the documentary walkthrough, above $48.40 retained.
 Caps are NOT fungible. An exhausted pot is never topped up from another one;
 a new pot needs a new PROJECTS entry and the sentence that authorized it.
-Anthropic-billed QA calls (clip-qa/frame-qa) are a SEPARATE ledger entirely
-and do not count against any of these.
+Historical review charges remain in their separate ledger. Current clip and
+frame review happens in-session without a provider call.
 
 Ledger: appended BEFORE any submission so a crash
 over-reports rather than under-reports. Every submission counts — Veo bills
