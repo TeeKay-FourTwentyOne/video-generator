@@ -1,0 +1,1570 @@
+{
+  "schemaVersion": 1,
+  "projectId": "dom-the-clown-part-3",
+  "title": "JUST ONE MORE",
+  "updated": "2026-12-19",
+  "format": "Dom the Clown   /   Part 3 of 3   ·   9:16   ·   24 fps",
+  "phase": "published",
+  "logline": "Dom gets paid to take a pie in the face. Tonight he’s going to try to sleep without one.",
+  "overall": "Published on YouTube. Dom clocks out. The refrigerator keeps running.",
+  "next": "The trilogy continues from the last frame into House Special.",
+  "statuses": {
+    "planned": {
+      "label": "Planned",
+      "tone": "muted",
+      "description": "Written for the next pass."
+    },
+    "anchored": {
+      "label": "Source frame",
+      "tone": "active",
+      "description": "A picture from a previous film, for continuity."
+    },
+    "generating": {
+      "label": "Generating",
+      "tone": "active",
+      "description": "A provider request is in flight or being polled."
+    },
+    "review": {
+      "label": "Draft review",
+      "tone": "attention",
+      "description": "Ready for the director’s first look."
+    },
+    "revision": {
+      "label": "Revision needed",
+      "tone": "bad",
+      "description": "A specific change was asked for and is not made yet."
+    },
+    "accepted": {
+      "label": "In the cut",
+      "tone": "good",
+      "description": "Selected for the cut."
+    },
+    "hold": {
+      "label": "On hold",
+      "tone": "bad",
+      "description": "A decision or authorization blocks the next step."
+    },
+    "dropped": {
+      "label": "Dropped",
+      "tone": "muted",
+      "description": "Cut from the film by decision."
+    },
+    "approved": {
+      "label": "Approved",
+      "tone": "good",
+      "description": "Explicitly approved by the director."
+    },
+    "published": {
+      "label": "Published",
+      "tone": "good",
+      "description": "In the released film."
+    }
+  },
+  "scenes": [
+    {
+      "id": "arrangement",
+      "number": "01",
+      "title": "The usual arrangement",
+      "status": "published",
+      "summary": "The waiter thinks the shift went well. Dom means it when he says he’s going home. Compare the first and last pictures below. The first is the original House Special approach.",
+      "segments": [
+        {
+          "id": "s01",
+          "title": "S01  An open palm",
+          "status": "accepted",
+          "detail": "S01b ends on source frame 106 as the cloth drops. Cut wide to the payment.",
+          "image": "refs/canon/the-usual-f647.png"
+        },
+        {
+          "id": "s02",
+          "title": "S02  The tips can wait",
+          "status": "accepted",
+          "detail": "The waiter pays Dom. “Thanks, Dom. We’ll settle up the tips later.” Dom looks up at him. “I’m going home.”",
+          "image": "refs/look/cash.png"
+        },
+        {
+          "id": "s03",
+          "title": "S03  Two steps out",
+          "status": "accepted",
+          "detail": "The same low approach from House Special, with Dom walking toward us. Fade as he leaves the casino lights behind.",
+          "image": "refs/look/walk.png"
+        }
+      ],
+      "image": "refs/canon/house-special-f48.png"
+    },
+    {
+      "id": "off-clock",
+      "number": "02",
+      "title": "Off the clock",
+      "status": "published",
+      "summary": "First the suit, then the man. The hum has no visible source in this room.",
+      "segments": [
+        {
+          "id": "s04",
+          "title": "S04  Put the suit to bed",
+          "status": "accepted",
+          "detail": "Fade in. Dom hangs the suit on the apartment door. Hold on the shape his shoulders left in it. The frame ends at the door trim.",
+          "image": "refs/look/suit-v2.png"
+        },
+        {
+          "id": "s05",
+          "title": "S05  The couch",
+          "status": "accepted",
+          "detail": "Dom sits dead center, still wearing the paint. The cushion exhales. Under it, a motor. Leave his hands slack between his knees.",
+          "image": "refs/look/center-v2.png"
+        },
+        {
+          "id": "s06",
+          "title": "S06  Offscreen",
+          "status": "accepted",
+          "detail": "Stay in the same take. His eyes go to his right, screen left. His head follows. The refrigerator stays out of sight.",
+          "image": "refs/look/turn-v2.png"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "number": "03",
+      "title": "Inside",
+      "status": "published",
+      "summary": "Across the apartment, a kitchen you could rent by the week. The only thing in it that looks new is the cream.",
+      "segments": [
+        {
+          "id": "s06a",
+          "title": "S06A  What he sees",
+          "status": "accepted",
+          "image": "refs/look/kitchen-v2.png",
+          "detail": "Hard cut to a wide view from couch height. A cheap white top-freezer from the late nineties stands between the sink and the stove. Leave the table in the foreground. Both doors stay shut. The hum is still distant."
+        },
+        {
+          "id": "s07",
+          "title": "S07  Inside · 48 frames",
+          "status": "accepted",
+          "detail": "Cut straight through the closed door. Warm white light on the cream, the whole tin, the wire shelf and the plastic lamp housing. Now the motor is loud.",
+          "image": "refs/look/pie-v2.png"
+        },
+        {
+          "id": "s08",
+          "title": "S08  Across the room",
+          "status": "accepted",
+          "detail": "Back to the same turned head. The motor falls away to room level. He sits there, listening to it."
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "number": "04",
+      "title": "A night at home",
+      "status": "published",
+      "summary": "Move a little closer and raise the light each time we cut back inside. Keep the point of cream fixed in the frame. The change happens while we’re away.",
+      "segments": [
+        {
+          "id": "s09",
+          "title": "S09  A glass of water",
+          "status": "accepted",
+          "detail": "The rim meets the paint on his lip. Take the middle out of the drink. We get 24 frames of the pie in its place.",
+          "image": "refs/look/water.png"
+        },
+        {
+          "id": "s10",
+          "title": "S10  The second sock",
+          "status": "accepted",
+          "detail": "The motor rises 6 dB by the first tug. Twelve frames of cream, then a second and a half on the closed refrigerator. From there, straight to bed.",
+          "image": "refs/look/sock.png"
+        },
+        {
+          "id": "s11",
+          "title": "S11  Into the pillow",
+          "status": "accepted",
+          "detail": "Dom pulls the pillow close. His arm crosses the frame. Six frames of cream.",
+          "image": "refs/look/bed-turn.png"
+        },
+        {
+          "id": "s12",
+          "title": "S12  Miss a cue",
+          "status": "accepted",
+          "detail": "Cut straight to his sleeping face. Seventy frames of stillness before his eyes fly open.",
+          "image": "refs/look/bed.png"
+        }
+      ]
+    },
+    {
+      "id": "awake",
+      "number": "05",
+      "title": "Wide awake",
+      "status": "published",
+      "summary": "The audience should make the decision a fraction of a second before he does.",
+      "segments": [
+        {
+          "id": "s13",
+          "title": "S13  Open",
+          "status": "accepted",
+          "detail": "His eyes snap open. Leave on frame 85, before he turns to look. Cut to the slam.",
+          "image": "refs/look/awake.png"
+        },
+        {
+          "id": "s14",
+          "title": "S14  Gone",
+          "status": "accepted",
+          "detail": "Five frames of the door closing. On the slam, the empty hanger rocks. Keep the motor running.",
+          "image": "refs/look/slam.png"
+        }
+      ]
+    },
+    {
+      "id": "hanger",
+      "number": "06",
+      "title": "The empty hanger",
+      "status": "published",
+      "summary": "Once Dom is gone the film can afford time again. Let the last little knock of the hanger sound like somebody at the door.",
+      "segments": [
+        {
+          "id": "s15",
+          "title": "S15  The hook",
+          "status": "accepted",
+          "detail": "Same hook. The wood taps against the door. Hold long enough to see what’s missing.",
+          "image": "refs/look/bare-v2.png"
+        },
+        {
+          "id": "s15a",
+          "title": "S15A  Across the apartment",
+          "status": "accepted",
+          "image": "refs/look/cross-left.png",
+          "detail": "Start at source frame 92 with the room already moving past. Land on the fridge."
+        },
+        {
+          "id": "s16",
+          "title": "S16  Lights out",
+          "status": "accepted",
+          "detail": "Dissolve into the closest view. Let the light drain out of the cream. Cut the motor at full black and hold the silence for 45 frames.",
+          "image": "refs/look/pie-v2.png"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "number": "07",
+      "title": "Back to work",
+      "status": "published",
+      "summary": "He has a pie at home. He needs somebody on the other side of it.",
+      "segments": [
+        {
+          "id": "s17",
+          "title": "S17  The walk back",
+          "status": "accepted",
+          "detail": "The sound of a shoe on concrete breaks the silence. Follow him low from behind, back toward the light.",
+          "image": "refs/look/alley.png"
+        },
+        {
+          "id": "s18",
+          "title": "S18  The next step",
+          "status": "accepted",
+          "detail": "Cut on the stride to frame zero of House Special at draft resolution. The next step belongs to that film.",
+          "image": "refs/canon/house-special-f0.png"
+        }
+      ]
+    }
+  ],
+  "decisions": [
+    {
+      "id": "walk",
+      "title": "After “I’m going home”",
+      "status": "decided",
+      "detail": "Director’s direction for the House Special approach — “Same shot, except now Dom is facing the camera walking away from the casino.”"
+    },
+    {
+      "id": "tone",
+      "title": "Play the craving straight",
+      "status": "decided",
+      "detail": "The director calls it “A clown Requiem for a Dream.” The hit is the pie to the face. Dom never takes a bite."
+    },
+    {
+      "id": "rhythm",
+      "title": "Where does the laugh catch?",
+      "status": "decided",
+      "detail": "“Cut S11b then 4k upscale.” The pillow movement ends with the flash. Hold on his face for just under three seconds."
+    },
+    {
+      "id": "kitchen",
+      "title": "Hold the reveal until 03",
+      "status": "decided",
+      "detail": "“We shouldn’t see the fridge in 02, just have him look from center offscreen to his right.” The first view is in the cheap kitchen, well away from the front door."
+    },
+    {
+      "id": "approach",
+      "title": "The pie gets closer",
+      "status": "decided",
+      "detail": "“Increase the brightness and have the camera a bit closer to the pie each time he goes back to it.” Five fixed views, including the last one after Dom leaves."
+    },
+    {
+      "id": "power",
+      "status": "decided",
+      "title": "Where the sound ends",
+      "detail": "“The audio should also cut when the light completely goes out.” Let the light die slowly. Keep the motor at full strength until black."
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-15",
+      "text": "Added the walk out of the casino to beat 1. Located and checked both trilogy masters. Planned seven beats and the sound perspective of the refrigerator."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Paired the original approach with the new walk home. First look at the room, the lit shelf and Dom trying to sleep."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Added the glass, sock, waking eyes and empty hanger. The apartment timing study uses stills and temporary sound. The cut lengths are proposals."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Replaced the apartment wide shot with separate door, couch and kitchen references. Added a white top-freezer and a brighter shelf. Revised the framing at each return. The temporary soundtrack and existing cut lengths are unchanged."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Cut the restaurant and casino approach. Set the refrigerator across the apartment from the door. Added the pan past the empty couch and brought back the footsteps from House Special."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "First draft ready. Tightened the alley match, changed Dom’s temporary voice and softened the sound of the hanger. The apartment study below preserves the earlier timing."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Started the live-action pass with Veo. Kept the local camera pan and the five views of the pie from the photographic cut."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Cut the performances to the sound of the refrigerator. Held back the kitchen until the first turn of his head. Let the room go quiet for 45 frames before the footsteps return."
+    },
+    {
+      "date": "2026-12-19",
+      "text": "The director marked the wipe, wake and pan. Lose the second sock angle, bring the kitchen back for a second and a half and let the louder hum stay with Dom. “It needs to end with the light slowly going out.”"
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Second motion cut. Trimmed S01b and S13 through frames 106 and 85. S15A now starts at 92. Replaced S10b with the closed kitchen view. Reshot the dying bulb and timed the end of the hum to the first black frame."
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Removed S11b and its cloth sound. The last flash of cream takes us straight to closed eyes. Preserved the louder hum and the blackout."
+    },
+    {
+      "date": "2026-12-19",
+      "text": "Finished in 4K with the original bookend frames from The Usual and House Special. The native soundtrack carries through unchanged."
+    },
+    {
+      "date": "2026-12-19",
+      "text": "The director chose JUST ONE MORE and confirmed publication on YouTube. The 4K cut runs 1,213 frames."
+    }
+  ],
+  "drafts": [
+    {
+      "version": "v1a",
+      "date": "2026-12-15",
+      "title": "First photographic draft",
+      "film": "final/v1a/film.mp4",
+      "fps": 24,
+      "width": 1080,
+      "height": 1920,
+      "frames": 1172,
+      "poster": "refs/look/center-v2.png",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 23,
+          "sourceFrame": 0,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S01a",
+          "shot": "S01",
+          "frame": 23,
+          "frames": 9,
+          "sourceFrame": 23,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S01b",
+          "shot": "S01",
+          "frame": 32,
+          "frames": 12,
+          "sourceFrame": 32,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S01c",
+          "shot": "S01",
+          "frame": 44,
+          "frames": 8,
+          "sourceFrame": 44,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S01d",
+          "shot": "S01",
+          "frame": 52,
+          "frames": 17,
+          "sourceFrame": 52,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 69,
+          "frames": 21,
+          "sourceFrame": 69,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S02a",
+          "shot": "S02",
+          "frame": 90,
+          "frames": 30,
+          "sourceFrame": 90,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S02b",
+          "shot": "S02",
+          "frame": 120,
+          "frames": 18,
+          "sourceFrame": 120,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S02c",
+          "shot": "S02",
+          "frame": 138,
+          "frames": 33,
+          "sourceFrame": 138,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S02d",
+          "shot": "S02",
+          "frame": 171,
+          "frames": 33,
+          "sourceFrame": 171,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 204,
+          "frames": 12,
+          "sourceFrame": 0,
+          "source": "derived/depart.mp4"
+        },
+        {
+          "label": "S03a",
+          "shot": "S03",
+          "frame": 216,
+          "frames": 6,
+          "sourceFrame": 12,
+          "source": "derived/depart.mp4"
+        },
+        {
+          "label": "S03b",
+          "shot": "S03",
+          "frame": 222,
+          "frames": 10,
+          "sourceFrame": 18,
+          "source": "derived/depart.mp4"
+        },
+        {
+          "label": "S03c",
+          "shot": "S03",
+          "frame": 232,
+          "frames": 6,
+          "sourceFrame": 28,
+          "source": "derived/depart.mp4"
+        },
+        {
+          "label": "S03d",
+          "shot": "S03",
+          "frame": 238,
+          "frames": 16,
+          "sourceFrame": 34,
+          "source": "derived/depart.mp4"
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 254,
+          "frames": 25,
+          "sourceFrame": 0,
+          "source": "derived/home.mp4"
+        },
+        {
+          "label": "S04a",
+          "shot": "S04",
+          "frame": 279,
+          "frames": 49,
+          "sourceFrame": 25,
+          "source": "derived/home.mp4"
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 328,
+          "frames": 57,
+          "sourceFrame": 74,
+          "source": "derived/home.mp4"
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 385,
+          "frames": 28,
+          "sourceFrame": 131,
+          "source": "derived/home.mp4"
+        },
+        {
+          "label": "S06A",
+          "shot": "S06A",
+          "frame": 413,
+          "frames": 38,
+          "sourceFrame": 0,
+          "source": "derived/kitchen.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 451,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "derived/shelf1.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 499,
+          "frames": 47,
+          "sourceFrame": 0,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 546,
+          "frames": 35,
+          "sourceFrame": 47,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S07b",
+          "shot": "S07",
+          "frame": 581,
+          "frames": 24,
+          "sourceFrame": 0,
+          "source": "derived/shelf2.mp4"
+        },
+        {
+          "label": "S09b",
+          "shot": "S09",
+          "frame": 605,
+          "frames": 16,
+          "sourceFrame": 82,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 621,
+          "frames": 24,
+          "sourceFrame": 98,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S07c",
+          "shot": "S07",
+          "frame": 645,
+          "frames": 12,
+          "sourceFrame": 0,
+          "source": "derived/shelf3.mp4"
+        },
+        {
+          "label": "S10b",
+          "shot": "S10",
+          "frame": 657,
+          "frames": 12,
+          "sourceFrame": 122,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S11",
+          "shot": "S11",
+          "frame": 669,
+          "frames": 23,
+          "sourceFrame": 134,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S11b",
+          "shot": "S11",
+          "frame": 692,
+          "frames": 18,
+          "sourceFrame": 157,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S07d",
+          "shot": "S07",
+          "frame": 710,
+          "frames": 6,
+          "sourceFrame": 0,
+          "source": "derived/shelf4.mp4"
+        },
+        {
+          "label": "S12",
+          "shot": "S12",
+          "frame": 716,
+          "frames": 96,
+          "sourceFrame": 175,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S13",
+          "shot": "S13",
+          "frame": 812,
+          "frames": 13,
+          "sourceFrame": 271,
+          "source": "derived/routines.mp4"
+        },
+        {
+          "label": "S14",
+          "shot": "S14",
+          "frame": 825,
+          "frames": 3,
+          "sourceFrame": 0,
+          "source": "derived/gone.mp4"
+        },
+        {
+          "label": "S14b",
+          "shot": "S15",
+          "frame": 828,
+          "frames": 31,
+          "sourceFrame": 3,
+          "source": "derived/gone.mp4"
+        },
+        {
+          "label": "S15",
+          "shot": "S15A",
+          "frame": 859,
+          "frames": 156,
+          "sourceFrame": 34,
+          "source": "derived/gone.mp4"
+        },
+        {
+          "label": "S16",
+          "shot": "S16",
+          "frame": 1015,
+          "frames": 54,
+          "sourceFrame": 0,
+          "source": "derived/extinguish.mp4"
+        },
+        {
+          "label": "S16b",
+          "shot": "S16",
+          "frame": 1069,
+          "frames": 45,
+          "sourceFrame": 54,
+          "source": "derived/extinguish.mp4"
+        },
+        {
+          "label": "S17",
+          "shot": "S17",
+          "frame": 1114,
+          "frames": 16,
+          "sourceFrame": 19,
+          "source": "derived/return.mp4"
+        },
+        {
+          "label": "S17b",
+          "shot": "S17",
+          "frame": 1130,
+          "frames": 16,
+          "sourceFrame": 0,
+          "source": "derived/return.mp4"
+        },
+        {
+          "label": "S17c",
+          "shot": "S17",
+          "frame": 1146,
+          "frames": 16,
+          "sourceFrame": 36,
+          "source": "derived/return.mp4"
+        },
+        {
+          "label": "S18",
+          "shot": "S18",
+          "frame": 1162,
+          "frames": 10,
+          "sourceFrame": 0,
+          "source": "derived/seam.mp4"
+        }
+      ],
+      "note": "Stepped photographs and temporary voices. Listen for the hum that follows him to bed. The door cuts off the night. Only the bulb can cut off the hum."
+    },
+    {
+      "version": "v2",
+      "date": "2026-12-15",
+      "title": "First motion draft",
+      "film": "final/v2/film.mp4",
+      "fps": 24,
+      "width": 1080,
+      "height": 1920,
+      "frames": 1314,
+      "poster": "refs/look/center-v2.png",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 1,
+          "sourceFrame": 0,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S01b",
+          "shot": "S01",
+          "frame": 1,
+          "frames": 136,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 137,
+          "frames": 158,
+          "sourceFrame": 4
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 295,
+          "frames": 48,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 343,
+          "frames": 79,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 422,
+          "frames": 29,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 451,
+          "frames": 42,
+          "sourceFrame": 29
+        },
+        {
+          "label": "S06A",
+          "shot": "S06A",
+          "frame": 493,
+          "frames": 38,
+          "sourceFrame": 0,
+          "source": "derived/kitchen.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 531,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "derived/shelf1.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 579,
+          "frames": 48,
+          "sourceFrame": 78
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 627,
+          "frames": 33,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S07b",
+          "shot": "S07",
+          "frame": 660,
+          "frames": 24,
+          "sourceFrame": 0,
+          "source": "derived/shelf2.mp4"
+        },
+        {
+          "label": "S09b",
+          "shot": "S09",
+          "frame": 684,
+          "frames": 25,
+          "sourceFrame": 60
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 709,
+          "frames": 24,
+          "sourceFrame": 24
+        },
+        {
+          "label": "S07c",
+          "shot": "S07",
+          "frame": 733,
+          "frames": 12,
+          "sourceFrame": 0,
+          "source": "derived/shelf3.mp4"
+        },
+        {
+          "label": "S10b",
+          "shot": "S10",
+          "frame": 745,
+          "frames": 17,
+          "sourceFrame": 65
+        },
+        {
+          "label": "S11",
+          "shot": "S11",
+          "frame": 762,
+          "frames": 41,
+          "sourceFrame": 14
+        },
+        {
+          "label": "S07d",
+          "shot": "S07",
+          "frame": 803,
+          "frames": 6,
+          "sourceFrame": 0,
+          "source": "derived/shelf4.mp4"
+        },
+        {
+          "label": "S11b",
+          "shot": "S11",
+          "frame": 809,
+          "frames": 26,
+          "sourceFrame": 64
+        },
+        {
+          "label": "S12",
+          "shot": "S12",
+          "frame": 835,
+          "frames": 70,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S13",
+          "shot": "S13",
+          "frame": 905,
+          "frames": 36,
+          "sourceFrame": 70
+        },
+        {
+          "label": "S14",
+          "shot": "S14",
+          "frame": 941,
+          "frames": 5,
+          "sourceFrame": 40
+        },
+        {
+          "label": "S15",
+          "shot": "S15",
+          "frame": 946,
+          "frames": 45,
+          "sourceFrame": 45
+        },
+        {
+          "label": "S15A",
+          "shot": "S15A",
+          "frame": 991,
+          "frames": 156,
+          "sourceFrame": 34,
+          "source": "derived/gone.mp4"
+        },
+        {
+          "label": "S16",
+          "shot": "S16",
+          "frame": 1147,
+          "frames": 54,
+          "sourceFrame": 0,
+          "source": "derived/extinguish.mp4"
+        },
+        {
+          "label": "S16b",
+          "shot": "S16",
+          "frame": 1201,
+          "frames": 45,
+          "sourceFrame": 54,
+          "source": "derived/extinguish.mp4"
+        },
+        {
+          "label": "S17",
+          "shot": "S17",
+          "frame": 1246,
+          "frames": 67,
+          "sourceFrame": 21
+        },
+        {
+          "label": "S18",
+          "shot": "S18",
+          "frame": 1313,
+          "frames": 1,
+          "sourceFrame": 9,
+          "source": "derived/seam.mp4"
+        }
+      ],
+      "note": "Listen for the distance between Dom and the motor. It stays the same all night on his side of the door."
+    },
+    {
+      "version": "v3",
+      "date": "2026-12-19",
+      "title": "Second motion draft",
+      "film": "final/v3/film.mp4",
+      "fps": 24,
+      "width": 1080,
+      "height": 1920,
+      "frames": 1239,
+      "poster": "refs/look/center-v2.png",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 1,
+          "sourceFrame": 0,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S01b",
+          "shot": "S01",
+          "frame": 1,
+          "frames": 106,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 107,
+          "frames": 158,
+          "sourceFrame": 4
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 265,
+          "frames": 48,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 313,
+          "frames": 79,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 392,
+          "frames": 29,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 421,
+          "frames": 42,
+          "sourceFrame": 29
+        },
+        {
+          "label": "S06A",
+          "shot": "S06A",
+          "frame": 463,
+          "frames": 38,
+          "sourceFrame": 0,
+          "source": "derived/kitchen.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 501,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "derived/shelf1.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 549,
+          "frames": 48,
+          "sourceFrame": 78
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 597,
+          "frames": 33,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S07b",
+          "shot": "S07",
+          "frame": 630,
+          "frames": 24,
+          "sourceFrame": 0,
+          "source": "derived/shelf2.mp4"
+        },
+        {
+          "label": "S09b",
+          "shot": "S09",
+          "frame": 654,
+          "frames": 25,
+          "sourceFrame": 60
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 679,
+          "frames": 24,
+          "sourceFrame": 24
+        },
+        {
+          "label": "S07c",
+          "shot": "S07",
+          "frame": 703,
+          "frames": 12,
+          "sourceFrame": 0,
+          "source": "derived/shelf3.mp4"
+        },
+        {
+          "label": "S06Ab",
+          "shot": "S06A",
+          "frame": 715,
+          "frames": 36,
+          "sourceFrame": 0,
+          "source": "derived/kitchen.mp4"
+        },
+        {
+          "label": "S11",
+          "shot": "S11",
+          "frame": 751,
+          "frames": 41,
+          "sourceFrame": 14
+        },
+        {
+          "label": "S07d",
+          "shot": "S07",
+          "frame": 792,
+          "frames": 6,
+          "sourceFrame": 0,
+          "source": "derived/shelf4.mp4"
+        },
+        {
+          "label": "S11b",
+          "shot": "S11",
+          "frame": 798,
+          "frames": 26,
+          "sourceFrame": 64
+        },
+        {
+          "label": "S12",
+          "shot": "S12",
+          "frame": 824,
+          "frames": 70,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S13",
+          "shot": "S13",
+          "frame": 894,
+          "frames": 16,
+          "sourceFrame": 70
+        },
+        {
+          "label": "S14",
+          "shot": "S14",
+          "frame": 910,
+          "frames": 5,
+          "sourceFrame": 40
+        },
+        {
+          "label": "S15",
+          "shot": "S15",
+          "frame": 915,
+          "frames": 45,
+          "sourceFrame": 45
+        },
+        {
+          "label": "S15A",
+          "shot": "S15A",
+          "frame": 960,
+          "frames": 98,
+          "sourceFrame": 92,
+          "source": "derived/gone.mp4"
+        },
+        {
+          "label": "S16",
+          "shot": "S16",
+          "frame": 1058,
+          "frames": 68,
+          "sourceFrame": 0,
+          "source": "derived/bulb-v3.mp4"
+        },
+        {
+          "label": "S16b",
+          "shot": "S16",
+          "frame": 1126,
+          "frames": 45,
+          "sourceFrame": 68,
+          "source": "derived/bulb-v3.mp4"
+        },
+        {
+          "label": "S17",
+          "shot": "S17",
+          "frame": 1171,
+          "frames": 67,
+          "sourceFrame": 21
+        },
+        {
+          "label": "S18",
+          "shot": "S18",
+          "frame": 1238,
+          "frames": 1,
+          "sourceFrame": 9,
+          "source": "derived/seam.mp4"
+        }
+      ],
+      "note": "Listen from the glass to the sock. The motor grows louder, then stays with him until the bulb dies."
+    },
+    {
+      "version": "v4",
+      "date": "2026-12-19",
+      "title": "Revised native cut",
+      "film": "final/v4/film.mp4",
+      "fps": 24,
+      "width": 1080,
+      "height": 1920,
+      "frames": 1213,
+      "poster": "refs/look/center-v2.png",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 1,
+          "sourceFrame": 0,
+          "source": "derived/service.mp4"
+        },
+        {
+          "label": "S01b",
+          "shot": "S01",
+          "frame": 1,
+          "frames": 106,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 107,
+          "frames": 158,
+          "sourceFrame": 4
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 265,
+          "frames": 48,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 313,
+          "frames": 79,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 392,
+          "frames": 29,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 421,
+          "frames": 42,
+          "sourceFrame": 29
+        },
+        {
+          "label": "S06A",
+          "shot": "S06A",
+          "frame": 463,
+          "frames": 38,
+          "sourceFrame": 0,
+          "source": "derived/kitchen.mp4"
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 501,
+          "frames": 48,
+          "sourceFrame": 0,
+          "source": "derived/shelf1.mp4"
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 549,
+          "frames": 48,
+          "sourceFrame": 78
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 597,
+          "frames": 33,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S07b",
+          "shot": "S07",
+          "frame": 630,
+          "frames": 24,
+          "sourceFrame": 0,
+          "source": "derived/shelf2.mp4"
+        },
+        {
+          "label": "S09b",
+          "shot": "S09",
+          "frame": 654,
+          "frames": 25,
+          "sourceFrame": 60
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 679,
+          "frames": 24,
+          "sourceFrame": 24
+        },
+        {
+          "label": "S07c",
+          "shot": "S07",
+          "frame": 703,
+          "frames": 12,
+          "sourceFrame": 0,
+          "source": "derived/shelf3.mp4"
+        },
+        {
+          "label": "S06Ab",
+          "shot": "S06A",
+          "frame": 715,
+          "frames": 36,
+          "sourceFrame": 0,
+          "source": "derived/kitchen.mp4"
+        },
+        {
+          "label": "S11",
+          "shot": "S11",
+          "frame": 751,
+          "frames": 41,
+          "sourceFrame": 14
+        },
+        {
+          "label": "S07d",
+          "shot": "S07",
+          "frame": 792,
+          "frames": 6,
+          "sourceFrame": 0,
+          "source": "derived/shelf4.mp4"
+        },
+        {
+          "label": "S12",
+          "shot": "S12",
+          "frame": 798,
+          "frames": 70,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S13",
+          "shot": "S13",
+          "frame": 868,
+          "frames": 16,
+          "sourceFrame": 70
+        },
+        {
+          "label": "S14",
+          "shot": "S14",
+          "frame": 884,
+          "frames": 5,
+          "sourceFrame": 40
+        },
+        {
+          "label": "S15",
+          "shot": "S15",
+          "frame": 889,
+          "frames": 45,
+          "sourceFrame": 45
+        },
+        {
+          "label": "S15A",
+          "shot": "S15A",
+          "frame": 934,
+          "frames": 98,
+          "sourceFrame": 92,
+          "source": "derived/gone.mp4"
+        },
+        {
+          "label": "S16",
+          "shot": "S16",
+          "frame": 1032,
+          "frames": 68,
+          "sourceFrame": 0,
+          "source": "derived/bulb-v3.mp4"
+        },
+        {
+          "label": "S16b",
+          "shot": "S16",
+          "frame": 1100,
+          "frames": 45,
+          "sourceFrame": 68,
+          "source": "derived/bulb-v3.mp4"
+        },
+        {
+          "label": "S17",
+          "shot": "S17",
+          "frame": 1145,
+          "frames": 67,
+          "sourceFrame": 21
+        },
+        {
+          "label": "S18",
+          "shot": "S18",
+          "frame": 1212,
+          "frames": 1,
+          "sourceFrame": 9,
+          "source": "derived/seam.mp4"
+        }
+      ],
+      "note": "The last flash lasts a quarter of a second. Listen for the motor through the darkening kitchen."
+    },
+    {
+      "version": "v4-4k",
+      "date": "2026-12-19",
+      "title": "4K master",
+      "film": "final/v4-4k/film.mp4",
+      "fps": 24,
+      "width": 2160,
+      "height": 3840,
+      "frames": 1213,
+      "poster": "refs/look/center-v2.png",
+      "segments": [
+        {
+          "label": "S01",
+          "shot": "S01",
+          "frame": 0,
+          "frames": 1,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S01b",
+          "shot": "S01",
+          "frame": 1,
+          "frames": 106,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S02",
+          "shot": "S02",
+          "frame": 107,
+          "frames": 158,
+          "sourceFrame": 4
+        },
+        {
+          "label": "S03",
+          "shot": "S03",
+          "frame": 265,
+          "frames": 48,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S04",
+          "shot": "S04",
+          "frame": 313,
+          "frames": 79,
+          "sourceFrame": 1
+        },
+        {
+          "label": "S05",
+          "shot": "S05",
+          "frame": 392,
+          "frames": 29,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S06",
+          "shot": "S06",
+          "frame": 421,
+          "frames": 42,
+          "sourceFrame": 29
+        },
+        {
+          "label": "S06A",
+          "shot": "S06A",
+          "frame": 463,
+          "frames": 38,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S07",
+          "shot": "S07",
+          "frame": 501,
+          "frames": 48,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S08",
+          "shot": "S08",
+          "frame": 549,
+          "frames": 48,
+          "sourceFrame": 78
+        },
+        {
+          "label": "S09",
+          "shot": "S09",
+          "frame": 597,
+          "frames": 33,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S07b",
+          "shot": "S07",
+          "frame": 630,
+          "frames": 24,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S09b",
+          "shot": "S09",
+          "frame": 654,
+          "frames": 25,
+          "sourceFrame": 60
+        },
+        {
+          "label": "S10",
+          "shot": "S10",
+          "frame": 679,
+          "frames": 24,
+          "sourceFrame": 24
+        },
+        {
+          "label": "S07c",
+          "shot": "S07",
+          "frame": 703,
+          "frames": 12,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S06Ab",
+          "shot": "S06A",
+          "frame": 715,
+          "frames": 36,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S11",
+          "shot": "S11",
+          "frame": 751,
+          "frames": 41,
+          "sourceFrame": 14
+        },
+        {
+          "label": "S07d",
+          "shot": "S07",
+          "frame": 792,
+          "frames": 6,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S12",
+          "shot": "S12",
+          "frame": 798,
+          "frames": 70,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S13",
+          "shot": "S13",
+          "frame": 868,
+          "frames": 16,
+          "sourceFrame": 70
+        },
+        {
+          "label": "S14",
+          "shot": "S14",
+          "frame": 884,
+          "frames": 5,
+          "sourceFrame": 40
+        },
+        {
+          "label": "S15",
+          "shot": "S15",
+          "frame": 889,
+          "frames": 45,
+          "sourceFrame": 45
+        },
+        {
+          "label": "S15A",
+          "shot": "S15A",
+          "frame": 934,
+          "frames": 98,
+          "sourceFrame": 92
+        },
+        {
+          "label": "S16",
+          "shot": "S16",
+          "frame": 1032,
+          "frames": 68,
+          "sourceFrame": 0
+        },
+        {
+          "label": "S16b",
+          "shot": "S16",
+          "frame": 1100,
+          "frames": 45,
+          "sourceFrame": 68
+        },
+        {
+          "label": "S17",
+          "shot": "S17",
+          "frame": 1145,
+          "frames": 67,
+          "sourceFrame": 21
+        },
+        {
+          "label": "S18",
+          "shot": "S18",
+          "frame": 1212,
+          "frames": 1,
+          "sourceFrame": 9
+        }
+      ],
+      "note": "The last flash lasts a quarter of a second. Listen for the motor through the darkening kitchen."
+    }
+  ]
+}

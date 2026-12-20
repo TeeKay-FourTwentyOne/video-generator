@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_fa9dec06f5c2a99316a0857868ec8bfbc28bbc10d4b2d030b17d2df873041030",
+  "sha256": "fa9dec06f5c2a99316a0857868ec8bfbc28bbc10d4b2d030b17d2df873041030",
+  "bytes": 31115450,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Close portrait of a middle aged working clown. An unbroken six second take with a completely fixed camera, same cinema lighting as the first image. His only task is wiping his face clean. With his LEFT hand, the palm already visible at bottom screen right, he takes ONE very large damp off-white linen towel from below the picture. He presses that single towel flat over his ENTIRE face so the cloth briefly hides every part of his face from forehead to chin. Eyes closed behind the towel. Slowly drag that towel DOWN. His forehead, then eyes, nose and then mouth emerge above the towel already clean with bright, colorful, intact waterproof clown makeup. Wipe the chin carefully a final time before lowering that same wadded cloth to his bow tie. ALL the white froth stays in the cloth. Now he looks up, surprised at how very tired he is. His right arm stays off camera. No smile or words. The only sounds are a little breath, cotton on skin and a low restaurant murmur. No editing, dissolves, music, titles or change of camera, clothing, face or room.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_7631cba2bc48676d55c5fecb3c4c01d546596e4dfd3ff4eaa818168f560b4c02",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 998164,
+      "createdAt": "2026-12-15T20:49:42.542Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "24426382acabb9ea1bd1504e833204f7687a23e262e78966b18edc481ec5f602",
+          "bytes": 11455118,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "d06891eba284b384b6985a05365b71b932398f39502b6bfc78e52551c4068990",
+          "bytes": 2654336,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "7745a54cbee23e12aaa8038b56dbe1cf6d9efee3a667b291c7668d8018629136"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

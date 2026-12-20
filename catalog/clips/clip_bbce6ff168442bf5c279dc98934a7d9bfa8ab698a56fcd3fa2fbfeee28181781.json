@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_bbce6ff168442bf5c279dc98934a7d9bfa8ab698a56fcd3fa2fbfeee28181781",
+  "sha256": "bbce6ff168442bf5c279dc98934a7d9bfa8ab698a56fcd3fa2fbfeee28181781",
+  "bytes": 16968776,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "One unbroken real time 4 second vertical live action cinema shot. Preserve the exact people, materials, warm practical light, 35mm texture and portrait composition of the reference. Intimate unsentimental drama. Exactly one middle-aged clown seated in the red booth, extreme close-up, camera locked. His upturned palm is left just where it is. He lowers his lids. His OTHER hand immediately brings a large clean white linen napkin up from below. Matter-of-factly he presses and wipes the whipped cream off his face in one broad continuous stroke from forehead down over his nose and chin. The white cloth momentarily covers his whole face. Underneath, his waterproof hand-painted makeup, his foam red nose and his orange side hair stay intact. No smile or mouth movement. Sound is close sound of napkin fabric against stubble over a dying patter of distant restaurant applause.\nNo cuts or change of lens. No duplicate limbs or subject, no subtitles, no words on screen, no graphics, no musical score. No speech, no vocals.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_32ad1766ab8383dd1cb85c498d43ba4040cca0ce32e46afbd9706c7f7b003388",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34100,
+      "createdAt": "2026-12-15T20:42:57.587Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "24426382acabb9ea1bd1504e833204f7687a23e262e78966b18edc481ec5f602",
+          "bytes": 11455118,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "1e0c5c0b39e395ad4565993b5a96a0ebc2d960a0e20a754b24ad731f7a4c3449"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

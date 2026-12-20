@@ -523,6 +523,23 @@
       }
     },
     {
+      "id": "clip_028d0d79d0e8471866ff7eddb153c2f8f8a549cee7387e8c2371030f7133ba76",
+      "metadata": "clips/clip_028d0d79d0e8471866ff7eddb153c2f8f8a549cee7387e8c2371030f7133ba76.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_0290c1522c810ebdc3f08b58546af5e41b1dc6808883ea4cc81cdf9085c41b30",
       "metadata": "clips/clip_0290c1522c810ebdc3f08b58546af5e41b1dc6808883ea4cc81cdf9085c41b30.json",
       "labels": [
@@ -1667,6 +1684,23 @@
       }
     },
     {
+      "id": "clip_071ab8a35c0d1b4da1db43ef634f9cd1242f4f8e2e6c4b3d4c50ca37739cfeb3",
+      "metadata": "clips/clip_071ab8a35c0d1b4da1db43ef634f9cd1242f4f8e2e6c4b3d4c50ca37739cfeb3.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 0.416667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
+      }
+    },
+    {
       "id": "clip_072aa1fa7ea195dda35ad71b9877381d43eb539a28e3942d7470dbdaf683ab21",
       "metadata": "clips/clip_072aa1fa7ea195dda35ad71b9877381d43eb539a28e3942d7470dbdaf683ab21.json",
       "labels": [
@@ -1740,6 +1774,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_076c92537b1e81477b7ba9b3e05f3102633795fe8c3e6cadbfb4668bf2752623",
+      "metadata": "clips/clip_076c92537b1e81477b7ba9b3e05f3102633795fe8c3e6cadbfb4668bf2752623.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 9
       }
     },
     {
@@ -2970,6 +3021,23 @@
       }
     },
     {
+      "id": "clip_0d8939538a370cca93c4fbf81b6a58155d6398767020d8d49d76ec44afe3adce",
+      "metadata": "clips/clip_0d8939538a370cca93c4fbf81b6a58155d6398767020d8d49d76ec44afe3adce.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 0.25,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_0db288f2ee2a4892f07851baeeb7ac2f618296bdff67f4e6d4f3ea81f3757ece",
       "metadata": "clips/clip_0db288f2ee2a4892f07851baeeb7ac2f618296bdff67f4e6d4f3ea81f3757ece.json",
       "labels": [
@@ -3003,6 +3071,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_0e039ec9de3320940ffdfb55e0fb871ceb4a330d4b740349f90079139eb42b99",
+      "metadata": "clips/clip_0e039ec9de3320940ffdfb55e0fb871ceb4a330d4b740349f90079139eb42b99.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -3823,6 +3908,23 @@
       }
     },
     {
+      "id": "clip_125bd1a3ec9b1ce32747c15d3c91b4a450edf1627cfe1ce2cc4eb78ee96d5204",
+      "metadata": "clips/clip_125bd1a3ec9b1ce32747c15d3c91b4a450edf1627cfe1ce2cc4eb78ee96d5204.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 6
+      }
+    },
+    {
       "id": "clip_12b588dbf31a31654a97388d32a1335f885d7f33b5e79272534eff73a84a0418",
       "metadata": "clips/clip_12b588dbf31a31654a97388d32a1335f885d7f33b5e79272534eff73a84a0418.json",
       "labels": [
@@ -3896,6 +3998,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_1347a1daf45c1778170cd43d8792677d11e24234b0eb181a43de391ae1d9c30a",
+      "metadata": "clips/clip_1347a1daf45c1778170cd43d8792677d11e24234b0eb181a43de391ae1d9c30a.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 6
       }
     },
     {
@@ -4814,6 +4933,23 @@
       }
     },
     {
+      "id": "clip_1821075d8a5ed036cb9f70d8cd96e25eab59340fcbd4a7b51af34a4c1cda6d16",
+      "metadata": "clips/clip_1821075d8a5ed036cb9f70d8cd96e25eab59340fcbd4a7b51af34a4c1cda6d16.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 2.5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 7
+      }
+    },
+    {
       "id": "clip_182d97f439aee6d3e9cabfbb3374a2445bc4b4a53a550cf99cfab08cc06d068b",
       "metadata": "clips/clip_182d97f439aee6d3e9cabfbb3374a2445bc4b4a53a550cf99cfab08cc06d068b.json",
       "labels": [
@@ -5479,6 +5615,23 @@
       }
     },
     {
+      "id": "clip_1b23387c2efe64bb9c5b3bbd96e2ee225dd996b288ed58c9ff62caec02735540",
+      "metadata": "clips/clip_1b23387c2efe64bb9c5b3bbd96e2ee225dd996b288ed58c9ff62caec02735540.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_1b2438892368156cc36ea9171825da733e460691df6b167db24bca7c02c54c62",
       "metadata": "clips/clip_1b2438892368156cc36ea9171825da733e460691df6b167db24bca7c02c54c62.json",
       "labels": [
@@ -5758,6 +5911,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_1c5f84584eaf969ffc77f7a592bde5a8132a43fd2dd5ecb33138296d7c336674",
+      "metadata": "clips/clip_1c5f84584eaf969ffc77f7a592bde5a8132a43fd2dd5ecb33138296d7c336674.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 6
       }
     },
     {
@@ -7695,6 +7865,23 @@
       }
     },
     {
+      "id": "clip_24bc97021fb255c0c881faa29527a165fb5dcef98f52ce6cfebe5e2006fdacaa",
+      "metadata": "clips/clip_24bc97021fb255c0c881faa29527a165fb5dcef98f52ce6cfebe5e2006fdacaa.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4.125,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 6
+      }
+    },
+    {
       "id": "clip_24f5c4a3af1793ac33dce389604098256627541c0cad5996508b4b9bc3d69e4f",
       "metadata": "clips/clip_24f5c4a3af1793ac33dce389604098256627541c0cad5996508b4b9bc3d69e4f.json",
       "labels": [
@@ -8338,6 +8525,23 @@
       }
     },
     {
+      "id": "clip_282c6e8403ccd992c71009adc043e1f46141852927f8d4a564513c10d6033f7e",
+      "metadata": "clips/clip_282c6e8403ccd992c71009adc043e1f46141852927f8d4a564513c10d6033f7e.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
+      }
+    },
+    {
       "id": "clip_283d31a48cf314d18a82f1ff7ace5219036438f849cd549526d34fce5c4951b9",
       "metadata": "clips/clip_283d31a48cf314d18a82f1ff7ace5219036438f849cd549526d34fce5c4951b9.json",
       "labels": [
@@ -8390,6 +8594,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_2898c3fd4af41bb3d163de0409e893091cc430524b248db7d1b6490de6fd526d",
+      "metadata": "clips/clip_2898c3fd4af41bb3d163de0409e893091cc430524b248db7d1b6490de6fd526d.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 6,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -12085,6 +12306,23 @@
       }
     },
     {
+      "id": "clip_395e8287fd083fb8aec8294d7b577e3290086a9d7c583a13abdee4202b7a3aad",
+      "metadata": "clips/clip_395e8287fd083fb8aec8294d7b577e3290086a9d7c583a13abdee4202b7a3aad.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_39622a208b97a8b945df16b3a096b7b241c2dd8a9db6b78e633d636f5d529c56",
       "metadata": "clips/clip_39622a208b97a8b945df16b3a096b7b241c2dd8a9db6b78e633d636f5d529c56.json",
       "labels": [],
@@ -14994,6 +15232,23 @@
       }
     },
     {
+      "id": "clip_47b905feb9ae7f1b04a6b4bb85d09efbb4d0eb788d16c2f1ef5ab9c738427f3f",
+      "metadata": "clips/clip_47b905feb9ae7f1b04a6b4bb85d09efbb4d0eb788d16c2f1ef5ab9c738427f3f.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 0.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_47cd69c60a49e9ab35560f668e2997ee6fd686c205d13486a9e1b66aeeae62b3",
       "metadata": "clips/clip_47cd69c60a49e9ab35560f668e2997ee6fd686c205d13486a9e1b66aeeae62b3.json",
       "labels": [
@@ -17019,6 +17274,23 @@
       }
     },
     {
+      "id": "clip_4ffe9aa86580dda353dc734db545a4d4052a8b1cf5d99ca3f76796752b73162b",
+      "metadata": "clips/clip_4ffe9aa86580dda353dc734db545a4d4052a8b1cf5d99ca3f76796752b73162b.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_50161587f2b8ed3ff2ff59007eba67564e82365c731cac0968c28055576b0222",
       "metadata": "clips/clip_50161587f2b8ed3ff2ff59007eba67564e82365c731cac0968c28055576b0222.json",
       "labels": [],
@@ -17418,6 +17690,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_513c7eecf7de797a4e6f20765544c9e4eff93c9192fd07070d070cf416eb9481",
+      "metadata": "clips/clip_513c7eecf7de797a4e6f20765544c9e4eff93c9192fd07070d070cf416eb9481.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4.708333,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -18608,6 +18897,23 @@
       "durationSeconds": 8,
       "width": 720,
       "height": 1280,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_56e25fc0ed330f8815adcc04f10e249499b677b7f15e4b390091e756fdb856c6",
+      "metadata": "clips/clip_56e25fc0ed330f8815adcc04f10e249499b677b7f15e4b390091e756fdb856c6.json",
+      "labels": [],
+      "kind": "delivery",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 50.541667,
+      "width": 2160,
+      "height": 3840,
       "hasPrompt": false,
       "uses": {
         "planned": 0,
@@ -22101,6 +22407,23 @@
       }
     },
     {
+      "id": "clip_64ae30e7e6cdc30eb3d8f83969ba6ac83c0ea3dcbfb2fc9d6ab3d708847696b6",
+      "metadata": "clips/clip_64ae30e7e6cdc30eb3d8f83969ba6ac83c0ea3dcbfb2fc9d6ab3d708847696b6.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
+      }
+    },
+    {
       "id": "clip_64b146979077c2d90990bea084c7a592f136d4e53946550f83afb6fa8016079f",
       "metadata": "clips/clip_64b146979077c2d90990bea084c7a592f136d4e53946550f83afb6fa8016079f.json",
       "labels": [
@@ -22717,6 +23040,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_6766273c62a00eab9cc98820224cc9cc8222bc67ca13cb94edc7449c4088b306",
+      "metadata": "clips/clip_6766273c62a00eab9cc98820224cc9cc8222bc67ca13cb94edc7449c4088b306.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -23666,6 +24006,23 @@
       "uses": {
         "planned": 2,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_6bafee0da703c97a34550712efcf504e6d3a6784a6294b4a2f4dd26fa044038f",
+      "metadata": "clips/clip_6bafee0da703c97a34550712efcf504e6d3a6784a6294b4a2f4dd26fa044038f.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 2,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
       }
     },
     {
@@ -25385,6 +25742,23 @@
       }
     },
     {
+      "id": "clip_72573424854fd872a671889942de2ec3fba7988bb416ebcd6f8d0d671a00e319",
+      "metadata": "clips/clip_72573424854fd872a671889942de2ec3fba7988bb416ebcd6f8d0d671a00e319.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 1,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_72608e2cc99ba1a739631283c236b65ee11ae5d12e3cd42d553da6da489dfe79",
       "metadata": "clips/clip_72608e2cc99ba1a739631283c236b65ee11ae5d12e3cd42d553da6da489dfe79.json",
       "labels": [
@@ -26032,6 +26406,23 @@
       }
     },
     {
+      "id": "clip_74bd395ea793ea40e4fb0cbae571fac41e3a822a7b7752f1bc3830b3f059acdc",
+      "metadata": "clips/clip_74bd395ea793ea40e4fb0cbae571fac41e3a822a7b7752f1bc3830b3f059acdc.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 1,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
+      }
+    },
+    {
       "id": "clip_74d7f9a5de82d496a7c634f227f133d956aa28951abf3a63bc62976c287b7ee0",
       "metadata": "clips/clip_74d7f9a5de82d496a7c634f227f133d956aa28951abf3a63bc62976c287b7ee0.json",
       "labels": [
@@ -26214,6 +26605,23 @@
       "uses": {
         "planned": 0,
         "rendered": 1
+      }
+    },
+    {
+      "id": "clip_75887361ffaa4b8af714e1a676804dbfb146badbbf4c112cc5865cc90ab12baf",
+      "metadata": "clips/clip_75887361ffaa4b8af714e1a676804dbfb146badbbf4c112cc5865cc90ab12baf.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 2.25,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
       }
     },
     {
@@ -26500,6 +26908,23 @@
       }
     },
     {
+      "id": "clip_76a75ace3e7fa6ed3da79cacee312776a342d788a93fad30cc44e9867e5f5140",
+      "metadata": "clips/clip_76a75ace3e7fa6ed3da79cacee312776a342d788a93fad30cc44e9867e5f5140.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 0.5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
+      }
+    },
+    {
       "id": "clip_76bcb99252d1d5ee627be26af5fc35d3c20747278b41174edb5e42706a0f7e29",
       "metadata": "clips/clip_76bcb99252d1d5ee627be26af5fc35d3c20747278b41174edb5e42706a0f7e29.json",
       "labels": [
@@ -26571,6 +26996,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_77272324175071ff063b684299c8b3008e1a93a0beb9cfd478cee4d11945b097",
+      "metadata": "clips/clip_77272324175071ff063b684299c8b3008e1a93a0beb9cfd478cee4d11945b097.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 6,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -29236,6 +29678,23 @@
       }
     },
     {
+      "id": "clip_8402e0fde2f4554becbfd26685403d8d76a47fa3fdb4a88216fb7bdf059471b6",
+      "metadata": "clips/clip_8402e0fde2f4554becbfd26685403d8d76a47fa3fdb4a88216fb7bdf059471b6.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 3.125,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 7
+      }
+    },
+    {
       "id": "clip_8404691404e6894f299d87e51771fb08aa06b01d411e47493dd9a3a797156bfb",
       "metadata": "clips/clip_8404691404e6894f299d87e51771fb08aa06b01d411e47493dd9a3a797156bfb.json",
       "labels": [
@@ -30802,6 +31261,23 @@
       }
     },
     {
+      "id": "clip_8a853913264f84b7f7d904db91fde4e09024d4661697a41a1accfe01d4caa360",
+      "metadata": "clips/clip_8a853913264f84b7f7d904db91fde4e09024d4661697a41a1accfe01d4caa360.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 8.5,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 23
+      }
+    },
+    {
       "id": "clip_8a8cfdf358c608fe648ec17f533c95dcd7426c2d8af208751483318567c4130c",
       "metadata": "clips/clip_8a8cfdf358c608fe648ec17f533c95dcd7426c2d8af208751483318567c4130c.json",
       "labels": [
@@ -30818,6 +31294,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_8aa86b5c4dc87327d6e5a80018b45406b94974bf062b6e7d2e2de00f8f9e3f39",
+      "metadata": "clips/clip_8aa86b5c4dc87327d6e5a80018b45406b94974bf062b6e7d2e2de00f8f9e3f39.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
       }
     },
     {
@@ -31270,6 +31763,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_8d0b7671ff920f95a48c50bec2b6ca11aa5042f446131ab83394ae030275acd0",
+      "metadata": "clips/clip_8d0b7671ff920f95a48c50bec2b6ca11aa5042f446131ab83394ae030275acd0.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 9
       }
     },
     {
@@ -32902,6 +33412,23 @@
       }
     },
     {
+      "id": "clip_95636280f6d47c3852fe035dab92b849ce542c3db33883b55a59f170864e9f6a",
+      "metadata": "clips/clip_95636280f6d47c3852fe035dab92b849ce542c3db33883b55a59f170864e9f6a.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 2.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
+      }
+    },
+    {
       "id": "clip_95734d0a2821f5802ac25ab391708add6d00e1398663f7cf8c1c0e6b97c16128",
       "metadata": "clips/clip_95734d0a2821f5802ac25ab391708add6d00e1398663f7cf8c1c0e6b97c16128.json",
       "labels": [
@@ -32939,6 +33466,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_958851e01662ffcf0c31ec0fd8836a36fd4f0dbadc4b51dc6c2557a64be6b07d",
+      "metadata": "clips/clip_958851e01662ffcf0c31ec0fd8836a36fd4f0dbadc4b51dc6c2557a64be6b07d.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 8,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -33137,6 +33681,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_968567c079725b7176ed4c8dea61045df91181231e2adefcfce73b26be02d9c5",
+      "metadata": "clips/clip_968567c079725b7176ed4c8dea61045df91181231e2adefcfce73b26be02d9c5.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -35246,6 +35807,23 @@
       }
     },
     {
+      "id": "clip_9f7dca47d52b6d6a4cbd06bf7aee820d9a5c46c0010e484949a97b84cfb171c4",
+      "metadata": "clips/clip_9f7dca47d52b6d6a4cbd06bf7aee820d9a5c46c0010e484949a97b84cfb171c4.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_9f841d93b53abcd42a521396bf706e28f16fa94925c3e1efb4c00197ae569b80",
       "metadata": "clips/clip_9f841d93b53abcd42a521396bf706e28f16fa94925c3e1efb4c00197ae569b80.json",
       "labels": [
@@ -36908,6 +37486,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_a7b820c5598c4eb8a147bcfcf9c77b5f4924e7484d431bff307aa5b202ae3ca2",
+      "metadata": "clips/clip_a7b820c5598c4eb8a147bcfcf9c77b5f4924e7484d431bff307aa5b202ae3ca2.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 8,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {
@@ -38642,6 +39237,23 @@
       }
     },
     {
+      "id": "clip_b06179a91808e17c00efebefd94dee3e6b3094d0d2e1b0888c09d2fc1a6d8636",
+      "metadata": "clips/clip_b06179a91808e17c00efebefd94dee3e6b3094d0d2e1b0888c09d2fc1a6d8636.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_b079a2eaa39b23e65562f38d6ec981a311e2ec2cf2eef8155030d5e8952c327a",
       "metadata": "clips/clip_b079a2eaa39b23e65562f38d6ec981a311e2ec2cf2eef8155030d5e8952c327a.json",
       "labels": [
@@ -39978,6 +40590,23 @@
       }
     },
     {
+      "id": "clip_b8111619366636dcca8267a1d9fde43c37f07d88836ea0ef027d3d521879c39b",
+      "metadata": "clips/clip_b8111619366636dcca8267a1d9fde43c37f07d88836ea0ef027d3d521879c39b.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 6.625,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 8
+      }
+    },
+    {
       "id": "clip_b81c9f8f3b79a5680b687990825446b0f4726e3be5fa84991bc22661fb4bcfee",
       "metadata": "clips/clip_b81c9f8f3b79a5680b687990825446b0f4726e3be5fa84991bc22661fb4bcfee.json",
       "labels": [
@@ -41071,6 +41700,23 @@
       }
     },
     {
+      "id": "clip_bbce6ff168442bf5c279dc98934a7d9bfa8ab698a56fcd3fa2fbfeee28181781",
+      "metadata": "clips/clip_bbce6ff168442bf5c279dc98934a7d9bfa8ab698a56fcd3fa2fbfeee28181781.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_bbdb5021aa64515c4ee0386edc944927938f86988ada8a0828b58e1469e108c6",
       "metadata": "clips/clip_bbdb5021aa64515c4ee0386edc944927938f86988ada8a0828b58e1469e108c6.json",
       "labels": [
@@ -41163,6 +41809,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_bc3d68d332e1169c906275053e7ce1ef97dc6f361d17f8eefe137dca3d0ce3bc",
+      "metadata": "clips/clip_bc3d68d332e1169c906275053e7ce1ef97dc6f361d17f8eefe137dca3d0ce3bc.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4.708333,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 4
       }
     },
     {
@@ -41506,6 +42169,23 @@
       }
     },
     {
+      "id": "clip_be0e23f461ec6b87571b79f0c32ff8de3331567bfa5d2ab8fd00c8f05fdcffdf",
+      "metadata": "clips/clip_be0e23f461ec6b87571b79f0c32ff8de3331567bfa5d2ab8fd00c8f05fdcffdf.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
       "id": "clip_be2bea7d35ae30bb2f1ab26737aca1195d94a7fc591cb260cf9dbae6345e93c0",
       "metadata": "clips/clip_be2bea7d35ae30bb2f1ab26737aca1195d94a7fc591cb260cf9dbae6345e93c0.json",
       "labels": [
@@ -41828,6 +42508,23 @@
       "uses": {
         "planned": 3,
         "rendered": 3
+      }
+    },
+    {
+      "id": "clip_bf7c9bfa36117024add0db8568823873ea8c5ad7cfabf282989178f390658cb1",
+      "metadata": "clips/clip_bf7c9bfa36117024add0db8568823873ea8c5ad7cfabf282989178f390658cb1.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 2,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -42914,6 +43611,23 @@
       }
     },
     {
+      "id": "clip_c35e19666c0e98e0839b4389879433d12f936f849e35b4b1446e433b28c8031e",
+      "metadata": "clips/clip_c35e19666c0e98e0839b4389879433d12f936f849e35b4b1446e433b28c8031e.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
+      }
+    },
+    {
       "id": "clip_c36ce4d30df5c960097d284d7c26e3f99e65fecc0e5cd652ae203660d9a49f6b",
       "metadata": "clips/clip_c36ce4d30df5c960097d284d7c26e3f99e65fecc0e5cd652ae203660d9a49f6b.json",
       "labels": [
@@ -43009,6 +43723,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_c3dd15b19a39ba372d0614a3cd1988b7169c3f92197653648c41859d82ad14f5",
+      "metadata": "clips/clip_c3dd15b19a39ba372d0614a3cd1988b7169c3f92197653648c41859d82ad14f5.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 8.5,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -47852,6 +48583,23 @@
       }
     },
     {
+      "id": "clip_da2eedc8b67104d9a2e59f2e07f9447a11aae4e461484f84a9ec6d35269651b0",
+      "metadata": "clips/clip_da2eedc8b67104d9a2e59f2e07f9447a11aae4e461484f84a9ec6d35269651b0.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 7.916667,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_da2fb88a4c970bcc31921a870242fad1140a35c94f68f65ba7cc5fbc35fe569b",
       "metadata": "clips/clip_da2fb88a4c970bcc31921a870242fad1140a35c94f68f65ba7cc5fbc35fe569b.json",
       "labels": [
@@ -48090,6 +48838,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_db44b03a14307e9effdd54294b80558acc759107e1c52f263b5278873a2a0f8a",
+      "metadata": "clips/clip_db44b03a14307e9effdd54294b80558acc759107e1c52f263b5278873a2a0f8a.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 2.083333,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 10
       }
     },
     {
@@ -48338,6 +49103,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_dca15ab4c7643631d7873b9f0d458236207f2c0d66080dff8d0ff21e6dfdb0f4",
+      "metadata": "clips/clip_dca15ab4c7643631d7873b9f0d458236207f2c0d66080dff8d0ff21e6dfdb0f4.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -48793,6 +49575,23 @@
       }
     },
     {
+      "id": "clip_df0d7cb57f105b55cbc7ad526f7fe2eb5c9e20a8b1da375cc135e01bdbbadf4b",
+      "metadata": "clips/clip_df0d7cb57f105b55cbc7ad526f7fe2eb5c9e20a8b1da375cc135e01bdbbadf4b.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 0.416667,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
+      }
+    },
+    {
       "id": "clip_df84c0fc4d078ea8e7844bd3ee2d9cb6e565df1ec6c70c7fe3a7f46c0e37d7f4",
       "metadata": "clips/clip_df84c0fc4d078ea8e7844bd3ee2d9cb6e565df1ec6c70c7fe3a7f46c0e37d7f4.json",
       "labels": [],
@@ -49185,6 +49984,23 @@
       }
     },
     {
+      "id": "clip_e11db076dea35e5caf6726c8a41cba0cf721131ff1dc04cb64ccf6502ffc901c",
+      "metadata": "clips/clip_e11db076dea35e5caf6726c8a41cba0cf721131ff1dc04cb64ccf6502ffc901c.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 11.833333,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 18
+      }
+    },
+    {
       "id": "clip_e14edb0ed78e589e3ce3ebcd9bf87ca52583ce558527c05e2937fc8e33078545",
       "metadata": "clips/clip_e14edb0ed78e589e3ce3ebcd9bf87ca52583ce558527c05e2937fc8e33078545.json",
       "labels": [
@@ -49334,6 +50150,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_e22d1bdaf8472b915936bc283fac9c98201243dd8e180e6304a1bb0778584bd4",
+      "metadata": "clips/clip_e22d1bdaf8472b915936bc283fac9c98201243dd8e180e6304a1bb0778584bd4.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 2
       }
     },
     {
@@ -49911,6 +50744,23 @@
       "width": 1280,
       "height": 720,
       "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 0
+      }
+    },
+    {
+      "id": "clip_e47511f81348adf786ae8e42d6cde20ec8170fbc61b68f06846a3da5f931a02e",
+      "metadata": "clips/clip_e47511f81348adf786ae8e42d6cde20ec8170fbc61b68f06846a3da5f931a02e.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 4,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
       "uses": {
         "planned": 0,
         "rendered": 0
@@ -51822,6 +52672,23 @@
       }
     },
     {
+      "id": "clip_ee31d1fccb3bc4a4f48a3afc7d0a998feeffc49c65915bf20f35d8ccb0dce411",
+      "metadata": "clips/clip_ee31d1fccb3bc4a4f48a3afc7d0a998feeffc49c65915bf20f35d8ccb0dce411.json",
+      "labels": [],
+      "kind": "unknown",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 0.25,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 5
+      }
+    },
+    {
       "id": "clip_ee3c053614d51797daa04f48ae82893ab211404d00a060f919e47cde62d037bd",
       "metadata": "clips/clip_ee3c053614d51797daa04f48ae82893ab211404d00a060f919e47cde62d037bd.json",
       "labels": [
@@ -53201,6 +54068,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_f393b0cdd959e12bd4496374199c574449cdc62c4426e0fe23d54e74fd0b775a",
+      "metadata": "clips/clip_f393b0cdd959e12bd4496374199c574449cdc62c4426e0fe23d54e74fd0b775a.json",
+      "labels": [],
+      "kind": "derived",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 6,
+      "width": 2160,
+      "height": 3840,
+      "hasPrompt": false,
+      "uses": {
+        "planned": 0,
+        "rendered": 1
       }
     },
     {
@@ -54708,6 +55592,23 @@
       "uses": {
         "planned": 0,
         "rendered": 0
+      }
+    },
+    {
+      "id": "clip_fa9dec06f5c2a99316a0857868ec8bfbc28bbc10d4b2d030b17d2df873041030",
+      "metadata": "clips/clip_fa9dec06f5c2a99316a0857868ec8bfbc28bbc10d4b2d030b17d2df873041030.json",
+      "labels": [],
+      "kind": "source",
+      "collections": [
+        "dom-the-clown-part-3"
+      ],
+      "durationSeconds": 6,
+      "width": 1080,
+      "height": 1920,
+      "hasPrompt": true,
+      "uses": {
+        "planned": 0,
+        "rendered": 3
       }
     },
     {

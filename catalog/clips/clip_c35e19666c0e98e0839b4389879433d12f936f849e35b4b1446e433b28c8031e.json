@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_c35e19666c0e98e0839b4389879433d12f936f849e35b4b1446e433b28c8031e",
+  "sha256": "c35e19666c0e98e0839b4389879433d12f936f849e35b4b1446e433b28c8031e",
+  "bytes": 13382556,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "One unbroken real time 4 second vertical live action cinema shot. Preserve the exact people, materials, warm practical light, 35mm texture and portrait composition of the reference. Intimate unsentimental drama. Already mid-stride. One stocky unusually short-legged adult man walks directly toward us at a natural steady pace, away from the bright casino. The low 35 cm camera walks backward at his speed, full body with shoes in frame throughout. Alternate the feet in ordinary short weight-bearing steps. Slight arm swing, eyes tired looking past us. The canopy recedes behind him. Maintain his painted face and exact proportions throughout, no cream, no smiling, no one else. Only worn leather shoe footfalls and distant traffic, dry pavement.\nNo cuts or change of lens. No duplicate limbs or subject, no subtitles, no words on screen, no graphics, no musical score. No speech, no vocals.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_dd3d480b9f42762b72124120fd1b6531cdb1f9aadfd2581123be970af34d45c2",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34102,
+      "createdAt": "2026-12-15T20:43:11.180Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "b627a78e4cc327dd94c0cac809583284215f873e949b7c4a91c7ba7a7295d3f7",
+          "bytes": 2277227,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "14dc5a3bff1c04f89ebd5cc9568df9742cf0be390cd359546d38d10ab2a3cdde"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

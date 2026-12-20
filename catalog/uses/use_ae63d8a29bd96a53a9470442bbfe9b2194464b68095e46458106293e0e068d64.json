@@ -1,0 +1,19 @@
+{
+  "clipId": "clip_df0d7cb57f105b55cbc7ad526f7fe2eb5c9e20a8b1da375cc135e01bdbbadf4b",
+  "projectId": "dom-the-clown-part-3",
+  "editVersion": "finish/v4-4k",
+  "segmentIndex": 26,
+  "shotId": "S18",
+  "status": "rendered",
+  "evidence": "saved-finishing-master",
+  "range": {
+    "unit": "frames",
+    "start": 9,
+    "length": 1,
+    "fps": 24
+  },
+  "timelineStartFrame": 1212,
+  "outputSha256": "56e25fc0ed330f8815adcc04f10e249499b677b7f15e4b390091e756fdb856c6",
+  "schemaVersion": 1,
+  "id": "use_ae63d8a29bd96a53a9470442bbfe9b2194464b68095e46458106293e0e068d64"
+}

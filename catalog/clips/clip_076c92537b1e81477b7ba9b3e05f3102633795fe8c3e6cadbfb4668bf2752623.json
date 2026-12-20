@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_076c92537b1e81477b7ba9b3e05f3102633795fe8c3e6cadbfb4668bf2752623",
+  "sha256": "076c92537b1e81477b7ba9b3e05f3102633795fe8c3e6cadbfb4668bf2752623",
+  "bytes": 7259332,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Vertical live action film. Single locked shot in real time. Preserve the exact portrait framing and practical light. A long quiet listening portrait. The one tired man on the sofa sits almost perfectly still in his undershirt. Hold his gaze staring straight at the camera for the first TWO FULL SECONDS. Almost imperceptible breathing. Then make ONE single small motion in the entire scene. His eyes drift to the LEFT edge of the image, and his nose follows them in one slow simple turn to his own right until he reaches the supplied final pose. He freezes in that exact position, eyes open, watching something offscreen for the remaining two seconds. No other movement of his head, body, mouth, hands, or of the camera. Keep his bald head with orange side tufts, long red painted lips, green cheek and red foam nose. Only a faint breath in still air. No cuts, no music, no speech, no text, no graphics, no camera movement.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_822491d384be9fc807e27be64d8ab53fa06a686019c25282e68c38b8653ac066",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34225,
+      "createdAt": "2026-12-15T20:46:35.781Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "7068059d0fa24d0c690b4c450f863435aba73118d12fbd50619db0f77f0318de",
+          "bytes": 2383633,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "2dd44fd603ae9e783b850ad4d997e80001f47e1380534a488f9ec226b880c1ef",
+          "bytes": 2160852,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "5794970558160f260c3255bf984aea492b98883bc2bc5cc8c846b2f12045572d"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

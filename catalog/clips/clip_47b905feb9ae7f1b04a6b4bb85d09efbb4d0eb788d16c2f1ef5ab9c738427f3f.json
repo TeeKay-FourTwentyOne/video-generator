@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_47b905feb9ae7f1b04a6b4bb85d09efbb4d0eb788d16c2f1ef5ab9c738427f3f",
+  "sha256": "47b905feb9ae7f1b04a6b4bb85d09efbb4d0eb788d16c2f1ef5ab9c738427f3f",
+  "bytes": 1190573,
+  "extension": ".mp4",
+  "kind": "derived",
+  "technical": {
+    "durationSeconds": 0.5,
+    "width": 2160,
+    "height": 3840,
+    "frameRate": "24/1",
+    "frameCount": 12,
+    "videoCodec": "h264",
+    "audioCodec": null
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

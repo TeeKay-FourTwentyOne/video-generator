@@ -8,11 +8,11 @@ import { createHash } from 'node:crypto';
 import { archiveWorkspace, verifyArchive, MANIFEST } from './archive.mjs';
 import { planRetention, applyRetention, purgeRetention } from './archive-retention.mjs';
 
-async function fixture(t, extraFiles = []) {
+async function fixture(t, extraFiles = [], slug = 'example-v1') {
   const repo = await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(), 'film-retention-')));
   t.after(() => fs.rm(repo, { recursive: true, force: true }));
-  const source = path.join(repo, 'data/workspace/example-v1');
-  const root = path.join(repo, 'data/workspace-archive/example-v1');
+  const source = path.join(repo, 'data/workspace', slug);
+  const root = path.join(repo, 'data/workspace-archive', slug);
   for (const dir of ['final/v1', 'final/v2-4k', 'sources', 'edit', 'refs', 'renders/cache', 'render/v1/frames', 'qa', 'audio', 'audio/mix-v3']) await fs.mkdir(path.join(source, dir), { recursive: true });
   const master = path.join(source, 'final/v2-4k/film.mp4');
   const r = spawnSync('ffmpeg', ['-v', 'error', '-f', 'lavfi', '-i', 'color=black:s=2160x3840:r=24',
@@ -40,8 +40,8 @@ async function fixture(t, extraFiles = []) {
     await fs.writeFile(path.join(source, file), `fixture ${file}`);
   }
   const sha256 = createHash('sha256').update(await fs.readFile(master)).digest('hex');
-  await archiveWorkspace(repo, 'example-v1');
-  const selection = { schemaVersion: 1, slug: 'example-v1', master: { path: 'final/v2-4k/film.mp4', sha256 },
+  await archiveWorkspace(repo, slug);
+  const selection = { schemaVersion: 1, slug, master: { path: 'final/v2-4k/film.mp4', sha256 },
     dependencyReview: 'Original takes, score, reference and edit metadata retained. Only derived media selected.',
     remove: [{ path: 'final/v1/film.mp4', reason: 'superseded edit' }, { path: 'edit/soundtrack-v1.wav', reason: 'intermediate mix' }] };
   const receipt = 'data/release-receipts/example/retention';
@@ -282,4 +282,26 @@ test('temporary QA mix requires its exact name, review class and matching hash',
   assert.equal((await purgeRetention(repo, receipt)).removedFiles, 1);
   await assert.rejects(fs.stat(path.join(root, file)), { code: 'ENOENT' });
   assert.equal(await fs.readFile(path.join(root, stem), 'utf8'), 'protected stem');
+});
+
+test('Just One More legacy mixes require the matching project, class and digest and preserve adjacent stems', async t => {
+  const mixes = ['draft1/assembly0/mix.wav', 'edit/mix.wav', 'edit/mix-r1.wav', 'edit/motion.wav',
+    'motion/mix/mix.wav', 'revise3/mix/mix.wav', 'finish4/mix/mix.wav'];
+  const stem = 'draft1/assembly0/steps.wav';
+  const { repo, root, selection, receipt } = await fixture(t, [...mixes, stem], 'dom-the-clown-part-3-v1');
+  const item = file => ({ path: file, derivativeClass: 'complete-mix', reason: 'verified full mix',
+    sha256: createHash('sha256').update('fixture ' + file).digest('hex') });
+  const remove = mixes.map(item);
+  const other = await fixture(t, mixes);
+  for (const entry of remove) {
+    await assert.rejects(planRetention(other.repo, { ...other.selection, remove: [entry] }), /Unsafe/);
+  }
+  await assert.rejects(planRetention(repo, { ...selection, remove: [item(stem)] }), /Unsafe/);
+  await assert.rejects(planRetention(repo, { ...selection, remove: [{ ...remove[0], derivativeClass: undefined }] }), /Unsafe/);
+  await assert.rejects(planRetention(repo, { ...selection, remove: [{ ...remove[0], sha256: '0'.repeat(64) }] }), /SHA-256/);
+  const plan = await planRetention(repo, { ...selection, remove });
+  assert.equal(plan.files, mixes.length);
+  await applyRetention(repo, plan, receipt);
+  assert.equal((await purgeRetention(repo, receipt)).phase, 'complete');
+  assert.equal(await fs.readFile(path.join(root, stem), 'utf8'), 'fixture ' + stem);
 });

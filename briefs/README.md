@@ -30,6 +30,7 @@ Shared canon: [scary-woods](forest_spirit_series_brief.md).
 | [Da Derga’s Hostel](da-derga/README.md) | planned | — | [Brief](da-derga/brief.md) · [Record](da-derga/production.json) |
 | [DECEMBER](december/README.md) | published | monthly-etymology | [Brief](december/brief.md) · [Description](december/description.md) · [Record](december/production.json) |
 | [THE DIGNITY OF WORK](dignity-of-work/README.md) | unknown | — | [Brief](dignity-of-work/brief.md) · [Record](dignity-of-work/production.json) |
+| [Just One More](dom-the-clown-part-3/README.md) | published | — | [Brief](dom-the-clown-part-3/brief.md) · [Description](dom-the-clown-part-3/description.md) · [Record](dom-the-clown-part-3/production.json) |
 | [EVERY WAY HOME](every-way-home/README.md) | published | — | [Brief](every-way-home/brief.md) · [Description](every-way-home/description.md) · [Record](every-way-home/production.json) |
 | [FACE DOWN](face-down/README.md) | published | — | [Brief](face-down/brief.md) · [Description](face-down/description.md) · [Record](face-down/production.json) |
 | [FALSE COLOR — TOGETHER](false-color-together/README.md) | published | false-color | [Brief](false-color-together/brief.md) · [Description](false-color-together/description.md) · [Record](false-color-together/production.json) |

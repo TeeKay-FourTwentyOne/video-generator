@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_a7b820c5598c4eb8a147bcfcf9c77b5f4924e7484d431bff307aa5b202ae3ca2",
+  "sha256": "a7b820c5598c4eb8a147bcfcf9c77b5f4924e7484d431bff307aa5b202ae3ca2",
+  "bytes": 19367320,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 8,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 192,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "One unbroken real time 8 second vertical live action cinema shot. Preserve the exact people, materials, warm practical light, 35mm texture and portrait composition of the reference. Intimate unsentimental drama. Locked two-shot. Two weary coworkers making a routine payment. The older gray-haired moustached WAITER on the RIGHT is the FIRST speaker. In a quiet warm dry older New York baritone the waiter says exactly: \"Thanks, Dom. We'll settle up the tips later.\" As he speaks his gloved hand places the folded bills directly in the bare palm of the seated clown at LEFT, releases them and withdraws empty. Dom closes his fingers around the money. One second of quiet. Then ONLY THE SEATED CLOWN on LEFT, a middle aged man, in a low rough tired untheatrical American voice, looks up at his colleague and replies simply and clearly: \"I'm going home.\" Leave a beat of silence after home. Each voice is close miked, perfect natural sync. No additional words or laughs, no change to makeup. Only low restaurant room tone and paper rustle underneath.\nNo cuts or change of lens. No duplicate limbs or subject, no subtitles, no words on screen, no graphics, no musical score.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_1ef76b7a6381631877653bf7e94e90ba75f0129e9e9948aae24430e053eddcd9",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34101,
+      "createdAt": "2026-12-15T20:42:32.991Z",
+      "parameters": {
+        "durationSeconds": 8,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "df2ad4cf3f7d27086f8052e3b1c112e03f76972a15e83d1a2f2df98a34d9e0e1",
+          "bytes": 2481339,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "f48eca333b7ff957252aac6f0973c0377213529c23333ef7fc501bfa61170a6f"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

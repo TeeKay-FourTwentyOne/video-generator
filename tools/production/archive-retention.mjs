@@ -16,7 +16,7 @@ const exists = file => fs.lstat(file).then(() => true, e => { if (e.code === 'EN
 const read = async (repo, file) => JSON.parse(await fs.readFile(await safePath(repo, file), 'utf8'));
 const video = /\.(mp4|mov|mkv|webm)$/;
 
-function removable(file, derivativeClass) {
+function removable(file, derivativeClass, slug) {
   if (!portablePath(file)) return false;
   if (derivativeClass !== undefined) {
     // Custom editors may keep disposable derivatives outside final/finish.
@@ -29,6 +29,11 @@ function removable(file, derivativeClass) {
     if (derivativeClass === 'frame-cache') return /^renders?\/[^/]+\/frames\/[^/]+\.png$/.test(file);
     if (derivativeClass === 'qa-render') return /^qa\/.+/.test(file) && video.test(file);
     if (derivativeClass === 'complete-mix') {
+      // These legacy names include motion.wav, which could be a stem in another film.
+      if (slug === 'dom-the-clown-part-3-v1' && [
+        'draft1/assembly0/mix.wav', 'edit/mix.wav', 'edit/mix-r1.wav', 'edit/motion.wav',
+        'motion/mix/mix.wav', 'revise3/mix/mix.wav', 'finish4/mix/mix.wav',
+      ].includes(file)) return true;
       if (file === 'qa/temp-library-mix.wav') return true;
       if (/(?:^|[-_.])stems?(?:[-_.]|$)/.test(path.posix.basename(file))) return false;
       if (/(?:^|\/)(?:sources?|originals?|stems?)-(?:r[1-9]\d*-)?\d{2}\//.test(file)) return false;
@@ -90,7 +95,7 @@ export async function planRetention(repo, selection) {
   requireValue(Array.isArray(selection.remove) && selection.remove.length, 'An exact nonempty removal list is required');
   const seen = new Set();
   const remove = selection.remove.map(item => {
-    requireValue(item && removable(item.path, item.derivativeClass) && item.path !== master.path && !seen.has(item.path), 'Unsafe, duplicate or protected removal path');
+    requireValue(item && removable(item.path, item.derivativeClass, selection.slug) && item.path !== master.path && !seen.has(item.path), 'Unsafe, duplicate or protected removal path');
     requireValue(typeof item.reason === 'string' && item.reason.trim(), 'Each removal needs a reason');
     seen.add(item.path);
     const entry = entries.get(item.path);
@@ -195,7 +200,7 @@ export async function purgeRetention(repo, receipt) {
     requireValue(verified.destination === plan.archive && verified.inventorySha256 === state.afterInventorySha256, 'Archive changed before purge');
     await checkFile(await safePath(repo, `${plan.archive}/${plan.master.path}`), plan.master);
     for (const entry of plan.remove) {
-      requireValue(removable(entry.path, entry.derivativeClass) && entry.path !== plan.master.path, 'Unsafe removal receipt');
+      requireValue(removable(entry.path, entry.derivativeClass, plan.slug) && entry.path !== plan.master.path, 'Unsafe removal receipt');
       requireValue(!(await exists(await safePath(repo, `${plan.archive}/${entry.path}`))), 'Removed file reappeared in archive');
       const file = await safePath(repo, `${receipt}/quarantine/${entry.path}`);
       if (await exists(file)) await checkFile(file, entry);

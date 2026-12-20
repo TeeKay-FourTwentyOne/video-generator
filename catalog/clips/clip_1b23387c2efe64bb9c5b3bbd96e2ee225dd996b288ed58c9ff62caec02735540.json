@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_1b23387c2efe64bb9c5b3bbd96e2ee225dd996b288ed58c9ff62caec02735540",
+  "sha256": "1b23387c2efe64bb9c5b3bbd96e2ee225dd996b288ed58c9ff62caec02735540",
+  "bytes": 7331819,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "One unbroken real time 4 second vertical live action cinema shot. Preserve the exact people, materials, warm practical light, 35mm texture and portrait composition of the reference. Intimate unsentimental drama. Static camera. One bare forearm lifts the hanger by the wood and places its curved metal top onto the existing fixed hook. The hand lets go and slips out left. Heavy fabric settles on the door. One wooden hanger with one beige suit only. No person enters. No face. Close metal tick, cloth friction and a slight knock of wood on wood.\nNo cuts or change of lens. No duplicate limbs or subject, no subtitles, no words on screen, no graphics, no musical score. No speech, no vocals.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_d785958d9b55bbafa92a38c0e39a3a27284b62426cb215d69c3795df5ae25cdc",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34103,
+      "createdAt": "2026-12-15T20:43:38.174Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "a0d86421f1ee297b31272dee04f01dc73b85b2355c14fd4723531e703e7b30f7",
+          "bytes": 2235908,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "ef78d290cff1f644c3d2a1491ed8f3172c2c95a6da9f010bcf34f3afe1e99631",
+          "bytes": 2398391,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "9bb4bbf09fe6f56566f74204cabb6ba5d0fd2b6e1c79bc259c5d3672ac7ecc61"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

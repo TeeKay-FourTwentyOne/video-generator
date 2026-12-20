@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_be0e23f461ec6b87571b79f0c32ff8de3331567bfa5d2ab8fd00c8f05fdcffdf",
+  "sha256": "be0e23f461ec6b87571b79f0c32ff8de3331567bfa5d2ab8fd00c8f05fdcffdf",
+  "bytes": 4887016,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "One unbroken real time 4 second vertical live action cinema shot. Preserve the exact people, materials, warm practical light, 35mm texture and portrait composition of the reference. Intimate unsentimental drama. Camera locked. The door is already moving away from us. Immediately SLAM it fully shut hard into the jamb in under half a second. The right edge meets the frame with a hard wooden thud. Then the ONE EMPTY TRIANGULAR WOOD HANGER on the door swings from its hook, rattles against the door twice and settles there. Absolutely no people, hands, clothes or entry. Latch impact, short room echo, light wood knocks.\nNo cuts or change of lens. No duplicate limbs or subject, no subtitles, no words on screen, no graphics, no musical score. No speech, no vocals.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_3e40b6b015276e7ec6d3cfc6fedf13af942107ad7e921c9c3df0b480237b2f56",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34109,
+      "createdAt": "2026-12-15T20:43:46.647Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "c7f9074f26a4e405959483e5dc6fcb0f7e6f1699d980069caa7f9441e2c47731",
+          "bytes": 2133392,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "c81b3bcafcef82daa0b326365c52a1a5bcbfb46f91fa45acdadec37fae22803c"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

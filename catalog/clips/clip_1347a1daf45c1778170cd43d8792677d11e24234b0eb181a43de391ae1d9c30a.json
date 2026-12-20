@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_1347a1daf45c1778170cd43d8792677d11e24234b0eb181a43de391ae1d9c30a",
+  "sha256": "1347a1daf45c1778170cd43d8792677d11e24234b0eb181a43de391ae1d9c30a",
+  "bytes": 12708670,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 6,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 144,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "One unbroken real time 6 second vertical live action cinema shot. Preserve the exact people, materials, warm practical light, 35mm texture and portrait composition of the reference. Intimate unsentimental drama. Locked camera inches from his face, a single man. For the first four seconds his eyes remain fully closed as he works hard to fall asleep, tiny movements of breathing only. His face relaxes, cheek on pillow. At exactly four seconds both eyes suddenly SNAP wide open in an instant. His gaze immediately darts toward screen RIGHT and he begins to turn his head right toward something offscreen. No talking, no mouth movement. Just breath caught short, soft pillow movement.\nNo cuts or change of lens. No duplicate limbs or subject, no subtitles, no words on screen, no graphics, no musical score. No speech, no vocals.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_8bd6038398581f2edf53e3bc38380d2634cbb7b9f638177c9d9be792c155fda1",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34108,
+      "createdAt": "2026-12-15T20:42:51.519Z",
+      "parameters": {
+        "durationSeconds": 6,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "51d99a42c4ae3b0e68f7603840415cc0063e0d8933c0cfb1142a0ef804377e17",
+          "bytes": 2439021,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "4e4cd979d3e1fd5dec7d30b5da9708699ef4f6ecf2ae9001e827400eded2eb45"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

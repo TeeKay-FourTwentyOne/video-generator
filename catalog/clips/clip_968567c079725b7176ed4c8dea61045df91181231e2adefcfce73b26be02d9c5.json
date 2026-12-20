@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_968567c079725b7176ed4c8dea61045df91181231e2adefcfce73b26be02d9c5",
+  "sha256": "968567c079725b7176ed4c8dea61045df91181231e2adefcfce73b26be02d9c5",
+  "bytes": 4523942,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Vertical live action film. Single locked shot in real time. Preserve the exact portrait framing and practical light. Extreme stillness. The existing single costume and its wooden hanger are ALREADY hanging on this door hook. The visible hand merely adjusts the neck by lifting the hook one inch to seat it on the fixed brass peg, then opens its fingers and leaves the frame empty-handed to screen left. The one jacket and trousers stay hanging right there against the door the entire time. Camera and door never move. Quiet weight of cloth, metal on metal, dry room tone. No cuts, no music, no speech, no text, no graphics, no camera movement.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_71167c185da301ee28a9fe01e1ce1fe7b0fda48df26a1f0093d539170b27face",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34224,
+      "createdAt": "2026-12-15T20:46:29.631Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "a0d86421f1ee297b31272dee04f01dc73b85b2355c14fd4723531e703e7b30f7",
+          "bytes": 2235908,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "ef27544d558233069b3ab4c8df7334c04347c4f6f754ad42ef4018b1f8a17484"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}

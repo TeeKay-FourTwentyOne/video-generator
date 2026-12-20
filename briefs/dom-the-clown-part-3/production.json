@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "projectId": "dom-the-clown-part-3",
+  "title": "Just One More",
+  "kind": "film",
+  "status": "published",
+  "statusNote": "Published as JUST ONE MORE, the third Dom short. The six-frame flash of cream cuts straight to sleeping Dom. The motor stops with the last light.",
+  "briefPath": "briefs/dom-the-clown-part-3/brief.md",
+  "descriptionPath": "briefs/dom-the-clown-part-3/description.md",
+  "descriptionSha256": "973078639f330aaed7ddb8fbf8793dfb2df6388fde21dc8b10926236b9bf5622",
+  "supportingDocuments": [
+    {
+      "label": "Production status",
+      "path": "briefs/dom-the-clown-part-3/status.json"
+    },
+    {
+      "label": "Final cut and restoration notes",
+      "path": "briefs/dom-the-clown-part-3/handoff.md"
+    }
+  ],
+  "workspace": {
+    "path": "data/workspace-archive/dom-the-clown-part-3-v1",
+    "state": "archived-verified"
+  },
+  "artifacts": [
+    {
+      "role": "native-review",
+      "version": "v1a",
+      "path": "final/v1a/film.mp4",
+      "sha256": "c03148363c8d1b9d40535c2fd9cd2578f853060d50106428f3db9491270da676",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 1172,
+      "durationSeconds": 48.833333333333336,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v1a/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "v2",
+      "path": "final/v2/film.mp4",
+      "sha256": "5dbfdbf20dfb4bcdbe8d1b9a1efb72558d93ecef24b48c31f5f65198d2565aa8",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 1314,
+      "durationSeconds": 54.75,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v2/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "v3",
+      "path": "final/v3/film.mp4",
+      "sha256": "2481b253f28f09d6ed15dca39a043c7f9cba4778761c8e235cff86526805331e",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 1239,
+      "durationSeconds": 51.625,
+      "publishedMaster": false,
+      "deliveryRecordPath": "final/v3/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "native-review",
+      "version": "v4",
+      "path": "final/v4/film.mp4",
+      "sha256": "292eb7fcc67ed33b958f56771cc9653071098a8f0e29245d417ab4ff9fba4dcc",
+      "width": 1080,
+      "height": 1920,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 1213,
+      "durationSeconds": 50.541666666666664,
+      "publishedMaster": false,
+      "descriptionCopyPath": "final/v4/description.txt",
+      "deliveryRecordPath": "final/v4/delivery.json",
+      "retention": "removed-intermediate"
+    },
+    {
+      "role": "finishing-master",
+      "version": "v4-4k",
+      "path": "final/v4-4k/film.mp4",
+      "sha256": "56e25fc0ed330f8815adcc04f10e249499b677b7f15e4b390091e756fdb856c6",
+      "width": 2160,
+      "height": 3840,
+      "fps": {
+        "numerator": 24,
+        "denominator": 1
+      },
+      "frames": 1213,
+      "durationSeconds": 50.541666666666664,
+      "publishedMaster": true,
+      "descriptionCopyPath": "final/v4-4k/description.txt",
+      "deliveryRecordPath": "final/v4-4k/delivery.json"
+    }
+  ],
+  "production": {
+    "providers": [
+      {
+        "purpose": "images",
+        "provider": "Built-in image generation (model undisclosed)"
+      },
+      {
+        "purpose": "sound",
+        "provider": "Local sound design and archived series stems"
+      },
+      {
+        "purpose": "motion",
+        "provider": "Local photo sequence and camera moves in FFmpeg"
+      },
+      {
+        "purpose": "motion",
+        "provider": "Google",
+        "model": "Veo 3.1"
+      },
+      {
+        "purpose": "speech",
+        "provider": "Google",
+        "model": "Veo 3.1 native dialogue"
+      },
+      {
+        "purpose": "speech",
+        "provider": "Local Kokoro ONNX for the photographic study",
+        "model": "Kokoro 1.0"
+      }
+    ],
+    "credits": []
+  },
+  "publication": {
+    "platform": "YouTube",
+    "url": "https://youtube.com/shorts/a-R14v3mwvU",
+    "evidence": "public-page-verified",
+    "recordedDate": "2026-12-19",
+    "verifiedDate": "2026-12-19",
+    "platformPublicationDate": "2026-12-19",
+    "artifactVersion": "v4-4k"
+  },
+  "reviewEvents": [
+    {
+      "type": "technical-check",
+      "artifactVersion": "v1a",
+      "artifactSha256": "c03148363c8d1b9d40535c2fd9cd2578f853060d50106428f3db9491270da676",
+      "recordedDate": "2026-12-15",
+      "evidence": "Decoded the film, checked all frame timestamps, source hashes, sound levels and the blackout. Compared both boundary pictures with the trilogy masters at draft scale.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v2",
+      "artifactSha256": "5dbfdbf20dfb4bcdbe8d1b9a1efb72558d93ecef24b48c31f5f65198d2565aa8",
+      "recordedDate": "2026-12-15",
+      "evidence": "Verified full decode, time stamps, source hashes, all 27 joins, the trilogy matches, increasing shelf light and silence in the blackout. Listened to a mono fold-down in sections. Real-time stereo playback and director review remain open.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v3",
+      "artifactSha256": "2481b253f28f09d6ed15dca39a043c7f9cba4778761c8e235cff86526805331e",
+      "recordedDate": "2026-12-19",
+      "evidence": "Verified full decode, time stamps, source hashes, all 27 joins, the trilogy matches, increasing shelf light and silence in the blackout. Listened to a mono fold-down in sections. Real-time stereo playback and director review remain open.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v4",
+      "artifactSha256": "292eb7fcc67ed33b958f56771cc9653071098a8f0e29245d417ab4ff9fba4dcc",
+      "recordedDate": "2026-12-19",
+      "evidence": "All retained picture segments match v3. Removed 26 frames and bridged the motor across the cut. Inspected the new join and checked audio in mono sections. Real-time stereo playback remains open.",
+      "outcome": "passed"
+    },
+    {
+      "type": "technical-check",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "56e25fc0ed330f8815adcc04f10e249499b677b7f15e4b390091e756fdb856c6",
+      "recordedDate": "2026-12-19",
+      "evidence": "Verified 2160 × 3840 BT.709, 1,213 frames, both trilogy frames, the changed join and matching audio packets and decoded samples against v4.",
+      "outcome": "passed"
+    },
+    {
+      "type": "publication",
+      "artifactVersion": "v4-4k",
+      "artifactSha256": "56e25fc0ed330f8815adcc04f10e249499b677b7f15e4b390091e756fdb856c6",
+      "recordedDate": "2026-12-19",
+      "eventDate": "2026-12-19",
+      "evidence": "The director confirmed the release and supplied the URL. The public page matches the title, rounded length and director-edited description with the title in its own field. The hash identifies the local upload master only.",
+      "outcome": "public-page-verified"
+    }
+  ],
+  "relatedProjectIds": [
+    "house-special",
+    "the-usual"
+  ],
+  "legacyPaths": [],
+  "archive": {
+    "manifestPath": "data/workspace-archive/dom-the-clown-part-3-v1/workspace-archive-manifest.json",
+    "inventorySha256": "a4d9d32b9d28d8f4f3cbe6f1177a7c2a002875efcf0c7d79fe8ba7545061fa6a",
+    "verifiedDate": "2026-12-19"
+  }
+}

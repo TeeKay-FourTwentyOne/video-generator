@@ -234,6 +234,12 @@ or compare audio packet hashes before selecting `audio/tests/nativeNN` or
 in `qa/revision-NN/assets/`. Each needs its own reviewed SHA-256 and explicit
 `complete-mix` class. Retain the test results and diagnostic excerpts.
 
+For Just One More (`dom-the-clown-part-3-v1`) only, seven legacy full mixes
+qualify with the `complete-mix` class and a reviewed SHA-256. These are
+`draft1/assembly0/mix.wav`, `edit/mix.wav`, `edit/mix-r1.wav`, `edit/motion.wav`
+and the `mix/mix.wav` files under `motion`, `revise3` and `finish4`. Check the
+edit recipes and sample counts before selection. Keep the individual stems.
+
 Custom editor caches also accept exact hash-reviewed `edit/vN/NN-Sxx.mp4` or `NN-Txx.mp4`, `picture.mp4`, and `edit/vN-4k/counterpart.mp4` with `render-cache`. Reusable `title.mp4` and source files stay protected. `edit/vN/complete.wav` (or the same supported audio extensions) accepts `complete-mix`; adjacent score and stem files stay protected.
 
 Original/source paths, per-shot stems, metadata and other locations remain

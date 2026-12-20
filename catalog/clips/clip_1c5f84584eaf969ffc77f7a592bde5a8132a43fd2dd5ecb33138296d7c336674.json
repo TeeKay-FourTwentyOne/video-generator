@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "id": "clip_1c5f84584eaf969ffc77f7a592bde5a8132a43fd2dd5ecb33138296d7c336674",
+  "sha256": "1c5f84584eaf969ffc77f7a592bde5a8132a43fd2dd5ecb33138296d7c336674",
+  "bytes": 5988038,
+  "extension": ".mp4",
+  "kind": "source",
+  "technical": {
+    "durationSeconds": 4,
+    "width": 1080,
+    "height": 1920,
+    "frameRate": "24/1",
+    "frameCount": 96,
+    "videoCodec": "h264",
+    "audioCodec": "aac"
+  },
+  "labels": [],
+  "collections": [
+    "dom-the-clown-part-3"
+  ],
+  "legacyIds": [],
+  "generations": [
+    {
+      "source": "creation-snapshot",
+      "prompt": "Vertical live action film. Single locked shot in real time. Preserve the exact portrait framing and practical light. A spring loaded apartment door snaps shut by itself in a completely EMPTY hallway. Only one motion. Instantly the small gap of warm light on the right disappears as the olive door rotates closed very fast in its fixed frame. The single wooden hanger stays securely attached to its metal peg the whole time, taps once on the door as it hits the jamb, and remains hanging from the same peg. All is still. Absolutely empty, nobody there. Sound of a heavy wooden door slam, short room reflection and a wooden tap. No cuts, no music, no speech, no text, no graphics, no camera movement.",
+      "promptStatus": "recorded",
+      "promptId": "prompt_4c356c887a95b621e4d589bae9e23dabdd670313315f5713f252f5e230092c48",
+      "provider": "veo",
+      "model": "veo-3.1-generate-001",
+      "seed": 34230,
+      "createdAt": "2026-12-15T20:46:44.832Z",
+      "parameters": {
+        "durationSeconds": 4,
+        "aspectRatio": "9:16",
+        "resolution": "1080p",
+        "generateAudio": true,
+        "mode": "image-to-video",
+        "sampleCount": 1
+      },
+      "requestedModel": "veo-3.1-prod",
+      "sources": [
+        {
+          "role": "first_frame",
+          "sha256": "c7f9074f26a4e405959483e5dc6fcb0f7e6f1699d980069caa7f9441e2c47731",
+          "bytes": 2133392,
+          "mimeType": "image/png"
+        },
+        {
+          "role": "last_frame",
+          "sha256": "561bf6cdc379e302bb2d8e0f0a835fdd0a95aa171e9adff88346b874d4ef34f7",
+          "bytes": 2070726,
+          "mimeType": "image/png"
+        }
+      ],
+      "snapshotSha256": "7c6f1da489543a48ccb00f1e6aa2bc26510955da2b3ef1d0b59ea5619f466210"
+    }
+  ],
+  "analysis": [],
+  "characters": [],
+  "tags": [],
+  "availability": {
+    "status": "local-only",
+    "urls": [],
+    "license": null
+  }
+}
